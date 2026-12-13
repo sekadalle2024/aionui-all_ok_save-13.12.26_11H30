@@ -1,0 +1,124 @@
+{
+  "Etape mission - Rapport provisoire": [
+    {
+      "table 1": {
+        "Etape de mission": "Rapport provisoire",
+        "Norme": "14.5 Conclusions de la mission",
+        "Processus": "Sécurité de la trésorerie caisse",
+        "Source": "SYNTH-FRAP-CAISSE-001",
+        "Reference": "RP-CAISSE-2026-001"
+      }
+    },
+    {
+      "table 1b - Modélisation design": [
+        {
+          "Niveau 1 (entête)": "Constat d'audit",
+          "Niveau 2 (colonnes regroupées)": [
+            "Réf.",
+            "Intitulé",
+            "Observation",
+            "Constat"
+          ]
+        },
+        {
+          "Niveau 1 (entête)": "Analyse & Recommandation",
+          "Niveau 2 (colonnes regroupées)": [
+            "Risque",
+            "Recommandation"
+          ]
+        },
+        {
+          "Niveau 1 (entête)": "Procédure contradictoire",
+          "Niveau 2 (colonnes regroupées)": [
+            "Commentaire de l'audité",
+            "Priorité",
+            "Responsable",
+            "Échéance"
+          ]
+        }
+      ]
+    },
+    {
+      "table 2": [
+        {
+          "no": 1,
+          "Réf.": "Frap-001",
+          "Intitulé": "Absence de double signature sur les PV d'inventaire et déficit non justifié à Treichville",
+          "Observation": "Le manuel de procédures prescrit un comptage contradictoire signé par le caissier et le superviseur avec transmission des PV au siège sous 24 heures.",
+          "Constat": "4 PV d'inventaire sur 10 au T1 2026 ne portent pas la signature du superviseur ; un écart défavorable de 50 000 FCFA existe à Treichville et le PV du 09.09.2026 de Korhogo est absent.",
+          "Risque": "Détournement d'espèces dissimulé, perte financière directe non recouvrée et altération de la piste d'audit.",
+          "Recommandation": "Imposer la double signature et la transmission sous 24 h, mettre en débet le caissier de Treichville (50 000 FCFA), récupérer le PV de Korhogo et planifier des contrôles inopinés mensuels.",
+          "Commentaire de l'audité": "Direction Financière d'accord : note de service en cours de diffusion et ordre de recette transmis à la DRH pour retenue sur paie.",
+          "Priorité": "P1",
+          "Responsable": "Chef Comptable / DRH",
+          "Échéance": "31/12/2026"
+        },
+        {
+          "no": 2,
+          "Réf.": "Frap-002",
+          "Intitulé": "Omission d'enregistrement de dépenses payées et d'excédents de caisse",
+          "Observation": "Toutes les opérations d'encaissement et de décaissement doivent être saisies le jour même au journal de caisse Sage 100.",
+          "Constat": "Une dépense de 75 000 FCFA payée à l'agence de Marcory (BC-2026-049) n'a pas été saisie et un excédent de 2 000 FCFA à Bouaké n'a pas été comptabilisé au compte 7581.",
+          "Risque": "Sous-évaluation des charges et des produits dans les états financiers SYSCOHADA et écart durable de solde caisse.",
+          "Recommandation": "Comptabiliser immédiatement l'écriture AJ-CAISSE-01, imposer la saisie à J avec contrôle séquentiel et ouvrir un compte de régularisation des écarts visé par le DAF.",
+          "Commentaire de l'audité": "Validé par le Chef Comptable : écriture de Marcory (75 000 FCFA) régularisée et écriture AJ-CAISSE-01 programmée avant clôture.",
+          "Priorité": "P1",
+          "Responsable": "Chef Comptable / DAF",
+          "Échéance": "20/12/2026"
+        },
+        {
+          "no": 3,
+          "Réf.": "Frap-003",
+          "Intitulé": "Erreurs d'imputation inter-caisses et suspens anciens sur le compte 581000",
+          "Observation": "Les transferts de nivellement entre banque et caisses doivent transiter par le compte 581000 et être imputés au code site exact du bénéficiaire.",
+          "Constat": "Cinq approvisionnements de 800 000 FCFA destinés à Bouaké ont été imputés à la caisse Siège (5711), et le compte 581000 présente des suspens non rapprochés.",
+          "Risque": "Présentation erronée des disponibilités par agence et risque de non-détection de fonds en transit détournés.",
+          "Recommandation": "Passer l'écriture de reclassement AJ-CAISSE-02 (800 000 FCFA), paramétrer le code site obligatoire dans Sage 100 et apurer le 581 chaque semaine.",
+          "Commentaire de l'audité": "Reclassement AJ-CAISSE-02 déjà passé ; ticket DSI ouvert pour rendre le champ code site bloquant dans Sage 100.",
+          "Priorité": "P1",
+          "Responsable": "Chef Comptable / DSI",
+          "Échéance": "31/01/2027"
+        },
+        {
+          "no": 4,
+          "Réf.": "Frap-004 (AA050)",
+          "Intitulé": "Décaissements de 600 000 FCFA au siège sans pièce probante ni visa préalable",
+          "Observation": "Les sorties par caisse sont limitées à 100 000 FCFA TTC et subordonnées à un bon de caisse approuvé et à une facture originale acquittée.",
+          "Constat": "Le bon BC-2026-014 de 600 000 FCFA au Siège Plateau a été enregistré au compte 605 sans aucune pièce justificative ni approbation préalable (dépassement du plafond de 100 000 FCFA).",
+          "Risque": "Sortie de fonds fictive ou frauduleuse, surévaluation des charges et redressement fiscal certain.",
+          "Recommandation": "Extourner les 600 000 FCFA (Recos revision-001), activer le blocage ERP > 100 000 FCFA et imposer la check-list documentaire préalable.",
+          "Commentaire de l'audité": "En cours d'extourne comptable ; enquête interne lancée par la DAF sur l'origine du bon BC-2026-014.",
+          "Priorité": "P1",
+          "Responsable": "DAF / DSI / Chef Comptable",
+          "Échéance": "20/12/2026"
+        },
+        {
+          "no": 5,
+          "Réf.": "Frap-005 (AA050)",
+          "Intitulé": "Reliquat d'avance non restitué à Yopougon et limitation documentaire à Korhogo",
+          "Observation": "Les bons provisoires doivent être apurés sous 48 heures par factures originales et reversement immédiat du reliquat.",
+          "Constat": "À Yopougon (BC-2026-028), une sortie de 100 000 FCFA n'est justifiée qu'à 55 000 FCFA (45 000 FCFA manquants) ; à Korhogo (BC-2026-077), les pièces de 95 000 FCFA n'ont pas été fournies.",
+          "Risque": "Transformation d'avances non apurées en manquants définitifs et limitation d'étendue des travaux d'audit.",
+          "Recommandation": "Exiger le reversement des 45 000 FCFA, produire les justificatifs des 95 000 FCFA sous 10 jours et suivre hebdomadairement les avances.",
+          "Commentaire de l'audité": "Relance formelle adressée aux chefs d'agence Yopougon et Korhogo ; état de suivi hebdomadaire mis en place par la Trésorière.",
+          "Priorité": "P2",
+          "Responsable": "DAF / Trésorier / Agence Korhogo",
+          "Échéance": "15/01/2027"
+        },
+        {
+          "no": 6,
+          "Réf.": "Frap-006",
+          "Intitulé": "Insuffisances de sûreté physique des agences et de gouvernance des accès ERP",
+          "Observation": "Les espèces doivent être protégées sous coffre blindé sous vidéosurveillance et les droits Sage 100 revus périodiquement.",
+          "Constat": "Le coffre-fort de Bouaké est obsolète, Treichville ne dispose pas de vidéosurveillance opérationnelle et les profils ERP n'ont pas été revus en 2026.",
+          "Risque": "Vol physique ou effraction en agence et cumul de tâches incompatibles dans le progiciel de trésorerie.",
+          "Recommandation": "Remplacer le coffre de Bouaké, installer la vidéosurveillance à Treichville et instaurer une revue semestrielle des profils Sage 100.",
+          "Commentaire de l'audité": "Bon de commande du coffre de Bouaké engagé ; contrat vidéosurveillance Treichville en cours de déploiement (60 %).",
+          "Priorité": "P1",
+          "Responsable": "DAF / DSI",
+          "Échéance": "31/03/2027"
+        }
+      ]
+    }
+  ]
+}

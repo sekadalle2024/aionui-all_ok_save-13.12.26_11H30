@@ -1,0 +1,148 @@
+{
+  "name": "E-Audit Demo Google Sheet (E-audit_demo / hello)",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "eaudit-demo-sheet",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "demo-gs-0001-webhook-input",
+      "name": "Webhook - Demo Input",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        -520,
+        240
+      ],
+      "webhookId": "eaudit-demo-sheet-webhook-01"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Extraction : Command en critère 1, puis détection du Mode à partir des balises de la requête (Logiciel optionnel)\nconst items = $input.all();\n\nfunction norm(val) {\n  return String(val || '')\n    .normalize('NFD')\n    .replace(/[\\u0300-\\u036f]/g, '')\n    .toLowerCase()\n    .replace(/[^a-z0-9]+/g, ' ')\n    .trim();\n}\n\nfunction detectModeFromQuestion(question, explicitMode) {\n  const plain = String(question || '').normalize('NFD').replace(/[\\u0300-\\u036f]/g, '');\n  if (/\\[guide\\s+des\\s+commandes\\]/i.test(plain)) return 'Guide des commandes';\n  if (/\\[methodo\\s*audit\\]\\s*:/i.test(plain) || /\\[methodo\\s*audit\\]/i.test(plain)) return 'Methodo audit';\n  if (/\\[router\\]\\s*=\\s*document\\b/i.test(plain)) return 'Mode Document';\n  if (/\\[router\\]\\s*=\\s*database\\b/i.test(plain)) return 'Mode Database';\n  if (/\\[demo\\]/i.test(plain)) return 'Demo';\n  if (/\\[variable\\s*1\\]/i.test(plain) || /\\[mode\\]\\s*=\\s*avance\\b/i.test(plain)) return 'Avancé';\n  const exp = String(explicitMode || '').trim();\n  return exp || 'Normal';\n}\n\nfunction extractCommandFromQuestion(question, explicitCommand) {\n  const exp = String(explicitCommand || '').trim();\n  if (exp) return exp;\n  const q = String(question || '');\n  const match = q.match(/\\[(?:Command|Commande|Etape de mission)\\]\\s*=\\s*([^\\n\\r\\[]+)/i);\n  return match && match[1] ? match[1].trim() : 'Programme de travail';\n}\n\nconst out = [];\nfor (const item of items) {\n  const raw = item.json.body !== undefined ? item.json.body : item.json;\n  const body = typeof raw === 'string' ? JSON.parse(raw) : (raw || {});\n  const filters = body.filters || {};\n  const question = String(body.question || '');\n\n  const Logiciel = String(filters.Logiciel ?? body.Logiciel ?? body.logiciel ?? '').trim();\n  const Command = extractCommandFromQuestion(question, filters.Command || body.Command || body.command);\n  const Mode = detectModeFromQuestion(question, filters.Mode || body.Mode || body.mode);\n\n  out.push({\n    json: {\n      Logiciel,\n      Command,\n      Mode,\n      normLogiciel: norm(Logiciel),\n      normCommand: norm(Command),\n      normMode: norm(Mode),\n      spreadsheet: body.spreadsheet || 'E-audit_demo',\n      sheet: body.sheet || 'hello'\n    }\n  });\n}\n\nreturn out;"
+      },
+      "id": "demo-gs-0002-extract-filters",
+      "name": "Code - Extract Filters (Logiciel, Command, Mode)",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -260,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "read",
+        "documentId": {
+          "__rl": true,
+          "value": "E-audit_demo",
+          "mode": "name"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "hello",
+          "mode": "name"
+        },
+        "options": {}
+      },
+      "id": "demo-gs-0003-google-sheets",
+      "name": "Google Sheets - E-audit_demo (hello)",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [
+        20,
+        240
+      ],
+      "onError": "continueRegularOutput",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "REPLACE_WITH_YOUR_GOOGLE_SHEETS_CREDENTIAL_ID",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// Filtrage : 1) Command en premier critère, 2) Mode pour cette étape, 3) Logiciel en tie-breaker optionnel\nconst FALLBACK_OUTPUT = \"| Notification |\\n|---|\\n| Le serveur est surchargé pour le moment. Merci de contacter l'éditeur logiciel par whatsapps |\";\n\nfunction norm(val) {\n  return String(val || '')\n    .normalize('NFD')\n    .replace(/[\\u0300-\\u036f]/g, '')\n    .toLowerCase()\n    .replace(/[^a-z0-9]+/g, ' ')\n    .trim();\n}\n\nfunction canonMode(val) {\n  const n = norm(val);\n  if (!n) return 'normal';\n  if (n.includes('guide')) return 'guide';\n  if (n.includes('methodo')) return 'methodo';\n  if (n.includes('document')) return 'document';\n  if (n.includes('database')) return 'database';\n  if (n === 'demo' || n.includes('mode demo')) return 'demo';\n  if (n.includes('avance')) return 'avance';\n  return 'normal';\n}\n\nconst filterItem = $('Code - Extract Filters (Logiciel, Command, Mode)').first()?.json || {};\nconst targetLogiciel = norm(filterItem.Logiciel || '');\nconst targetCommand = norm(filterItem.Command || 'Programme de travail');\nconst targetModeKey = canonMode(filterItem.Mode || 'Normal');\n\nconst rows = $input.all().map((i) => i.json || {});\n\n// Si Google Sheets a échoué (onError: continueRegularOutput produit un objet { error })\nif (rows.length === 0 || (rows.length === 1 && rows[0].error)) {\n  return [{ json: { status: 'fallback', fallback: true, output: FALLBACK_OUTPUT } }];\n}\n\n// Étape 1 : Filtrer d'abord sur la colonne Command\nconst commandMatches = rows.filter((row) => {\n  const rCommand = norm(row.Command ?? row.command ?? '');\n  return rCommand && (rCommand === targetCommand || rCommand.includes(targetCommand) || targetCommand.includes(rCommand));\n});\n\nif (commandMatches.length === 0) {\n  return [{ json: { status: 'fallback', fallback: true, output: FALLBACK_OUTPUT } }];\n}\n\n// Étape 2 : Filtrer ensuite sur le Mode correspondant à cette étape\nconst modeMatches = commandMatches.filter((row) => {\n  const rModeKey = canonMode(row.Mode ?? row.mode ?? '');\n  return rModeKey === targetModeKey;\n});\n\nif (modeMatches.length === 0) {\n  return [{ json: { status: 'fallback', fallback: true, output: FALLBACK_OUTPUT } }];\n}\n\n// Étape 3 : Si Logiciel a été fourni et qu'il existe une correspondance exacte, la privilégier\nconst matched =\n  (targetLogiciel\n    ? modeMatches.find((row) => norm(row.Logiciel ?? row.logiciel ?? '') === targetLogiciel)\n    : null) || modeMatches[0];\n\nconst rawJsonDemo = matched.Json_demo ?? matched.json_demo ?? matched.output;\nif (rawJsonDemo === undefined || rawJsonDemo === null || String(rawJsonDemo).trim() === '') {\n  return [{ json: { status: 'fallback', fallback: true, output: FALLBACK_OUTPUT } }];\n}\n\nlet parsedJsonDemo = rawJsonDemo;\nif (typeof rawJsonDemo === 'string') {\n  try {\n    parsedJsonDemo = JSON.parse(rawJsonDemo);\n  } catch {\n    parsedJsonDemo = rawJsonDemo;\n  }\n}\n\nreturn [\n  {\n    json: {\n      status: 'ok',\n      fallback: false,\n      no: matched.no ?? '',\n      Logiciel: matched.Logiciel ?? filterItem.Logiciel ?? '',\n      Command: matched.Command ?? filterItem.Command,\n      Mode: matched.Mode ?? filterItem.Mode,\n      Json_demo: parsedJsonDemo,\n      output: parsedJsonDemo\n    }\n  }\n];"
+      },
+      "id": "demo-gs-0004-filter-and-fallback",
+      "name": "Code - Filter Json_demo & Fallback",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        300,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "respondWith": "firstIncomingItem",
+        "options": {
+          "responseCode": 200
+        }
+      },
+      "id": "demo-gs-0005-respond-webhook",
+      "name": "Respond to Webhook",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        580,
+        240
+      ]
+    }
+  ],
+  "connections": {
+    "Webhook - Demo Input": {
+      "main": [
+        [
+          {
+            "node": "Code - Extract Filters (Logiciel, Command, Mode)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code - Extract Filters (Logiciel, Command, Mode)": {
+      "main": [
+        [
+          {
+            "node": "Google Sheets - E-audit_demo (hello)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Sheets - E-audit_demo (hello)": {
+      "main": [
+        [
+          {
+            "node": "Code - Filter Json_demo & Fallback",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code - Filter Json_demo & Fallback": {
+      "main": [
+        [
+          {
+            "node": "Respond to Webhook",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": true
+  }
+}

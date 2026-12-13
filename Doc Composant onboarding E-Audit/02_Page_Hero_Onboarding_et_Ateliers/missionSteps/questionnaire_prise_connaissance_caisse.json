@@ -1,0 +1,214 @@
+{
+  "Etape mission - Questionnaire prise de connaissance": [
+    {
+      "table 1": {
+        "Etape de mission": "Questionnaire prise de connaissance",
+        "Norme": "13.1 Prise de connaissance du domaine audité",
+        "Processus": "Sécurité de la trésorerie caisse",
+        "Source": "COLL-CAISSE-001",
+        "Reference": "QPC-CAISSE-001"
+      }
+    },
+    {
+      "table 1b - Modélisation design": [
+        {
+          "Niveau 1 (entête)": "Architecture du processus",
+          "Niveau 2 (colonnes regroupées)": [
+            "Processus",
+            "sous processus"
+          ]
+        },
+        {
+          "Niveau 1 (entête)": "Entretiens & Compréhension du dispositif",
+          "Niveau 2 (colonnes regroupées)": [
+            "Questionnaire de prise de connaissance"
+          ]
+        }
+      ]
+    },
+    {
+      "table 2": [
+        {
+          "no": 1,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Approvisionnement des caisses",
+          "Questionnaire de prise de connaissance": "Comment sont estimés les besoins hebdomadaires en numéraire de la caisse siège et des agences, et quel est le plafond d'encaisse formellement fixé pour chaque site ?"
+        },
+        {
+          "no": 2,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Approvisionnement des caisses",
+          "Questionnaire de prise de connaissance": "Quelle est la procédure écrite d'émission et de validation des demandes d'approvisionnement de caisse avant tout retrait bancaire ?"
+        },
+        {
+          "no": 3,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Approvisionnement des caisses",
+          "Questionnaire de prise de connaissance": "Quelles sont les personnes habilitées à signer conjointement les chèques et ordres de virement de nivellement, et comment la grille de délégation est-elle mise à jour auprès des banques ?"
+        },
+        {
+          "no": 4,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Approvisionnement des caisses",
+          "Questionnaire de prise de connaissance": "Les mouvements de nivellement transitent-ils obligatoirement par le compte de virement interne 581000, et à quelle fréquence ce compte est-il analysé et apuré ?"
+        },
+        {
+          "no": 5,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Approvisionnement des caisses",
+          "Questionnaire de prise de connaissance": "Selon quelles modalités de sûreté et avec quel prestataire agréé s'effectue le convoyage des fonds entre les banques, le siège de Vridi et les caisses régionales ?"
+        },
+        {
+          "no": 6,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Approvisionnement des caisses",
+          "Questionnaire de prise de connaissance": "Un comptage contradictoire avec procès-verbal de réception cosigné est-il systématiquement dressé lors de l'arrivée des fonds en caisse ?"
+        },
+        {
+          "no": 7,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Approvisionnement des caisses",
+          "Questionnaire de prise de connaissance": "Sous quel délai les écritures d'approvisionnement sont-elles enregistrées au journal de caisse Sage 100 et rapprochées de la souche du retrait bancaire ?"
+        },
+        {
+          "no": 8,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Encaissement et réception des fonds",
+          "Questionnaire de prise de connaissance": "Tout encaissement en espèces au guichet donne-t-il lieu immédiatement à l'émission d'un reçu informatisé à numérotation séquentielle continue ?"
+        },
+        {
+          "no": 9,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Encaissement et réception des fonds",
+          "Questionnaire de prise de connaissance": "Quels dispositifs matériels (détecteurs UV/MG) et consignes de vérification sont utilisés par les caissiers pour prévenir la réception de faux billets ?"
+        },
+        {
+          "no": 10,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Encaissement et réception des fonds",
+          "Questionnaire de prise de connaissance": "Les chèques clients réceptionnés au guichet font-ils l'objet d'un endossement restrictif immédiat au nom de SICOA SA et d'une inscription dans un registre dédié ?"
+        },
+        {
+          "no": 11,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Encaissement et réception des fonds",
+          "Questionnaire de prise de connaissance": "Existe-t-il un rapprochement quotidien indépendant entre l'état des ventes au comptant (Gestion Commerciale) et le total des encaissements enregistrés en caisse ?"
+        },
+        {
+          "no": 12,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Encaissement et réception des fonds",
+          "Questionnaire de prise de connaissance": "Comment le progiciel Sage 100 bloque-t-il l'enregistrement d'encaissements sur des périodes comptables déjà clôturées (séparation des exercices) ?"
+        },
+        {
+          "no": 13,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Encaissement et réception des fonds",
+          "Questionnaire de prise de connaissance": "Les comptes clients soldés en espèces sont-ils lettrés en temps réel par un comptable distinct du caissier afin d'éviter tout phénomène de cavalerie ?"
+        },
+        {
+          "no": 14,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Encaissement et réception des fonds",
+          "Questionnaire de prise de connaissance": "Quelles sont les conditions d'annulation ou de contrepassation d'un reçu d'encaissement erroné et quel responsable valide cette opération ?"
+        },
+        {
+          "no": 15,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Décaissements par caisse",
+          "Questionnaire de prise de connaissance": "Toute sortie de fonds est-elle subordonnée à la présentation préalable d'un bon de caisse pré-numéroté visé par un responsable budgétaire habilité ?"
+        },
+        {
+          "no": 16,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Décaissements par caisse",
+          "Questionnaire de prise de connaissance": "Quel est le plafond unitaire maximal autorisé pour une dépense en espèces (100 000 FCFA TTC) et comment l'ERP empêche-t-il son fractionnement artificiel ?"
+        },
+        {
+          "no": 17,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Décaissements par caisse",
+          "Questionnaire de prise de connaissance": "Quels contrôles de validité fiscale (NCC, facture normalisée, original, mention acquittée) le caissier effectue-t-il avant de remettre les espèces ?"
+        },
+        {
+          "no": 18,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Décaissements par caisse",
+          "Questionnaire de prise de connaissance": "L'apposition d'un cachet humide indélébile 'PAYÉ PAR CAISSE' daté sur la liasse originale est-elle systématique pour prévenir toute double présentation ?"
+        },
+        {
+          "no": 19,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Décaissements par caisse",
+          "Questionnaire de prise de connaissance": "Quel est le délai maximal d'apurement des bons provisoires et des avances de caisse pour frais, et quel suivi hebdomadaire est exercé ?"
+        },
+        {
+          "no": 20,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Décaissements par caisse",
+          "Questionnaire de prise de connaissance": "Les écritures de décaissement sont-elles imputées le jour même avec contrôle de cohérence entre les comptes de charges SYSCOHADA et le brouillard ?"
+        },
+        {
+          "no": 21,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Inventaire et contrôle de caisse",
+          "Questionnaire de prise de connaissance": "Un arrêté quotidien de caisse à 16h30 avec PV de billetterie contradictoire signé par le caissier et le superviseur est-il exécuté sur tous les sites ?"
+        },
+        {
+          "no": 22,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Inventaire et contrôle de caisse",
+          "Questionnaire de prise de connaissance": "À quelle fréquence des inventaires physiques inopinés sont-ils menés par l'Audit Interne ou le Contrôle de Gestion dans les caisses décentralisées ?"
+        },
+        {
+          "no": 23,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Inventaire et contrôle de caisse",
+          "Questionnaire de prise de connaissance": "Comment le solde physique inventorié est-il comparé au solde théorique Sage 100 et quel seuil déclenche une alerte immédiate auprès du DAF ?"
+        },
+        {
+          "no": 24,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Inventaire et contrôle de caisse",
+          "Questionnaire de prise de connaissance": "Quelle est la procédure disciplinaire et comptable appliquée en cas de déficit injustifié ou d'excédent constaté lors d'un inventaire de caisse ?"
+        },
+        {
+          "no": 25,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Remises en banque et dépôts",
+          "Questionnaire de prise de connaissance": "Sous quel délai maximal (J+1) les excédents d'espèces dépassant le plafond de sécurité et les chèques reçus doivent-ils être versés en banque ?"
+        },
+        {
+          "no": 26,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Remises en banque et dépôts",
+          "Questionnaire de prise de connaissance": "Comment les bordereaux de versement bancaire sont-ils pointés avec les relevés de banque (521) et par quel agent indépendant de la caisse ?"
+        },
+        {
+          "no": 27,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Sécurité physique et informatique",
+          "Questionnaire de prise de connaissance": "Quelles sont les caractéristiques physiques des coffres-forts (blindage, scellement) et comment est organisée la séparation entre détenteur de clé et détenteur de code ?"
+        },
+        {
+          "no": 28,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Sécurité physique et informatique",
+          "Questionnaire de prise de connaissance": "L'accès au local caisse est-il restreint par badge/biométrie et couvert en permanence par une vidéosurveillance avec archivage de 90 jours ?"
+        },
+        {
+          "no": 29,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Sécurité physique et informatique",
+          "Questionnaire de prise de connaissance": "La séparation des fonctions incompatibles (caissier / comptable / approbateur) est-elle verrouillée techniquement dans les profils utilisateurs de Sage 100 ?"
+        },
+        {
+          "no": 30,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Sécurité physique et informatique",
+          "Questionnaire de prise de connaissance": "Les polices d'assurance couvrant les espèces en coffre et en transit couvrent-elles intégralement les montants réels manipulés sur chaque site ?"
+        }
+      ]
+    }
+  ]
+}

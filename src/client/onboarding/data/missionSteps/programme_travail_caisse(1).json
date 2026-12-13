@@ -1,0 +1,490 @@
+{
+  "Etape mission - Programme": [
+    {
+      "table 1": {
+        "Etape de mission": "Programme de travail",
+        "Norme": "13.6 Programme de travail",
+        "Méthode": "Méthode des contrôles clés par les risques",
+        "Processus": "Sécurité de la trésorerie caisse",
+        "Source": "CART-CAISSE-001",
+        "Reference": "Programme-001"
+      }
+    },
+    {
+      "table 1b - Modélisation design": [
+        {
+          "Niveau 1 (entête)": "Cycle par sous-processus",
+          "Niveau 2 (colonnes regroupées)": [
+            "Sous-processus",
+            "tâches clés"
+          ]
+        },
+        {
+          "Niveau 1 (entête)": "Ciblage par risque critique",
+          "Niveau 2 (colonnes regroupées)": [
+            "Risque",
+            "Criticité brute"
+          ]
+        },
+        {
+          "Niveau 1 (entête)": "Cadrage du contrôle",
+          "Niveau 2 (colonnes regroupées)": [
+            "Point de controle",
+            "Assertion"
+          ]
+        },
+        {
+          "Niveau 1 (entête)": "Procédure d'audit",
+          "Niveau 2 (colonnes regroupées)": [
+            "contrôle audit",
+            "Document"
+          ]
+        }
+      ]
+    },
+    {
+      "table 2": [
+        {
+          "no": 1,
+          "Sous-processus": "Approvisionnement des caisses",
+          "tâches clés": "Établir la prévision des besoins en numéraire",
+          "Risque": "Sur-approvisionnement (fonds oisifs exposés au vol) ou rupture de liquidités",
+          "Criticité brute": "Modérée (4)",
+          "Point de controle": "Existence d'un plafond d'encaisse approuvé et d'une prévision périodique",
+          "Assertion": "Évaluation",
+          "contrôle audit": "Obtenir la procédure et les prévisions ; comparer plafonds et besoins aux soldes de caisse réels sur un mois",
+          "Document": "Procédure de trésorerie, prévisions de trésorerie"
+        },
+        {
+          "no": 2,
+          "Sous-processus": "Approvisionnement des caisses",
+          "tâches clés": "Émettre la demande d'approvisionnement de caisse",
+          "Risque": "Demande fictive ou surdimensionnée facilitant un détournement",
+          "Criticité brute": "Modérée (6)",
+          "Point de controle": "Demande écrite signée du responsable de caisse et visée par le DAF",
+          "Assertion": "Validité",
+          "contrôle audit": "Sélectionner un échantillon de demandes ; vérifier signatures, montants et conformité aux plafonds",
+          "Document": "Bon de demande d'approvisionnement"
+        },
+        {
+          "no": 3,
+          "Sous-processus": "Approvisionnement des caisses",
+          "tâches clés": "Autoriser le chèque ou l'ordre de virement de nivellement",
+          "Risque": "Émission sans double signature, fonds détournés",
+          "Criticité brute": "Élevée (8)",
+          "Point de controle": "Double signature conforme à la grille de délégation",
+          "Assertion": "Validité",
+          "contrôle audit": "Rapprocher chèques et ordres émis avec la grille de délégation et les spécimens de signatures",
+          "Document": "Chèque barré, ordre de virement, grille de délégation"
+        },
+        {
+          "no": 4,
+          "Sous-processus": "Approvisionnement des caisses",
+          "tâches clés": "Comptabiliser le transfert via le compte de virement interne 581",
+          "Risque": "Compte 581 non soldé, fonds en transit non rapprochés",
+          "Criticité brute": "Élevée (9)",
+          "Point de controle": "Solde du compte 581 nul ou justifié en fin de mois",
+          "Assertion": "Comptabilisation",
+          "contrôle audit": "Analyser le grand-livre 581 ; vérifier l'apurement des suspens et leur antériorité",
+          "Document": "Grand-livre 581, journal de banque, journal de caisse"
+        },
+        {
+          "no": 5,
+          "Sous-processus": "Approvisionnement des caisses",
+          "tâches clés": "Convoyer les fonds vers le site de caisse",
+          "Risque": "Vol ou agression lors du transport de fonds",
+          "Criticité brute": "Élevée (8)",
+          "Point de controle": "Convoyage assuré par une société de transport de fonds agréée",
+          "Assertion": "Validité",
+          "contrôle audit": "Examiner la convention de transport, les bordereaux d'enlèvement et de remise ; observer un convoyage",
+          "Document": "Convention de transport, bordereaux de convoyage"
+        },
+        {
+          "no": 6,
+          "Sous-processus": "Approvisionnement des caisses",
+          "tâches clés": "Réceptionner et compter les fonds reçus",
+          "Risque": "Écart entre fonds envoyés et fonds reçus non détecté",
+          "Criticité brute": "Modérée (6)",
+          "Point de controle": "Comptage contradictoire et PV de réception signé",
+          "Assertion": "Exhaustivité",
+          "contrôle audit": "Rapprocher les PV de réception avec les montants des chèques ou ordres et les écritures de caisse",
+          "Document": "PV de réception de fonds, brouillard de caisse"
+        },
+        {
+          "no": 7,
+          "Sous-processus": "Approvisionnement des caisses",
+          "tâches clés": "Enregistrer l'approvisionnement en caisse",
+          "Risque": "Entrée non enregistrée ou enregistrée deux fois",
+          "Criticité brute": "Modérée (6)",
+          "Point de controle": "Enregistrement à J et contrôle de séquence des pièces",
+          "Assertion": "Exhaustivité",
+          "contrôle audit": "Tester la continuité de la séquence des pièces d'entrée et le rapprochement avec le 581",
+          "Document": "Journal de caisse, pièces d'entrée"
+        },
+        {
+          "no": 8,
+          "Sous-processus": "Encaissements",
+          "tâches clés": "Recevoir le règlement client (espèces, chèque)",
+          "Risque": "Encaissement non enregistré ou détourné (vente sans reçu)",
+          "Criticité brute": "Critique (12)",
+          "Point de controle": "Reçu informatisé séquentiel pour tout encaissement",
+          "Assertion": "Exhaustivité",
+          "contrôle audit": "Rapprocher un échantillon de ventes au comptant avec les reçus et le journal de caisse",
+          "Document": "Reçu de caisse, facture comptant, bon de livraison"
+        },
+        {
+          "no": 9,
+          "Sous-processus": "Encaissements",
+          "tâches clés": "Vérifier l'authenticité des billets et la validité des chèques",
+          "Risque": "Acceptation de faux billets ou de chèques irréguliers",
+          "Criticité brute": "Modérée (4)",
+          "Point de controle": "Contrôle des billets et des mentions du chèque à la réception",
+          "Assertion": "Évaluation",
+          "contrôle audit": "Observer la réception des fonds ; examiner les chèques impayés de l'exercice",
+          "Document": "Chèques reçus, registre des impayés"
+        },
+        {
+          "no": 10,
+          "Sous-processus": "Encaissements",
+          "tâches clés": "Endosser les chèques reçus",
+          "Risque": "Détournement de chèque au profit d'un tiers",
+          "Criticité brute": "Modérée (6)",
+          "Point de controle": "Endos restrictif immédiat à la réception",
+          "Assertion": "Validité",
+          "contrôle audit": "Inspecter un échantillon de chèques remis ; vérifier la mention et la date d'endos",
+          "Document": "Chèques endossés"
+        },
+        {
+          "no": 11,
+          "Sous-processus": "Encaissements",
+          "tâches clés": "Saisir l'encaissement dans le logiciel",
+          "Risque": "Encaissement de N+1 comptabilisé en N (ou inversement)",
+          "Criticité brute": "Élevée (9)",
+          "Point de controle": "Saisie séance tenante et contrôle des dates de valeur",
+          "Assertion": "Séparation des exercices",
+          "contrôle audit": "Tester les encaissements des 5 derniers jours de N et des 5 premiers de N+1",
+          "Document": "Journal de caisse, relevés bancaires"
+        },
+        {
+          "no": 12,
+          "Sous-processus": "Encaissements",
+          "tâches clés": "Imputer l'encaissement au compte client",
+          "Risque": "Imputation erronée, créance non apurée, lettrage faux",
+          "Criticité brute": "Modérée (6)",
+          "Point de controle": "Lettrage mensuel revu par le Chef Comptable",
+          "Assertion": "Comptabilisation",
+          "contrôle audit": "Rapprocher les reçus avec la balance âgée ; revoir le lettrage",
+          "Document": "Balance âgée, comptes clients"
+        },
+        {
+          "no": 13,
+          "Sous-processus": "Encaissements",
+          "tâches clés": "Respecter le plafond réglementaire des paiements en espèces",
+          "Risque": "Encaissement espèces au-delà du plafond applicable, non-conformité",
+          "Criticité brute": "Modérée (6)",
+          "Point de controle": "Alerte ou blocage au-delà du plafond applicable",
+          "Assertion": "Validité",
+          "contrôle audit": "Analyser les encaissements espèces unitaires élevés ; comparer au plafond applicable",
+          "Document": "Reçus, journal de caisse"
+        },
+        {
+          "no": 14,
+          "Sous-processus": "Encaissements",
+          "tâches clés": "Délivrer le reçu et archiver les pièces",
+          "Risque": "Perte de pièces, impossibilité de justifier les recettes",
+          "Criticité brute": "Élevée (9)",
+          "Point de controle": "Archivage chronologique et accès restreint",
+          "Assertion": "Formalisation",
+          "contrôle audit": "Vérifier la présence et l'archivage des souches et pièces d'un mois",
+          "Document": "Souches de reçus, archives comptables"
+        },
+        {
+          "no": 15,
+          "Sous-processus": "Décaissements et menues dépenses",
+          "tâches clés": "Recevoir et valider la demande de décaissement",
+          "Risque": "Dépense non autorisée ou fictive",
+          "Criticité brute": "Élevée (9)",
+          "Point de controle": "Bon de caisse prénuméroté signé du demandeur et approuvé",
+          "Assertion": "Validité",
+          "contrôle audit": "Sélectionner un échantillon de sorties ; vérifier le bon de caisse et l'approbation",
+          "Document": "Bon de caisse prénuméroté"
+        },
+        {
+          "no": 16,
+          "Sous-processus": "Décaissements et menues dépenses",
+          "tâches clés": "Vérifier le plafond unitaire de décaissement",
+          "Risque": "Fractionnement de dépenses pour contourner le plafond",
+          "Criticité brute": "Élevée (9)",
+          "Point de controle": "Blocage système au-delà du plafond et analyse des fractionnements",
+          "Assertion": "Validité",
+          "contrôle audit": "Analyser les sorties par bénéficiaire et par jour ; identifier les fractionnements",
+          "Document": "Journal de caisse, bons de caisse"
+        },
+        {
+          "no": 17,
+          "Sous-processus": "Décaissements et menues dépenses",
+          "tâches clés": "Contrôler la pièce justificative",
+          "Risque": "Paiement sans pièce probante, rejet fiscal des charges",
+          "Criticité brute": "Élevée (9)",
+          "Point de controle": "Facture ou reçu original conforme pour chaque sortie",
+          "Assertion": "Validité",
+          "contrôle audit": "Rapprocher chaque sortie de l'échantillon avec sa pièce originale",
+          "Document": "Factures, reçus, bons de caisse"
+        },
+        {
+          "no": 18,
+          "Sous-processus": "Décaissements et menues dépenses",
+          "tâches clés": "Payer le bénéficiaire et apposer le cachet PAYÉ",
+          "Risque": "Double paiement de la même pièce",
+          "Criticité brute": "Modérée (6)",
+          "Point de controle": "Cachet PAYÉ daté sur la pièce",
+          "Assertion": "Validité",
+          "contrôle audit": "Rechercher des pièces payées deux fois (même référence, montant, bénéficiaire)",
+          "Document": "Pièces justificatives, brouillard de caisse"
+        },
+        {
+          "no": 19,
+          "Sous-processus": "Décaissements et menues dépenses",
+          "tâches clés": "Apurer les bons de caisse provisoires et avances",
+          "Risque": "Avances non justifiées ou utilisées à titre personnel",
+          "Criticité brute": "Élevée (9)",
+          "Point de controle": "Délai maximal d'apurement et suivi des avances",
+          "Assertion": "Évaluation",
+          "contrôle audit": "Lister les avances ouvertes ; calculer l'ancienneté ; vérifier la justification",
+          "Document": "Bons provisoires, état des avances"
+        },
+        {
+          "no": 20,
+          "Sous-processus": "Décaissements et menues dépenses",
+          "tâches clés": "Enregistrer la sortie et imputer au compte de charge",
+          "Risque": "Mauvaise imputation ou sortie non comptabilisée",
+          "Criticité brute": "Modérée (6)",
+          "Point de controle": "Revue mensuelle des imputations par le Chef Comptable",
+          "Assertion": "Comptabilisation",
+          "contrôle audit": "Rapprocher les sorties avec les écritures et vérifier la classe de compte",
+          "Document": "Journal de caisse, grand-livre"
+        },
+        {
+          "no": 21,
+          "Sous-processus": "Décaissements et menues dépenses",
+          "tâches clés": "Gérer les avances et frais de mission",
+          "Risque": "Avances non remboursées ou frais non justifiés",
+          "Criticité brute": "Modérée (6)",
+          "Point de controle": "Barème et justification des frais de mission",
+          "Assertion": "Évaluation",
+          "contrôle audit": "Rapprocher les notes de frais avec barème et justificatifs",
+          "Document": "Notes de frais, barème interne"
+        },
+        {
+          "no": 22,
+          "Sous-processus": "Arrêté quotidien et inventaire de caisse",
+          "tâches clés": "Effectuer le décompte physique quotidien",
+          "Risque": "Erreur de comptage ou détournement dissimulé",
+          "Criticité brute": "Élevée (9)",
+          "Point de controle": "Comptage contradictoire par coupures en présence du superviseur",
+          "Assertion": "Exhaustivité",
+          "contrôle audit": "Observer un arrêté ; recompter par coupures et rapprocher du solde théorique",
+          "Document": "PV de billetterie"
+        },
+        {
+          "no": 23,
+          "Sous-processus": "Arrêté quotidien et inventaire de caisse",
+          "tâches clés": "Établir le procès-verbal d'arrêté de caisse",
+          "Risque": "PV non établi ou non signé",
+          "Criticité brute": "Modérée (6)",
+          "Point de controle": "PV journalier signé du caissier et du superviseur",
+          "Assertion": "Formalisation",
+          "contrôle audit": "Vérifier l'existence et les signatures des PV sur un mois",
+          "Document": "PV d'arrêté de caisse"
+        },
+        {
+          "no": 24,
+          "Sous-processus": "Arrêté quotidien et inventaire de caisse",
+          "tâches clés": "Rapprocher le solde physique et le solde théorique",
+          "Risque": "Écart non détecté ou masqué",
+          "Criticité brute": "Élevée (9)",
+          "Point de controle": "Rapprochement quotidien avec le brouillard",
+          "Assertion": "Exhaustivité",
+          "contrôle audit": "Recalculer le solde théorique et rapprocher du solde physique",
+          "Document": "Brouillard de caisse, PV"
+        },
+        {
+          "no": 25,
+          "Sous-processus": "Arrêté quotidien et inventaire de caisse",
+          "tâches clés": "Analyser et justifier les écarts de caisse",
+          "Risque": "Écarts récurrents dissimulés par cavalerie",
+          "Criticité brute": "Critique (12)",
+          "Point de controle": "Seuil d'écart toléré et justification écrite visée",
+          "Assertion": "Validité",
+          "contrôle audit": "Analyser l'historique des écarts par caissier ; rechercher les compensations",
+          "Document": "Historique des écarts, fiches de justification"
+        },
+        {
+          "no": 26,
+          "Sous-processus": "Arrêté quotidien et inventaire de caisse",
+          "tâches clés": "Réaliser l'inventaire inopiné de caisse",
+          "Risque": "Absence d'inventaires inopinés, fraude non détectée",
+          "Criticité brute": "Critique (12)",
+          "Point de controle": "Inventaire inopiné mensuel contradictoire",
+          "Assertion": "Exhaustivité",
+          "contrôle audit": "Examiner les PV d'inventaires inopinés ; réaliser un comptage surprise",
+          "Document": "PV d'inventaire inopiné"
+        },
+        {
+          "no": 27,
+          "Sous-processus": "Arrêté quotidien et inventaire de caisse",
+          "tâches clés": "Transmettre le PV et le brouillard au Chef Comptable",
+          "Risque": "Absence de revue hiérarchique",
+          "Criticité brute": "Modérée (6)",
+          "Point de controle": "Visa du Chef Comptable avant intégration au grand-livre",
+          "Assertion": "Formalisation",
+          "contrôle audit": "Vérifier les visas et délais de transmission",
+          "Document": "Brouillard, PV visés"
+        },
+        {
+          "no": 28,
+          "Sous-processus": "Arrêté quotidien et inventaire de caisse",
+          "tâches clés": "Régulariser comptablement les écarts et excédents",
+          "Risque": "Écarts non comptabilisés ou comptabilisés en compensation",
+          "Criticité brute": "Modérée (6)",
+          "Point de controle": "Écriture de régularisation sur compte dédié et justifiée",
+          "Assertion": "Comptabilisation",
+          "contrôle audit": "Vérifier les écritures de régularisation des écarts de l'exercice",
+          "Document": "Écritures de régularisation, PV"
+        },
+        {
+          "no": 29,
+          "Sous-processus": "Remises en banque et suivi des valeurs",
+          "tâches clés": "Préparer les bordereaux de remise",
+          "Risque": "Erreur de montant ou omission de valeurs",
+          "Criticité brute": "Élevée (9)",
+          "Point de controle": "Bordereau en trois exemplaires contrôlé par un second agent",
+          "Assertion": "Exhaustivité",
+          "contrôle audit": "Rapprocher bordereaux, valeurs détenues et écritures de caisse",
+          "Document": "Bordereaux de remise"
+        },
+        {
+          "no": 30,
+          "Sous-processus": "Remises en banque et suivi des valeurs",
+          "tâches clés": "Respecter le délai de remise en banque",
+          "Risque": "Retard exposant au vol, fonds disponibles tardivement",
+          "Criticité brute": "Élevée (9)",
+          "Point de controle": "Remise au plus tard à J+1 et suivi du délai",
+          "Assertion": "Séparation des exercices",
+          "contrôle audit": "Calculer le délai entre encaissement et remise sur un échantillon",
+          "Document": "Bordereaux, relevés bancaires"
+        },
+        {
+          "no": 31,
+          "Sous-processus": "Remises en banque et suivi des valeurs",
+          "tâches clés": "Convoyer et déposer les valeurs à la banque",
+          "Risque": "Vol ou perte lors du dépôt",
+          "Criticité brute": "Élevée (8)",
+          "Point de controle": "Convoyage sécurisé et dépôt contre reçu",
+          "Assertion": "Validité",
+          "contrôle audit": "Examiner les conditions de convoyage et les reçus de dépôt",
+          "Document": "Reçu de dépôt, bordereaux"
+        },
+        {
+          "no": 32,
+          "Sous-processus": "Remises en banque et suivi des valeurs",
+          "tâches clés": "Suivre les reçus et avis de crédit de la banque",
+          "Risque": "Remise non créditée non détectée",
+          "Criticité brute": "Modérée (6)",
+          "Point de controle": "Pointage des remises avec les avis de crédit",
+          "Assertion": "Exhaustivité",
+          "contrôle audit": "Pointer un échantillon de remises avec les relevés bancaires",
+          "Document": "Avis d'opéré, relevés bancaires"
+        },
+        {
+          "no": 33,
+          "Sous-processus": "Remises en banque et suivi des valeurs",
+          "tâches clés": "Établir le rapprochement bancaire",
+          "Risque": "Suspens anciens non apurés, écarts masqués",
+          "Criticité brute": "Élevée (9)",
+          "Point de controle": "Rapprochement mensuel par un comptable indépendant et revue du DAF",
+          "Assertion": "Exhaustivité",
+          "contrôle audit": "Recalculer les états de rapprochement et analyser l'antériorité des suspens",
+          "Document": "États de rapprochement, relevés"
+        },
+        {
+          "no": 34,
+          "Sous-processus": "Remises en banque et suivi des valeurs",
+          "tâches clés": "Traiter les chèques impayés",
+          "Risque": "Créance irrécouvrable, absence de relance",
+          "Criticité brute": "Modérée (6)",
+          "Point de controle": "Suivi des rejets et relance du client",
+          "Assertion": "Évaluation",
+          "contrôle audit": "Examiner les chèques rejetés de l'exercice et les relances",
+          "Document": "Avis de rejet, registre des impayés"
+        },
+        {
+          "no": 35,
+          "Sous-processus": "Sécurité physique et habilitations",
+          "tâches clés": "Conserver les fonds dans un coffre-fort",
+          "Risque": "Vol interne ou externe",
+          "Criticité brute": "Élevée (8)",
+          "Point de controle": "Fonds conservés dans un coffre-fort fermé à clé et combinaison",
+          "Assertion": "Validité",
+          "contrôle audit": "Inspecter physiquement le coffre et vérifier les fonds hors coffre",
+          "Document": "Procédure de gestion de caisse"
+        },
+        {
+          "no": 36,
+          "Sous-processus": "Sécurité physique et habilitations",
+          "tâches clés": "Gérer les clés et les combinaisons",
+          "Risque": "Accès non autorisé suite à duplication ou divulgation",
+          "Criticité brute": "Élevée (8)",
+          "Point de controle": "Clé détenue par le caissier, code par le responsable de régie",
+          "Assertion": "Validité",
+          "contrôle audit": "Interviewer sur la détention des clés ; vérifier le registre et le renouvellement des codes",
+          "Document": "Registre des clés, registre d'ouverture du coffre"
+        },
+        {
+          "no": 37,
+          "Sous-processus": "Sécurité physique et habilitations",
+          "tâches clés": "Habiliter les accès au local de caisse",
+          "Risque": "Intrusion ou accès par personne non habilitée",
+          "Criticité brute": "Modérée (6)",
+          "Point de controle": "Accès biométrique limité aux personnes habilitées",
+          "Assertion": "Validité",
+          "contrôle audit": "Rapprocher la liste des habilités avec les journaux d'accès",
+          "Document": "Liste d'habilitation, journaux d'accès"
+        },
+        {
+          "no": 38,
+          "Sous-processus": "Sécurité physique et habilitations",
+          "tâches clés": "Gérer les profils et droits dans l'ERP",
+          "Risque": "Cumul de fonctions incompatibles, fraude en système",
+          "Criticité brute": "Critique (12)",
+          "Point de controle": "Matrice de séparation des fonctions et revue semestrielle des droits",
+          "Assertion": "Validité",
+          "contrôle audit": "Extraire les profils ; tester les incompatibilités (saisie, validation, paiement)",
+          "Document": "Matrice des droits, journal des habilitations"
+        },
+        {
+          "no": 39,
+          "Sous-processus": "Sécurité physique et habilitations",
+          "tâches clés": "Assurer la vidéosurveillance et la conservation des enregistrements",
+          "Risque": "Absence de preuve en cas de sinistre ou de fraude",
+          "Criticité brute": "Modérée (6)",
+          "Point de controle": "Surveillance continue et conservation des enregistrements",
+          "Assertion": "Formalisation",
+          "contrôle audit": "Vérifier le fonctionnement des caméras et la durée de conservation",
+          "Document": "Journal de maintenance vidéo"
+        },
+        {
+          "no": 40,
+          "Sous-processus": "Sécurité physique et habilitations",
+          "tâches clés": "Assurer les fonds et formaliser le plan de gestion de sinistre",
+          "Risque": "Perte financière non couverte en cas de vol ou sinistre",
+          "Criticité brute": "Élevée (8)",
+          "Point de controle": "Police d'assurance espèces en caisse et en transit adaptée aux plafonds",
+          "Assertion": "Évaluation",
+          "contrôle audit": "Examiner la police et comparer les garanties aux encaisses maximales",
+          "Document": "Police d'assurance, plan de continuité"
+        }
+      ]
+    }
+  ]
+}

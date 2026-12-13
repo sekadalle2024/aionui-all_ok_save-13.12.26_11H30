@@ -1,0 +1,160 @@
+{
+  "Etape mission - Réunion de clôture": [
+    {
+      "table 0 - Signature worksheet": [
+        {
+          "Client": "SICOA SA (Côte d'Ivoire)",
+          "Exercice": "2026",
+          "Preparer": "Kouamé N'GUESSAN (Auditeur Senior Trésorerie)",
+          "Reviewer": "Dr. Amadou DIALLO (Directeur de l'Audit Interne)"
+        }
+      ]
+    },
+    {
+      "table 1": [
+        {
+          "Etape de mission": "Réunion de clôture",
+          "Norme": "11.3 Communication des résultats",
+          "Processus": "Sécurité de la trésorerie caisse",
+          "Source": "RP-CAISSE-2026-001",
+          "Reference": "PV-CLOT-CAISSE-2026-001",
+          "Date séance": "04/12/2026 (10h00 - 12h15)"
+        }
+      ]
+    },
+    {
+      "table 2": [
+        {
+          "OBJECTIFS": "Valider contradictoirement les constats d'audit du processus Sécurité de la trésorerie caisse (Frap-001 à Frap-006 et feuille AA050), arrêter les écritures de régularisation comptable et fixer avec la Direction Financière les responsables et échéances du plan d'action."
+        }
+      ]
+    },
+    {
+      "table 3": [
+        {
+          "no": "1",
+          "Participant": "Dr. Amadou DIALLO",
+          "Fonction": "Directeur de l'Audit Interne (DAI)",
+          "Rôle": "Président de séance — Présentation des constats et arbitrages"
+        },
+        {
+          "no": "2",
+          "Participant": "Monsieur Paul-Henri KOFFI",
+          "Fonction": "Directeur Administratif et Financier (DAF)",
+          "Rôle": "Direction auditée — Validation des engagements et délais"
+        },
+        {
+          "no": "3",
+          "Participant": "Kouamé N'GUESSAN",
+          "Fonction": "Auditeur Senior / Chef de Mission",
+          "Rôle": "Rapporteur — Présentation des feuilles de test AA050 et FRAP"
+        },
+        {
+          "no": "4",
+          "Participant": "Madame Salimata TRAORÉ",
+          "Fonction": "Trésorière Principale Siège & Chef Comptable",
+          "Rôle": "Opérationnel — Réponses techniques et écritures de clôture"
+        }
+      ]
+    },
+    {
+      "table 4": [
+        {
+          "Résultats des tests": "La Direction Administrative et Financière (DAF) reconnaît la matérialité de l'ensemble des 6 constats majeurs et des 4 recommandations comptables issues de la feuille de couverture AA050 (montant total impacté : 1 443 000 FCFA testés dont 720 000 FCFA à ajuster et 95 000 FCFA en limitation). Deux écritures correctives immédiates ont déjà été engagées avant la clôture (Marcory 75 000 FCFA et reclassement Bouaké 800 000 FCFA). Un plan d'action consolidé de 40 recommandations priorisées (P1 à P3) est arrêté d'un commun accord avec échéances s'échelonnant du 11/12/2026 au 30/06/2027."
+        }
+      ]
+    },
+    {
+      "table 5": [
+        {
+          "N°": "1",
+          "Point débattu": "Frap-001 : Absence de double signature (4/10 PV) et déficit de 50 000 FCFA à Treichville",
+          "Position Audit Interne": "Exiger la double signature immédiate, la mise en débet du caissier et la récupération du PV de Korhogo (09.09.2026).",
+          "Réponse / Arbitrage DAF": "Accord total. Note de service signée ce jour ; ordre de recette émis à la DRH pour retenue sur paie de décembre 2026.",
+          "Décision": "Validé sans réserve",
+          "Responsable": "Chef Comptable / DRH",
+          "Échéance": "31/12/2026"
+        },
+        {
+          "N°": "2",
+          "Point débattu": "Frap-002 : Excédent de 2 000 FCFA à Bouaké et dépense de 75 000 FCFA omise à Marcory",
+          "Position Audit Interne": "Régulariser avant arrêté annuel (AJ-CAISSE-01) et imposer la saisie journalière dans Sage 100.",
+          "Réponse / Arbitrage DAF": "Dépense de Marcory comptabilisée ; écriture 7581 de Bouaké validée pour le lot de clôture.",
+          "Décision": "Validé — En cours",
+          "Responsable": "Chef Comptable",
+          "Échéance": "20/12/2026"
+        },
+        {
+          "N°": "3",
+          "Point débattu": "Frap-003 : Reclassement inter-caisses de 800 000 FCFA et apurement du compte 581",
+          "Position Audit Interne": "Passer AJ-CAISSE-02 et bloquer dans Sage 100 la saisie sans code site.",
+          "Réponse / Arbitrage DAF": "AJ-CAISSE-02 exécutée à 100 % ; demande de paramétrage ERP transmise à la DSI.",
+          "Décision": "Validé — Réalisée (écriture)",
+          "Responsable": "Chef Comptable / DSI",
+          "Échéance": "31/01/2027"
+        },
+        {
+          "N°": "4",
+          "Point débattu": "Frap-004 / AA050 : Décaissements de 600 000 FCFA sans pièce ni visa (BC-2026-014)",
+          "Position Audit Interne": "Extourner 600 000 FCFA en charges 605 et bloquer tout décaissement espèces > 100 000 FCFA TTC.",
+          "Réponse / Arbitrage DAF": "Accord sur l'extourne et activation du verrou applicatif dans Sage 100 ; audit disciplinaire interne en cours.",
+          "Décision": "Validé — Priorité P1",
+          "Responsable": "Chef Comptable / DSI",
+          "Échéance": "20/12/2026"
+        },
+        {
+          "N°": "5",
+          "Point débattu": "Frap-005 / AA050 : Reliquat 45 000 FCFA Yopougon & limitation 95 000 FCFA Korhogo",
+          "Position Audit Interne": "Obtenir reversement des 45 000 FCFA et les factures manquantes de Korhogo sous 10 jours.",
+          "Réponse / Arbitrage DAF": "Mise en demeure envoyée aux deux chefs d'agence ; suivi hebdomadaire des avances instauré.",
+          "Décision": "Validé — Suivi renforcé",
+          "Responsable": "DAF / Agence Korhogo",
+          "Échéance": "15/01/2027"
+        },
+        {
+          "N°": "6",
+          "Point débattu": "Frap-006 : Sûreté physique (coffre Bouaké, vidéosurveillance Treichville) & profils ERP",
+          "Position Audit Interne": "Finaliser l'équipement des agences et formaliser la revue semestrielle SoD Sage 100.",
+          "Réponse / Arbitrage DAF": "Coffre commandé (30 %), vidéosurveillance en installation (60 %) ; revue des profils planifiée au T1 2027.",
+          "Décision": "Validé avec échéancier",
+          "Responsable": "DAF / DSI",
+          "Échéance": "31/03/2027"
+        }
+      ]
+    },
+    {
+      "table 6 - Cross references documentaire": [
+        {
+          "no": "1",
+          "Cross references": "[RP-01]",
+          "Document": "Rapport provisoire d'audit du processus Sécurité de la trésorerie caisse (RP-CAISSE-2026-001)",
+          "Client": "SICOA SA",
+          "Exercice": "2026"
+        },
+        {
+          "no": "2",
+          "Cross references": "[AA050]",
+          "Document": "Feuille de couverture AA050 — Décaissements et pièces justificatives",
+          "Client": "SICOA SA",
+          "Exercice": "2026"
+        },
+        {
+          "no": "3",
+          "Cross references": "[SR-01]",
+          "Document": "Tableau consolidé de suivi des 40 recommandations (Suivi-recos-001)",
+          "Client": "SICOA SA",
+          "Exercice": "2026"
+        }
+      ]
+    },
+    {
+      "table 8 - Revue manager": [
+        {
+          "no": "1",
+          "Superviseur": "Le présent PV vaut validation officielle des constats et engage le passage en Rapport Final (Norme 15.1).",
+          "Preparer": "Rapport final édité et transmis au DG et au Comité d'Audit ; matrice de suivi des 40 recos chargée dans E-audit pro."
+        }
+      ]
+    }
+  ]
+}

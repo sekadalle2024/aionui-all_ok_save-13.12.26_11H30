@@ -1,0 +1,245 @@
+{
+  "Etape mission - Collecte documentaire": [
+    {
+      "table 1": {
+        "Etape de mission": "Collecte documentaire",
+        "Norme": "13.1 Communication relative à la mission",
+        "Processus": "Sécurité de la trésorerie caisse",
+        "Source": "CART-CAISSE-001",
+        "Reference": "COLL-CAISSE-001"
+      }
+    },
+    {
+      "table 1b - Modélisation design": [
+        {
+          "Niveau 1 (entête)": "Périmètre audité",
+          "Niveau 2 (colonnes regroupées)": [
+            "Processus",
+            "document"
+          ]
+        },
+        {
+          "Niveau 1 (entête)": "Acteurs & Transmission",
+          "Niveau 2 (colonnes regroupées)": [
+            "Direction",
+            "operationnel"
+          ]
+        }
+      ]
+    },
+    {
+      "table 2": [
+        {
+          "no": 1,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "document": "Manuel des procédures administratives, comptables et financières (chapitre Trésorerie & Caisse)",
+          "Direction": "Direction Administrative et Financière (DAF)",
+          "operationnel": "Trésorière Principale Siège"
+        },
+        {
+          "no": 2,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "document": "Note de service fixant les plafonds d'encaisse autorisés par site (Siège, Vridi, San-Pédro, Bouaké, agences)",
+          "Direction": "Direction Générale (DG) / DAF",
+          "operationnel": "Directeur Administratif et Financier"
+        },
+        {
+          "no": 3,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "document": "Grille officielle des délégations de pouvoirs et spécimens de signatures bancaires",
+          "Direction": "Direction Générale (DG)",
+          "operationnel": "Secrétaire Général / DAF"
+        },
+        {
+          "no": 4,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "document": "Prévisions hebdomadaires des besoins en numéraire validées sur l'exercice 2026",
+          "Direction": "Direction Administrative et Financière (DAF)",
+          "operationnel": "Trésorière Principale Siège"
+        },
+        {
+          "no": 5,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "document": "Bons de demande d'approvisionnement et de nivellement des caisses (souches et validations)",
+          "Direction": "Direction Administrative et Financière (DAF)",
+          "operationnel": "Caissier Principal / Responsables d'agence"
+        },
+        {
+          "no": 6,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "document": "Talons de chèques barrés et ordres de virement de nivellement de caisse",
+          "Direction": "Direction Administrative et Financière (DAF)",
+          "operationnel": "Trésorière Principale Siège"
+        },
+        {
+          "no": 7,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "document": "Grand-Livre du compte 581000 (Virements internes) et états d'apurement mensuels",
+          "Direction": "Direction Comptable",
+          "operationnel": "Chef Comptable / Comptable Trésorerie"
+        },
+        {
+          "no": 8,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "document": "Contrat avec la société agréée de transport de fonds et bordereaux de convoyage sécurisé",
+          "Direction": "Direction des Moyens Généraux / DAF",
+          "operationnel": "Responsable Sécurité / Trésorier"
+        },
+        {
+          "no": 9,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "document": "Procès-verbaux de réception contradictoire des fonds convoyés aux caisses",
+          "Direction": "Direction Administrative et Financière (DAF)",
+          "operationnel": "Caissier Principal / Superviseur de caisse"
+        },
+        {
+          "no": 10,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "document": "Journal de caisse et brouillard informatique Sage 100 Trésorerie (comptes 5711 et 5712)",
+          "Direction": "Direction Comptable",
+          "operationnel": "Comptable Trésorerie"
+        },
+        {
+          "no": 11,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "document": "Souches et états d'extraction des reçus d'encaissement séquentiels (ventes au comptant)",
+          "Direction": "Direction Commerciale / DAF",
+          "operationnel": "Caissier Guichet / Facturier"
+        },
+        {
+          "no": 12,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "document": "Registre des contrôles d'authenticité des billets et fiches d'incidents faux billets",
+          "Direction": "Direction Administrative et Financière (DAF)",
+          "operationnel": "Caissiers Siège et Agences"
+        },
+        {
+          "no": 13,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "document": "Registre de réception, d'endossement restrictif et de garde des chèques clients reçus au guichet",
+          "Direction": "Direction Administrative et Financière (DAF)",
+          "operationnel": "Caissier Principal"
+        },
+        {
+          "no": 14,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "document": "États de réconciliation quotidiens entre factures au comptant, bons de livraison et encaissements",
+          "Direction": "Contrôle de Gestion / Commercial",
+          "operationnel": "Contrôleur de Gestion Opérationnel"
+        },
+        {
+          "no": 15,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "document": "Paramétrage des droits de verrouillage des périodes comptables dans Sage 100",
+          "Direction": "Direction des Systèmes d'Information (DSI)",
+          "operationnel": "Administrateur ERP Sage 100"
+        },
+        {
+          "no": 16,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "document": "Liasses de bons de caisse pré-numérotés visés et factures originales acquittées (échantillon 2026)",
+          "Direction": "Direction Administrative et Financière (DAF)",
+          "operationnel": "Caissier Principal / Contrôleur Budgétaire"
+        },
+        {
+          "no": 17,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "document": "Extractions des décaissements en espèces par bénéficiaire et par date (détection fractionnements > 100 000 FCFA)",
+          "Direction": "Direction des Systèmes d'Information (DSI)",
+          "operationnel": "Administrateur ERP / Chef Comptable"
+        },
+        {
+          "no": 18,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "document": "Journal des écritures d'imputation de charges payées par caisse (comptes 605, 61, 624, 628)",
+          "Direction": "Direction Comptable",
+          "operationnel": "Chef Comptable"
+        },
+        {
+          "no": 19,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "document": "État nominatif hebdomadaire d'ancienneté et d'apurement des bons de caisse provisoires et avances",
+          "Direction": "Direction Administrative et Financière (DAF)",
+          "operationnel": "Trésorière Principale Siège"
+        },
+        {
+          "no": 20,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "document": "Dossiers physiques de pièces justificatives annulées par le cachet humide 'PAYÉ PAR CAISSE'",
+          "Direction": "Direction Administrative et Financière (DAF)",
+          "operationnel": "Caissier Principal"
+        },
+        {
+          "no": 21,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "document": "Procès-verbaux quotidiens de billetterie contradictoire établis à 16h30 sur l'exercice 2026",
+          "Direction": "Direction Administrative et Financière (DAF)",
+          "operationnel": "Caissier et Superviseur de caisse"
+        },
+        {
+          "no": 22,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "document": "Procès-verbaux d'inventaires physiques inopinés de caisse (Siège, Vridi, San-Pédro, Bouaké, Korhogo, Treichville)",
+          "Direction": "Direction de l'Audit Interne (DAI) / DAF",
+          "operationnel": "Contrôleur de Gestion / Auditeur Interne"
+        },
+        {
+          "no": 23,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "document": "Grand-Livre des comptes d'écarts de caisse et fiches de justification des différences constatées",
+          "Direction": "Direction Comptable",
+          "operationnel": "Chef Comptable"
+        },
+        {
+          "no": 24,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "document": "Bordereaux de remise en banque d'espèces et de chèques visés par les guichets bancaires",
+          "Direction": "Direction Administrative et Financière (DAF)",
+          "operationnel": "Trésorière Principale Siège"
+        },
+        {
+          "no": 25,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "document": "Relevés bancaires certifiés (comptes 521) et états de rapprochement bancaire bimensuels",
+          "Direction": "Direction Comptable / DAF",
+          "operationnel": "Comptable Trésorerie"
+        },
+        {
+          "no": 26,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "document": "Balance Générale au 30.11.2026 et Lead Sheet des comptes de trésorerie (classe 5)",
+          "Direction": "Direction Comptable",
+          "operationnel": "Chef Comptable"
+        },
+        {
+          "no": 27,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "document": "Registre de détention des clés mécaniques, combinaisons secrètes et logs biométriques du local caisse",
+          "Direction": "Direction des Moyens Généraux / DAF",
+          "operationnel": "Responsable de régie / Agent de sécurité"
+        },
+        {
+          "no": 28,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "document": "Extractions des journaux de vidéosurveillance du guichet et politique de conservation 90 jours",
+          "Direction": "Direction des Systèmes d'Information (DSI)",
+          "operationnel": "Responsable Infrastructures & Sûreté"
+        },
+        {
+          "no": 29,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "document": "Matrice des profils utilisateurs, matrice SoD et logs d'audit informatique Sage 100 Trésorerie",
+          "Direction": "Direction des Systèmes d'Information (DSI)",
+          "operationnel": "Administrateur Sécurité SI"
+        },
+        {
+          "no": 30,
+          "Processus": "Sécurité de la trésorerie caisse",
+          "document": "Polices d'assurance 'Vol espèces en coffre et transport de fonds' avec avenants de couverture 2026",
+          "Direction": "Direction Administrative et Financière (DAF)",
+          "operationnel": "Directeur Administratif et Financier"
+        }
+      ]
+    }
+  ]
+}

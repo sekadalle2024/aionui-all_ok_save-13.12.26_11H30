@@ -1,0 +1,792 @@
+{
+  "titre": "FAQ Officielle de la Suite E-audit : 100 Questions-Réponses pour Maîtriser le Logiciel, son Interface et ses Commandes",
+  "version": "1.0",
+  "public_cible": [
+    "Directeur de l'audit interne",
+    "Responsable audit interne",
+    "Manager audit groupe",
+    "Chef de mission audit interne",
+    "Auditeur interne senior",
+    "Responsable service inspection"
+  ],
+  "objectifs": [
+    "Comprendre l'utilité de chaque logiciel de la suite E-audit et des outils du menu Démarrer",
+    "Maîtriser chaque fenêtre, barre d'outils et bouton de l'interface",
+    "Savoir lancer une étape de mission manuellement avec les boutons ou en adaptant les commandes",
+    "Comprendre chaque variable et option avancée pour produire des livrables conformes aux normes du CRIPP"
+  ],
+  "total_domaines": 10,
+  "total_questions": 100,
+  "domaines": [
+    {
+      "domaine_numero": 1,
+      "titre": "Découverte de la suite E-audit et bénéfices métier",
+      "plage_questions": "Q1 à Q10",
+      "questions": [
+        {
+          "numero": 1,
+          "code": "Q1",
+          "question": "Qu'est-ce que la suite E-audit et à qui s'adresse-t-elle ?",
+          "reponse": "E-audit est une suite de logiciels d'automatisation conçue pour les métiers de l'audit interne, du contrôle interne, de la gestion des risques et de la révision comptable. Elle se présente comme un espace de discussion simple où vous envoyez une demande (via un bouton ou une commande écrite) pour obtenir en quelques secondes des tableaux structurés, des feuilles de test, des FRAP ou des rapports complets. Elle s'adresse aux directions d'audit interne, aux inspections générales, aux contrôleurs permanents et aux cabinets d'audit.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 2,
+          "code": "Q2",
+          "question": "Quels sont les 6 principaux logiciels de la suite et que fait chacun d'eux ?",
+          "reponse": "La suite réunit 6 logiciels dans une même interface : 1) E-audit pro, pour conduire les missions d'audit interne et d'évaluation du contrôle interne grâce à 1 000 contrôles et une méthode en 3 phases et 15 étapes ; 2) E-contrôle (E-surveillance permanente), pour les contrôles permanents de niveaux 1 et 2 avec 1 200 contrôles ; 3) E-cartographie, pour évaluer la maîtrise des risques et générer cartographie, plan d'action et programme de travail en 1 minute (jusqu'à 1 000 risques par cycle) ; 4) E-audit plan (E-audit manager), pour bâtir le plan annuel d'audit en 1 minute à partir d'une cartographie Excel ; 5) E-révision (E-audit révision), pour réviser les comptes sur 25 cycles comptables (industrie/services, banque, assurance) ; 6) E-CIA exam, pour préparer la certification CIA avec des cours en français et un simulateur de 1 000 questions-réponses par partie.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 3,
+          "code": "Q3",
+          "question": "Pourquoi le menu « Démarrer » affiche-t-il 11 choix alors que la suite repose sur 6 logiciels ?",
+          "reponse": "Dans le menu Démarrer, les 6 logiciels principaux sont complétés par des accès directs pratiques pour aller plus vite au quotidien. E-CIA exam est divisé en 3 entrées distinctes (E-CIA exam part 1, part 2 et part 3) pour réviser directement la partie souhaitée. Trois outils complémentaires s'ajoutent également : E-Data analyst pour l'analyse de données, E-Syscohada révisé pour les vérifications liées aux règles comptables OHADA révisées, et Bibliothèque pour retrouver vos ressources et modèles de travail.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 4,
+          "code": "Q4",
+          "question": "Quels résultats concrets E-audit permet-il d'obtenir dans mon quotidien ?",
+          "reponse": "Avec E-audit, une mission d'audit qui prenait habituellement deux semaines peut être exécutée en 3 jours. Vous pouvez augmenter d'environ 40 % le nombre de missions réalisées dans votre plan annuel tout en assurant une couverture plus large des zones à risques. L'élaboration du plan annuel passe de 1 à 2 mois de réflexion à 1 minute de traitement, la formation des auditeurs juniors est fortement accélérée et les managers suivent les travaux et recommandations en temps réel.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 5,
+          "code": "Q5",
+          "question": "Comment E-audit garantit-il la conformité avec les normes internationales d'audit interne (CRIPP) ?",
+          "reponse": "La méthodologie du logiciel suit directement les exigences du Cadre de Référence International des Pratiques Professionnelles (CRIPP) de l'IIA. Chaque livrable généré dans E-audit pro affiche un tableau d'en-tête rappelant la norme correspondante : par exemple la Norme 13.6 pour le programme de travail, la Norme 14.6 pour la feuille de couverture, la Norme 14.3 pour la FRAP, la Norme 14.2 pour la synthèse des FRAP, la Norme 14.5 pour le rapport provisoire, la Norme 11.3 pour la réunion de clôture, la Norme 15.1 pour le rapport final et la Norme 15.2 pour le suivi des recommandations. E-audit plan s'appuie également sur l'approche par les risques (Normes 2010 / 9.4).",
+          "exemple_commande": null
+        },
+        {
+          "numero": 6,
+          "code": "Q6",
+          "question": "Faut-il savoir programmer ou maîtriser un langage informatique pour utiliser E-audit ?",
+          "reponse": "Non, aucune compétence informatique particulière n'est nécessaire. Vous pouvez piloter toute votre mission uniquement avec la souris grâce au bouton Démarrer qui prépare les instructions à votre place. Lorsque vous voudrez personnaliser un tableau, il vous suffira de modifier quelques mots en français courant (comme le nom du processus ou le nombre de lignes souhaité).",
+          "exemple_commande": null
+        },
+        {
+          "numero": 7,
+          "code": "Q7",
+          "question": "Quelle est la différence entre E-audit pro, E-contrôle et E-révision ?",
+          "reponse": "E-audit pro est destiné à l'audit interne (3e ligne de maîtrise) pour conduire des missions de bout en bout sur les processus opérationnels (préparation, réalisation, conclusion). E-contrôle est conçu pour la surveillance permanente (contrôles de niveaux 1 et 2 effectués par les opérationnels, chefs d'agence ou contrôleurs permanents). E-révision est dédié à la révision des comptes et à l'audit comptable et financier (contrôle des balances, tests d'arrêté des comptes, revue analytique).",
+          "exemple_commande": null
+        },
+        {
+          "numero": 8,
+          "code": "Q8",
+          "question": "Quel logiciel ouvrir selon le travail que je dois réaliser aujourd'hui ?",
+          "reponse": "Si vous auditez un processus comme la sécurité de la caisse ou les achats, ouvrez E-audit pro. Si vous évaluez les risques d'un service pour bâtir sa carte des risques, ouvrez E-cartographie. Si vous préparez le programme annuel des missions d'audit, ouvrez E-audit plan. Si vous contrôlez les comptes et les pièces comptables avant la clôture annuelle, ouvrez E-révision. Pour les vérifications périodiques de contrôle permanent (niveaux 1 et 2), choisissez E-contrôle, et pour préparer l'examen CIA, choisissez E-CIA exam.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 9,
+          "code": "Q9",
+          "question": "La suite est-elle adaptée aux réalités des entreprises, banques et assurances en Afrique de l'Ouest ?",
+          "reponse": "Oui. La suite tient compte des pratiques et des normes de gestion utilisées dans l'espace OHADA. Elle intègre notamment l'accès dédié E-Syscohada révisé, des exemples ancrés dans le contexte régional (inventaires de caisse en FCFA, rapprochements bancaires, contrôle des pièces) ainsi que des feuilles de travail spécifiques aux secteurs industrie/services, banque et assurance dans E-révision.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 10,
+          "code": "Q10",
+          "question": "Comment E-audit aide-t-il un responsable ou chef de mission à encadrer des auditeurs juniors ?",
+          "reponse": "Un auditeur débutant perd souvent beaucoup de temps à chercher comment structurer son programme de travail ou sa feuille de test. Avec E-audit, il dispose de trames prêtes à l'emploi, du mode Methodo qui lui explique étape par étape ce qu'il faut vérifier et pourquoi, et du mode Demo qui lui montre un test rempli de A à Z avec écarts, pointages et conclusions justifiées. Le manager peut aussi revoir les dossiers en temps réel sans attendre la fin de la mission.",
+          "exemple_commande": null
+        }
+      ]
+    },
+    {
+      "domaine_numero": 2,
+      "titre": "Connexion, création de compte et configuration initiale",
+      "plage_questions": "Q11 à Q18",
+      "questions": [
+        {
+          "numero": 11,
+          "code": "Q11",
+          "question": "Comment se connecter sur la fenêtre d'accueil « Bienvenue sur E-audit » ?",
+          "reponse": "Sur l'écran de connexion, saisissez votre adresse dans le champ « Email », puis tapez votre mot de passe dans le champ « Mot de passe ». Si vous voulez vérifier votre saisie, cliquez sur le petit œil à droite du champ mot de passe. Cliquez ensuite sur le bouton rose « Se connecter » pour accéder à votre espace de travail.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 12,
+          "code": "Q12",
+          "question": "À quoi sert le bouton « Accès Administrateur » sous le bouton de connexion ?",
+          "reponse": "Le bouton gris « Accès Administrateur » est réservé aux responsables techniques ou administrateurs chargés de gérer les comptes utilisateurs et les réglages généraux de l'organisation. Pour mener vos missions d'audit au quotidien, utilisez simplement « Se connecter » ou « Créer un nouveau compte ».",
+          "exemple_commande": null
+        },
+        {
+          "numero": 13,
+          "code": "Q13",
+          "question": "Comment créer un nouveau compte et quelles sont les 4 étapes de l'assistant de configuration ?",
+          "reponse": "Cliquez sur « Créer un nouveau compte » sur l'écran d'accueil pour ouvrir l'assistant « Configuration de E-audit », matérialisé par 4 barres de progression en haut : 1) Renseignez votre nom ou prénom (« Comment devons-nous vous appeler ? ») puis cliquez sur Continuer ; 2) Saisissez votre adresse e-mail (« Comment pouvons-nous vous contacter ? ») puis cliquez sur Continuer ; 3) Créez votre mot de passe sécurisé puis cliquez sur Continuer ; 4) Choisissez votre thème visuel puis cliquez sur le bouton rose « Lancer E-audit ». Le bouton « Retour » permet à tout moment de revenir à l'étape précédente.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 14,
+          "code": "Q14",
+          "question": "Comment est utilisée mon adresse e-mail lors de l'inscription ?",
+          "reponse": "Comme indiqué à l'étape 2 de la configuration, votre adresse e-mail est enregistrée localement et n'est jamais partagée à l'extérieur. Elle sert à identifier votre profil et à conserver vos préférences d'utilisation d'un appareil à l'autre. Votre nom, quant à lui, s'affiche en haut à droite de l'écran et à côté de vos envois dans l'espace de discussion.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 15,
+          "code": "Q15",
+          "question": "Quel thème choisir à l'étape 4 : Mode Sombre, Mode Clair ou Système par défaut ?",
+          "reponse": "Trois choix vous sont proposés : « Mode Sombre » offre un fond foncé plus reposant pour les yeux lors de longues séances ou dans une pièce peu éclairée ; « Mode Clair » affiche une interface blanche lumineuse idéale en journée ; « Système par défaut » reprend automatiquement le thème déjà réglé sur votre ordinateur. Choisissez celui qui vous offre le meilleur confort de lecture.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 16,
+          "code": "Q16",
+          "question": "Puis-je changer de thème ou modifier mes préférences après avoir lancé E-audit ?",
+          "reponse": "Oui, à tout moment. Vous pouvez basculer de thème en un clic depuis l'icône en forme de palette de peinture située dans la barre tout en haut de l'écran, ou accéder à l'ensemble de vos réglages en cliquant sur « Settings » tout en bas du menu de gauche.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 17,
+          "code": "Q17",
+          "question": "Comment se déconnecter proprement à la fin d'une session de travail ?",
+          "reponse": "Cliquez sur l'icône située tout en haut à droite de l'écran (à droite de votre nom d'utilisateur), représentant une porte avec une flèche pointant vers l'extérieur. Se déconnecter lorsque vous quittez votre poste est une bonne pratique essentielle pour protéger la confidentialité de vos constats d'audit (Norme 5.2 du CRIPP).",
+          "exemple_commande": null
+        },
+        {
+          "numero": 18,
+          "code": "Q18",
+          "question": "Comment ouvrir une nouvelle discussion pour séparer mes différentes missions d'audit ?",
+          "reponse": "À l'ouverture du logiciel, l'écran central affiche le logo E-audit et attend votre première commande : chaque discussion correspond à un fil de travail. Pour garder des dossiers propres et faciles à relire, utilisez un fil de discussion par mission ou par processus audité (par exemple un fil pour « Sécurité caisse Agence Plateau » et un autre pour « Rapprochements bancaires »), et classez vos éléments via les menus Chat et Dossier à gauche.",
+          "exemple_commande": null
+        }
+      ]
+    },
+    {
+      "domaine_numero": 3,
+      "titre": "Prise en main de l'interface, des fenêtres et des boutons",
+      "plage_questions": "Q19 à Q30",
+      "questions": [
+        {
+          "numero": 19,
+          "code": "Q19",
+          "question": "Comment est organisée l'interface principale de E-audit ?",
+          "reponse": "La fenêtre de travail est organisée en 4 zones claires : 1) Le menu latéral gauche pour naviguer entre votre tableau de bord, vos discussions, vos dossiers et vos bases de données ; 2) La barre supérieure pour ajuster l'affichage des tableaux, le thème, les notifications et votre compte ; 3) La zone centrale où s'affichent vos commandes à droite et les tableaux produits par E-audit à gauche ; 4) La barre de saisie en bas accompagnée des boutons d'ajout de pièces, du menu Démarrer et du micro.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 20,
+          "code": "Q20",
+          "question": "À quoi servent les 5 rubriques du menu gauche : Dashboard, Chat, Dossier, Database et Gestion Électro ?",
+          "reponse": "« Dashboard » affiche vos tableaux de bord et indicateurs de suivi des missions et des auditeurs ; « Chat » (surligné en rose lorsqu'il est ouvert) est l'écran principal où vous envoyez vos commandes et obtenez vos livrables ; « Dossier » permet de retrouver l'organisation de vos dossiers de mission et dossiers permanents ; « Database » regroupe les données de référence stockées dans votre espace de travail ; « Gestion Électro » sert au classement et à l'archivage électronique de vos pièces justificatives.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 21,
+          "code": "Q21",
+          "question": "Que trouve-t-on dans « Settings » et « Help » tout en bas du menu gauche ?",
+          "reponse": "« Settings » (icône roue crantée) rassemble les paramètres personnels de votre compte et les options de l'interface. « Help » (icône point d'interrogation) donne accès aux guides d'aide pour vous accompagner si vous avez un doute sur une manipulation.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 22,
+          "code": "Q22",
+          "question": "Comment élargir ou réduire la taille des tableaux d'audit générés à l'écran ?",
+          "reponse": "Cliquez sur le premier bouton encadré en haut à droite (l'icône d'écran d'ordinateur) pour ouvrir le menu « Mode d'affichage ». Trois options s'affichent : « Wide screen » qui élargit au maximum les tableaux (très pratique pour les feuilles de test ou cartographies à nombreuses colonnes), « Middle screen » qui propose une largeur intermédiaire (-10 %), et « Normal screen » qui conserve la largeur standard des tableaux.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 23,
+          "code": "Q23",
+          "question": "À quoi servent les autres icônes situées dans la barre en haut à droite ?",
+          "reponse": "Juste à droite du Mode d'affichage, vous trouvez : l'icône palette de peinture pour changer de thème (clair/sombre), l'icône écran pour ajuster la vue de l'espace de travail, la cloche pour consulter vos notifications, votre profil (bonhomme rose suivi de votre nom) pour vérifier le compte actif, et enfin la porte avec flèche pour vous déconnecter.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 24,
+          "code": "Q24",
+          "question": "Que signifient le message « I am thinking.. », le bouton bleu « Automatisation E-audit » et le carré rouge ?",
+          "reponse": "Dès que vous lancez une commande, l'indication « I am thinking.. » et un bouton bleu animé « Automatisation E-audit » apparaissent au centre : le logiciel est en train d'analyser votre demande et de construire vos tableaux. Pendant ce temps, le bouton d'envoi en bas à droite devient un carré rouge (Stop) sur lequel vous pouvez cliquer à tout moment pour arrêter la génération si vous souhaitez corriger votre commande.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 25,
+          "code": "Q25",
+          "question": "Comment se présentent les livrables générés dans le Chat ?",
+          "reponse": "Les réponses sont présentées sous forme de tableaux professionnels à en-tête rouge bordeaux très faciles à lire : un premier tableau à 2 colonnes (Rubrique / Description) qui précise l'étape de mission, la norme CRIPP applicable, la méthode et la référence (ex. : Programme-001), suivi d'un second tableau détaillé et numéroté ligne par ligne (no 1, 2, 3...) contenant les colonnes demandées.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 26,
+          "code": "Q26",
+          "question": "À quoi servent les petites icônes au-dessus d'une réponse et la flèche vers le bas en bas à droite ?",
+          "reponse": "Juste à côté de l'horodatage d'une réponse (ex. : « E-audit 13:59 »), l'icône à deux feuilles permet de copier la réponse en un clic, et l'icône de flèche en cercle permet de régénérer le résultat pour obtenir une nouvelle proposition. Quant au bouton rond avec une flèche vers le bas situé au-dessus de la barre de saisie à droite, il vous ramène instantanément tout en bas de la conversation après avoir consulté un long tableau.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 27,
+          "code": "Q27",
+          "question": "Comment utiliser la barre de saisie et l'icône trombone ?",
+          "reponse": "La barre blanche en bas de l'écran affiche par défaut le texte indicatif « /Demarrer E-audit pro ». C'est dans cette zone que vous tapez ou collez vos commandes (ou que le menu Démarrer les insère automatiquement). L'icône trombone située à gauche de cette barre sert à joindre un fichier de votre ordinateur (Excel, Word, PDF) avant de cliquer sur la flèche rose pour envoyer votre demande.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 28,
+          "code": "Q28",
+          "question": "À quoi servent les boutons placés juste sous la barre de saisie ?",
+          "reponse": "Sous la barre de saisie se trouve une barre d'outils rapide contenant : 3 icônes à gauche (ajouter une image comme un bon de caisse scanné, joindre un document de travail, et ouvrir l'icône palette de personnalisation), le bouton central « ▶ Démarrer » (qui devient rouge bordeaux une fois ouvert pour afficher les logiciels et leurs modes), et l'icône microphone à droite pour dicter votre demande à la voix.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 29,
+          "code": "Q29",
+          "question": "Peut-on exporter les tableaux, FRAP et rapports hors de E-audit ?",
+          "reponse": "Oui. Vous pouvez exporter les travaux et rapports générés au format Word ou PDF. L'export en Word reste entièrement modifiable : vous pouvez ainsi l'intégrer dans vos modèles internes, y apposer le logo de votre organisation ou y ajouter des remarques avant diffusion.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 30,
+          "code": "Q30",
+          "question": "Puis-je réutiliser les programmes de travail déjà existants dans mon service ?",
+          "reponse": "Oui. Dans E-audit pro et E-contrôle, vous pouvez importer et intégrer les programmes de travail déjà utilisés dans votre entreprise ou votre cabinet, afin de combiner vos pratiques internes avec l'automatisation du logiciel.",
+          "exemple_commande": null
+        }
+      ]
+    },
+    {
+      "domaine_numero": 4,
+      "titre": "Le bouton Démarrer et les différents modes d'exécution",
+      "plage_questions": "Q31 à Q40",
+      "questions": [
+        {
+          "numero": 31,
+          "code": "Q31",
+          "question": "Comment fonctionne le bouton « Démarrer » et son parcours en 4 niveaux ?",
+          "reponse": "En cliquant sur « ▶ Démarrer », le menu « Menu Démarrer » s'ouvre et vous guide en 4 étapes successives : 1) Choisissez le logiciel (ex. : E-audit pro) ; 2) Choisissez la phase de mission (ou le cycle comptable dans E-révision) ; 3) Choisissez l'étape précise (ou le test comptable) ; 4) Choisissez le mode d'exécution. Dès que vous cliquez sur le mode, la commande complète prête à l'emploi apparaît automatiquement dans la barre de saisie.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 32,
+          "code": "Q32",
+          "question": "Vaut-il mieux générer une étape manuellement via les boutons ou en écrivant les commandes ?",
+          "reponse": "Les deux approches se complètent. La méthode manuelle via le bouton Démarrer est idéale pour aller vite et ne jamais oublier une variable obligatoire : le logiciel remplit la commande type pour vous. La méthode par commande écrite (ou modifiée) vous donne encore plus de précision lorsque vous voulez choisir exactement vos colonnes, ajouter des consignes ciblées ou fixer un calcul particulier sur une feuille de test.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 33,
+          "code": "Q33",
+          "question": "À quoi sert le mode « Normal » et quand l'utiliser ?",
+          "reponse": "Le mode Normal lance la commande la plus simple et la plus directe pour obtenir immédiatement le livrable standard de l'étape choisie. Utilisez-le lorsque les colonnes par défaut du logiciel répondent à votre besoin et que vous souhaitez gagner un maximum de temps.",
+          "exemple_commande": "[Command] = Programme de travail\n[Processus] = inventaire de caisse\n[Nb de lignes] = 25"
+        },
+        {
+          "numero": 34,
+          "code": "Q34",
+          "question": "Qu'apporte le mode « Avancé » par rapport au mode Normal ?",
+          "reponse": "Le mode Avancé vous ouvre toutes les options de personnalisation dans la commande. Il permet notamment de choisir précisément l'ordre et le nom des colonnes avec [Modele], d'ajouter des colonnes en plus avec [Extension], de donner des instructions précises avec [Directive], de fixer le format de criticité avec [Matrice de criticite] ou d'ajouter vos propres variables.",
+          "exemple_commande": "[Command] = Programme de travail\n[Processus] = inventaire de caisse\n[Modele] : Point de controle, Risque, assertion, anomalie courantes, document\n[Extension] = objectif de controle, document\n[Directive] = Cibler uniquement les operations d'inventaire de caisse en priorite\n[Nb de lignes] = 20"
+        },
+        {
+          "numero": 35,
+          "code": "Q35",
+          "question": "Quelle est la différence entre le « Mode Document » et le « Mode Database » ?",
+          "reponse": "Le Mode Document s'utilise lorsque vous joignez un fichier dans le chat via le trombone (par exemple un manuel de procédures PDF, une balance comptable Excel ou vos FRAP) : E-audit base sa réponse sur le contenu de ce document. Le Mode Database s'utilise lorsque vos données de référence sont déjà enregistrées dans votre espace Database (menu de gauche) : E-audit va directement chercher les informations dans cet espace de travail.",
+          "exemple_commande": "[Command] = Etape de mission\n[Processus] = rapprochements bancaires\n[Etape précédente] = Cartographie des risques\n[Etape de mission] = Collecte documentaire\n[Modele] : Processus, document, Direction, operationnel\n[Router] = Document\n[Nb de lignes] = 30"
+        },
+        {
+          "numero": 36,
+          "code": "Q36",
+          "question": "À quoi servent les modes « Methodo audit » (ou « Methodo revision ») et « Guide des commandes » ?",
+          "reponse": "Ce sont deux modes d'accompagnement et de formation. « Methodo audit » (ou « Methodo revision » dans E-révision) vous explique en détail comment conduire l'étape selon les normes professionnelles et quels points surveiller sur le terrain. « Guide des commandes » vous explique à quoi sert chaque ligne et chaque variable de la commande affichée, afin de vous aider à la personnaliser sans hésitation.",
+          "exemple_commande": "[Command] = Etape de mission\n[Processus] = rapprochements bancaires\n[Etape précédente] = Cartographie des risques\n[Etape de mission] = Collecte documentaire\n- [Methodo audit] : Activate\n[Nb de lignes] = 30"
+        },
+        {
+          "numero": 37,
+          "code": "Q37",
+          "question": "Comment fonctionne le mode « Demo » ?",
+          "reponse": "Le mode Demo est activé par la ligne [Demo] = Activate. Au lieu de vous fournir une feuille de travail vierge, il remplit automatiquement le tableau avec des exemples concrets et réalistes (montants chiffrés, écarts positifs/négatifs/nuls, assertions en anomalie, signes de pointage et conclusions), accompagnés d'un tableau d'explication ligne par ligne pour vous montrer la logique exacte d'un test d'audit réussi.",
+          "exemple_commande": "[Command] = Couverture\n[Processus] = Sécurité trésorerie\n[Contrôle] = Verifier l exhaustivite des inventaires de caisse\n[Modele de test] = no, compte, site, libelle, solde BG, Solde Pv inventaire\n[Nb de lignes] = 15\n[Demo] = Activate"
+        },
+        {
+          "numero": 38,
+          "code": "Q38",
+          "question": "À quoi sert le mode « Papier de travail » dans E-révision ?",
+          "reponse": "Le mode Papier de travail génère une feuille de couverture complète répondant aux standards des cabinets d'audit financier. Il active automatiquement les schémas de calcul, les renvois documentaires et croisés (verticale, horizontale, libre), les totalisations, les légendes explicatives, les zones de signature de l'auditeur et la case de revue du manager.",
+          "exemple_commande": "[Command] = /feuille couverture\n[Processus] = Trésorerie\n[test] = AA200\n[reference] = Caisse\n[Papier de travail] = Activate\n[Schéma de calcul] = Activate\n[Cross references- documentaire] = Activate\n[Signature worksheet] = Activate\n[Totalisation] = Activate\n[Revue manger] = Activate\n[Legendes] = Activate\n[Nb de lignes] = 10"
+        },
+        {
+          "numero": 39,
+          "code": "Q39",
+          "question": "À quoi sert le mode « Manuel » proposé dans l'étape Réunion de clôture ?",
+          "reponse": "Le mode Manuel ([Mode] = Manuel) vous laisse libre de piloter l'étape à partir de vos propres notes, comptes-rendus ou consignes particulières, sans imposer une trame pré-remplie rigide. C'est utile lorsque vous avez déjà vos points de discussion prêts et souhaitez que l'outil vous aide à les structurer.",
+          "exemple_commande": "[Mode] = Manuel\n[Command] = Réunion de clôture\n[Processus] = Sécurité de la trésorerie caisse\n[Objectif] = Valider les constats d'inventaire de caisse avec la Direction Financière"
+        },
+        {
+          "numero": 40,
+          "code": "Q40",
+          "question": "Quel mode privilégier quand on débute sur le logiciel ?",
+          "reponse": "Pour vos premiers jours, commencez par cliquer sur le bouton Démarrer et choisissez le mode « Normal » pour voir comment le logiciel produit chaque étape, puis testez « Guide des commandes » et « Demo » sur une feuille de couverture. Une fois à l'aise avec les tableaux obtenus, passez au mode « Avancé » et au « Mode Document » avec vos propres fichiers.",
+          "exemple_commande": null
+        }
+      ]
+    },
+    {
+      "domaine_numero": 5,
+      "titre": "Comprendre et rédiger les commandes et leurs variables clés",
+      "plage_questions": "Q41 à Q55",
+      "questions": [
+        {
+          "numero": 41,
+          "code": "Q41",
+          "question": "Quelle est l'anatomie d'une commande et quelles règles d'écriture faut-il respecter ?",
+          "reponse": "Une commande est une liste claire de paramètres placés entre crochets [ ] suivis du signe = (ou :) et de la valeur souhaitée. Trois règles simples garantissent un résultat parfait : écrivez toujours une seule variable par ligne, conservez bien les crochets autour du nom de la variable, et indiquez toujours au minimum l'action demandée ([Command]) et le sujet audité ([Processus]).",
+          "exemple_commande": "[Command] = /Cartographie des risques\n[Processus] = Sécurité trésorerie\n[Nb de lignes] = 30"
+        },
+        {
+          "numero": 42,
+          "code": "Q42",
+          "question": "À quoi sert la variable [Command] et quelles sont ses valeurs principales ?",
+          "reponse": "[Command] indique au logiciel le livrable exact qu'il doit produire. Parmi les valeurs principales : Etape de mission (pour collecte documentaire, questionnaire, cartographie des processus, référentiel de contrôle interne, rapport d'orientation, design, implémentation), /Cartographie des risques, Programme de travail, Couverture ou /feuille couverture, /Frap, /Table synthese, /Table rapport_provisoire, Réunion de clôture, /Table rapport_final, /Table suivi_recos, Programme_controle_comptes, Leadsheet et Revue analytique.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 43,
+          "code": "Q43",
+          "question": "Comment formuler la variable [Processus] pour obtenir des contrôles vraiment pertinents ?",
+          "reponse": "[Processus] désigne le domaine ou le processus que vous auditez. Plus vous êtes précis, plus les tâches clés, risques et contrôles générés collent à la réalité du terrain. Préférez par exemple sécurité de la trésorerie caisse, inventaire de caisse ou élaboration des rapprochements bancaires plutôt qu'un mot trop large comme finances ou trésorerie seul (sauf dans la matrice de contrôle des comptes où le nom du cycle est attendu).",
+          "exemple_commande": "[Command] = Programme de travail\n[Processus] = sécurité de la trésorerie caisse\n[Nb de lignes] = 30"
+        },
+        {
+          "numero": 44,
+          "code": "Q44",
+          "question": "À quoi servent [Etape précédente] et [Etape de mission] ?",
+          "reponse": "Lorsque [Command] vaut Etape de mission, ces deux variables indiquent au logiciel où vous vous situez dans la chronologie de la mission. [Etape de mission] nomme l'étape que vous voulez générer (ex. : Referentiel de controle interne), tandis que [Etape précédente] rappelle l'étape juste avant (ex. : Cartographie des risques) pour assurer une continuité logique d'un livrable à l'autre.",
+          "exemple_commande": "[Command] = Etape de mission\n[Processus] = rapprochements bancaires\n[Etape précédente] = Cartographie des risques\n[Etape de mission] = Referentiel de controle interne"
+        },
+        {
+          "numero": 45,
+          "code": "Q45",
+          "question": "Comment fonctionne la variable [Modele] pour choisir les colonnes d'un tableau ?",
+          "reponse": "[Modele] vous permet de définir la liste exacte des en-têtes de colonnes que vous souhaitez voir apparaître dans votre tableau, séparés par des virgules. Lorsque [Modele] est renseigné avec vos rubriques d'audit, le logiciel génère strictement ces colonnes-là (en plus du numéro de ligne no), à l'exclusion de toute autre colonne. Si [Modele] est laissé vide, le logiciel utilise son modèle standard.",
+          "exemple_commande": "[Modele] : Processus, Tache clé, objectif de contrôle, risques, contrôles clé"
+        },
+        {
+          "numero": 46,
+          "code": "Q46",
+          "question": "Quelles rubriques d'audit peut-on utiliser dans [Modele] ?",
+          "reponse": "Vous pouvez utiliser toutes les rubriques métiers de l'audit, du risque et du contrôle interne : Cycle, Processus, Sous-processus, Opérations, Acteur, Direction, Tâche clé, Objectif général, Objectif spécifique, Objectif de contrôle, Point de contrôle, Contrôle clé, Contrôle niveau 1, Contrôle niveau 2, Contrôle audit, Objet auditable, Zone à risques, Risque, Causes, Conséquences, Probabilité, Impact, Criticité, Dispositif de maîtrise des risques, Assertion, Anomalies courantes, Document, Preuve, Recommandation, Plan d'action, Responsable et Délai.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 47,
+          "code": "Q47",
+          "question": "Quelle est la différence entre [Modele], [Extension] et [Update] ?",
+          "reponse": "[Modele] fixe la structure principale des colonnes du tableau. [Extension] permet d'ajouter obligatoirement des colonnes supplémentaires à la fin du tableau déjà défini (par exemple ajouter document, preuve au modèle de base). [Update] sert à indiquer une mise à jour de colonnes lorsque vous souhaitez ajuster un tableau déjà produit.",
+          "exemple_commande": "[Modele] : Point de controle, Risque, assertion\n[Extension] = objectif de controle, document"
+        },
+        {
+          "numero": 48,
+          "code": "Q48",
+          "question": "Comment utiliser [Nb de lignes] et quel est le nombre par défaut ?",
+          "reponse": "[Nb de lignes] fixe le nombre de lignes du tableau principal à générer (par exemple 15, 20, 25 ou 40). Si cette variable est absente ou vide, le logiciel applique le nombre par défaut qui est de 30 lignes (ou 10 lignes sur certains tests standardisés de E-révision). Adaptez ce chiffre à la taille réelle du sous-processus pour éviter les répétitions inutiles.",
+          "exemple_commande": "[Nb de lignes] = 40"
+        },
+        {
+          "numero": 49,
+          "code": "Q49",
+          "question": "Comment donner une consigne ciblée au logiciel avec la variable [Directive] ?",
+          "reponse": "[Directive] sert à ajouter une instruction complémentaire précise que le logiciel doit respecter en remplissant le tableau. Vous pouvez par exemple demander de cibler un type d'opération précis (comme les paiements en espèces ou les factures sans signature), ou d'alterner des cas satisfaisants et des cas non satisfaisants pour former votre équipe.",
+          "exemple_commande": "[Directive] = Cibler uniquement les operations d'inventaire de caisse en priorite"
+        },
+        {
+          "numero": 50,
+          "code": "Q50",
+          "question": "À quoi servent [Données de base], [Contexte de base] et [Pièces jointes] ?",
+          "reponse": "[Données de base] permet de transmettre vos données brutes (soit via = pièce jointe, soit en collant vos lignes de données) afin que le logiciel réutilise exactement ces colonnes et chiffres dans le tableau produit. [Contexte de base] fournit les résultats d'une étape antérieure (par exemple les anomalies trouvées lors du Design) pour orienter les tests suivants. [Pièces jointes] indique le document attaché via le trombone (ex. : Frap de la mission).",
+          "exemple_commande": "[Command] = Leadsheet\n[Processus] = Trésorerie\n[Données de base] = pièce jointe"
+        },
+        {
+          "numero": 51,
+          "code": "Q51",
+          "question": "Que signifient [Router], [User_id] et [Database] dans les modes Document et Database ?",
+          "reponse": "Ces trois paramètres indiquent au logiciel la source où aller chercher vos informations : [Router] = Document lui dit de lire le fichier que vous venez de joindre avec le trombone, tandis que [Router] = Database lui dit de puiser dans votre espace de données enregistré. [User_id] (ex. : ohada) et [Database] (ex. : workspace_02) désignent simplement votre espace utilisateur et votre dossier de travail enregistrés. Lorsque vous passez par le menu Démarrer, laissez ces lignes telles qu'elles apparaissent.",
+          "exemple_commande": "[Router] = Database\n[User_id] = ohada\n[Database] = workspace_02"
+        },
+        {
+          "numero": 52,
+          "code": "Q52",
+          "question": "À quoi servent [Matrice de criticite] et [Integration] ?",
+          "reponse": "[Matrice de criticite] permet de choisir l'échelle d'évaluation des risques dans vos cartographies : par exemple Matrice numerique - 5 niveau (cotation de 1 à 5) ou Matrice alphabetique - 4 niveau (4 niveaux gradués). [Integration] indique comment relier le livrable produit au reste du dossier de mission (ex. : integration_min, Design, Implementation_modelisation). Conservez la valeur insérée par le menu Démarrer.",
+          "exemple_commande": "[Matrice de criticite] = Matrice numerique - 5 niveau\n[Integration] = integration_min"
+        },
+        {
+          "numero": 53,
+          "code": "Q53",
+          "question": "Que faire des lignes [Variable 1] = Contenu de [Variable 1] et [Variable 2] = Contenu de [Variable 2] ?",
+          "reponse": "Ce sont deux champs libres prévus dans les modes avancés pour vous permettre d'ajouter facilement des informations de contexte (comme la période auditée, le nom de la filiale ou le montant du seuil de signification). Il vous suffit de remplacer le texte après le signe =, ou de supprimer ces deux lignes si vous n'avez aucune précision complémentaire à apporter.",
+          "exemple_commande": "[Variable 1] = Exercice audité : 2025\n[Variable 2] = Périmètre : Caisse principale et 3 agences régionales"
+        },
+        {
+          "numero": 54,
+          "code": "Q54",
+          "question": "Que veulent dire [Node], [Command Manuel] et [Modèle] dans les étapes de conclusion ?",
+          "reponse": "En mode Normal de la phase de conclusion (Table_Template), [Node] indique l'étape précédente présente dans votre discussion à partir de laquelle E-audit doit construire la suite (par exemple [Node] = Frap pour générer la synthèse des FRAP). En mode Avancé, [Command Manuel] = Étape mission précise qu'il s'agit d'une étape de mission classique et [Modèle] vous permet, si vous le souhaitez, d'imposer vos propres colonnes pour le tableau final.",
+          "exemple_commande": "[Command] = Table_Template\n[Node] = Frap"
+        },
+        {
+          "numero": 55,
+          "code": "Q55",
+          "question": "Quelles sont les 5 erreurs les plus fréquentes quand on écrit une commande et comment les éviter ?",
+          "reponse": "Les 5 erreurs courantes sont : 1) Laisser [Processus] vide ou trop vague ; 2) Mettre deux variables sur la même ligne au lieu de revenir à la ligne ; 3) Inverser ou mal orthographier [Etape précédente] et [Etape de mission] ; 4) Demander un [Nb de lignes] irréaliste (ex. : 150 lignes sur un tout petit contrôle) ; 5) Oublier de joindre le fichier avec le trombone alors que l'on a activé le Mode Document ou écrit [Données de base] = pièce jointe.",
+          "exemple_commande": null
+        }
+      ]
+    },
+    {
+      "domaine_numero": 6,
+      "titre": "Conduire la Phase de préparation avec E-audit pro",
+      "plage_questions": "Q56 à Q64",
+      "questions": [
+        {
+          "numero": 56,
+          "code": "Q56",
+          "question": "Quelles sont les 7 étapes de la Phase de préparation dans E-audit pro ?",
+          "reponse": "La Phase de préparation regroupe dans l'ordre logique : 1) Collecte documentaire ; 2) Questionnaire prise de connaissance ; 3) Cartographie des processus ; 4) Cartographie des risques ; 5) Référentiel de contrôle interne ; 6) Rapport d'orientation ; 7) Programme de travail. Chaque étape dispose de 6 modes (Normal, Avancé, Mode Document, Mode Database, Methodo audit et Guide des commandes).",
+          "exemple_commande": null
+        },
+        {
+          "numero": 57,
+          "code": "Q57",
+          "question": "Comment préparer la liste des pièces à demander aux audités avec l'étape « Collecte documentaire » ?",
+          "reponse": "Sélectionnez Phase de préparation -> Collecte documentaire dans le menu Démarrer, puis remplacez le processus par celui de votre mission (ex. : sécurité de la trésorerie caisse). Le tableau généré liste pour chaque opération les documents exacts à demander (PV d'inventaire de caisse, brouillard de caisse, bons de caisse signés, habilitations d'accès au coffre) et la Direction ou le service détenteur.",
+          "exemple_commande": "[Command] = Etape de mission\n[Processus] = sécurité de la trésorerie caisse\n[Etape précédente] = Cartographie des risques\n[Etape de mission] = Collecte documentaire\n[Modele] : Processus, document, Direction, operationnel\n[Nb de lignes] = 30"
+        },
+        {
+          "numero": 58,
+          "code": "Q58",
+          "question": "Comment bâtir un « Questionnaire prise de connaissance » avant les entretiens d'audit ?",
+          "reponse": "Lancez l'étape Questionnaire prise de connaissance pour obtenir une série de questions structurées par sous-processus afin de comprendre l'organisation réelle, les acteurs, les outils informatiques et les volumes traités lors de vos entretiens d'ouverture avec les responsables opérationnels.",
+          "exemple_commande": "[Command] = Etape de mission\n[Processus] = sécurité de la trésorerie caisse\n[Etape précédente] = Collecte documentaire\n[Etape de mission] = Questionnaire prise de connaissance\n[Modele] : Processus, sous processus, Questionnaire de prise de connaissance\n[Nb de lignes] = 30"
+        },
+        {
+          "numero": 59,
+          "code": "Q59",
+          "question": "À quoi sert l'étape « Cartographie des processus » ?",
+          "reponse": "Elle découpe votre sujet en Cycle -> Processus -> Sous-processus -> Opérations. Ce découpage vous évite d'oublier un pan entier de l'activité (par exemple, sur la caisse : l'alimentation, les encaissements, les décaissements, la sécurisation physique du coffre, l'arrêté journalier et l'inventaire inopiné).",
+          "exemple_commande": "[Command] = Etape de mission\n[Processus] = sécurité de la trésorerie caisse\n[Etape précédente] = Questionnaire prise de connaissance\n[Etape de mission] = Cartographie des processus\n[Modele] : Cycle, Processus, sous processus, operations\n[Nb de lignes] = 30"
+        },
+        {
+          "numero": 60,
+          "code": "Q60",
+          "question": "Comment réaliser la « Cartographie des risques » de la mission en mode Normal ou Avancé ?",
+          "reponse": "Utilisez la commande /Cartographie des risques avec le processus visé. En mode Avancé, précisez vos colonnes dans [Modele] (ex. : operationnel, risque, évaluation risque, probabilité, impact, controle audit) et choisissez la grille de cotation via [Matrice de criticite] (ex. : Matrice numerique - 5 niveau). Vous obtenez instantanément les risques classés avec leur cotation et le contrôle d'audit correspondant.",
+          "exemple_commande": "[Command] = /Cartographie des risques\n[Processus] = Sécurité trésorerie\n[Modele] : operationnel, risque, évaluation risque, probabilité, impact, controle audit\n[Matrice de criticite] = Matrice numerique - 5 niveau\n[Nb de lignes] = 40"
+        },
+        {
+          "numero": 61,
+          "code": "Q61",
+          "question": "Comment élaborer le « Référentiel de contrôle interne » d'un processus ?",
+          "reponse": "L'étape Referentiel de controle interne met en face de chaque tâche clé l'objectif de contrôle visé, le risque associé si la tâche échoue, et le contrôle clé attendu dans l'organisation (par exemple : double signature du caissier et du superviseur sur tout bon de décaissement et sur les PV d'inventaire).",
+          "exemple_commande": "[Command] = Etape de mission\n[Processus] = sécurité de la trésorerie caisse\n[Etape précédente] = Cartographie des risques\n[Etape de mission] = Referentiel de controle interne\n[Modele] : Processus, Tache clé, objectif de contrôle, risques, contrôles clé\n[Nb de lignes] = 30"
+        },
+        {
+          "numero": 62,
+          "code": "Q62",
+          "question": "À quoi sert l'étape « Rapport d'orientation » avant de lancer les vérifications sur le terrain ?",
+          "reponse": "Le Rapport d'orientation définit les axes prioritaires de votre mission en reliant les objectifs généraux de contrôle interne aux objectifs spécifiques qui seront testés sur le terrain. C'est la feuille de route officielle validée par le chef de mission ou le Directeur de l'audit avant la phase de réalisation.",
+          "exemple_commande": "[Command] = Etape de mission\n[Processus] = sécurité de la trésorerie caisse\n[Etape précédente] = Referentiel de controle interne\n[Etape de mission] = Rapport d'orientation\n[Modele] : Processus, Objectifs generaux de contrôle interne, Objectifs spécifiques\n[Nb de lignes] = 30"
+        },
+        {
+          "numero": 63,
+          "code": "Q63",
+          "question": "Comment générer un « Programme de travail » très ciblé (par exemple sur l'inventaire de caisse) ?",
+          "reponse": "Utilisez l'étape Programme de travail (Norme 13.6). En mode Normal, vous obtenez les tâches clés, objets audités, contrôles d'audit et objectifs d'audit. En mode Avancé, vous pouvez cibler précisément une opération avec [Directive] (ex. : les inventaires inopinés de caisse) et imposer les colonnes Point de controle, Risque, assertion, anomalie courantes, document plus une [Extension].",
+          "exemple_commande": "[Command] = Programme de travail\n[Processus] = inventaire de caisse\n[Modele] : Point de controle, Risque, assertion, anomalie courantes, document\n[Extension] = objectif de controle, document\n[Directive] = Cibler uniquement les operations d'inventaire de caisse en priorite\n[Nb de lignes] = 20"
+        },
+        {
+          "numero": 64,
+          "code": "Q64",
+          "question": "Comment obtenir un découpage très complet (jusqu'à 30 tâches clés par sous-processus) sur un processus sensible ?",
+          "reponse": "Si vous souhaitez approfondir un sous-processus critique (par exemple les contrôles d'accès au coffre-fort ou le rapprochement entre solde physique et brouillard de caisse), précisez le nom exact du sous-processus dans [Processus], demandez [Nb de lignes] = 30 et utilisez [Directive] pour demander l'exhaustivité des tâches clés et points de contrôle associés.",
+          "exemple_commande": "[Command] = Programme de travail\n[Processus] = Sécurité de la trésorerie caisse - Contrôle physique et inventaires\n[Directive] = Identifier 30 tâches clés exhaustives avec objets auditables et contrôles d'audit associés\n[Nb de lignes] = 30"
+        }
+      ]
+    },
+    {
+      "domaine_numero": 7,
+      "titre": "Réaliser les tests et feuilles de couverture (Phase de réalisation)",
+      "plage_questions": "Q65 à Q75",
+      "questions": [
+        {
+          "numero": 65,
+          "code": "Q65",
+          "question": "À quoi sert l'étape « Feuille couverture » (Norme 14.6) dans la Phase de réalisation ?",
+          "reponse": "La Feuille couverture (ou feuille de test) est le papier de travail sur lequel l'auditeur documente ses vérifications concrètes sur un échantillon de pièces ou d'opérations. Elle prouve que les contrôles prévus au programme de travail ont bien été exécutés, avec les écarts constatés et la conclusion motivée pour chaque ligne testée.",
+          "exemple_commande": "[Command] = Couverture\n[Processus] = Sécurité trésorerie\n[Contrôle] = Verifier l exhaustivite des inventaires de caisse\n[Modele de test] = no, compte, site, libelle, solde BG, Solde Pv inventaire\n[Nb de lignes] = 15"
+        },
+        {
+          "numero": 66,
+          "code": "Q66",
+          "question": "Comment utiliser [Modele de test] pour adapter les colonnes d'une feuille de couverture ?",
+          "reponse": "[Modele de test] détermine les colonnes d'informations à auditer placées avant les colonnes fixes d'écart, d'assertion, de pointage et de conclusion. Vous pouvez soit écrire la liste des colonnes voulues (ex. : no, compte, site, libelle, solde BG, Solde Pv inventaire), soit indiquer [Modele de test] = [Données de base] pour reprendre exactement les en-têtes d'un tableau de données que vous fournissez.",
+          "exemple_commande": "[Modele de test] = no, Date inventaire, Référence PV, Caissier, Solde Théorique (FCFA), Solde Physique (FCFA)"
+        },
+        {
+          "numero": 67,
+          "code": "Q67",
+          "question": "Comment fonctionne la variable [CTR X] pour afficher le nombre ou les intitulés des contrôles ?",
+          "reponse": "Les colonnes CTR 1, CTR 2, CTR 3 correspondent aux contrôles numérotés à pointer sur chaque ligne de la feuille de couverture. Par défaut, le logiciel crée 3 colonnes (CTR 1, CTR 2, CTR 3). Vous pouvez changer ce nombre en écrivant [CTR X] = 5 (toujours avec un espace entre CTR et le chiffre) pour obtenir 5 colonnes, ou écrire [CTR X] = contrôle pour que les en-têtes affichent directement le texte numéroté de chaque contrôle à effectuer.",
+          "exemple_commande": "[Command] = Couverture\n[Processus] = Sécurité trésorerie\n[Contrôle] = Verifier les PV d'inventaire de caisse\n[CTR X] = 4\n[Nb de lignes] = 15"
+        },
+        {
+          "numero": 68,
+          "code": "Q68",
+          "question": "Quelles sont les grandes parties qui composent une feuille de test dans E-audit ?",
+          "reponse": "Toute feuille de couverture s'organise en 5 blocs logiques de gauche à droite : 1) Les « Données de test » (les colonnes des pièces auditées jusqu'à la colonne « Ecart » incluse) ; 2) « Assertion » (l'assertion financière ou opérationnelle touchée en cas d'anomalie) ; 3) « Pointage » (les colonnes CTR 1, CTR 2, CTR 3...) ; 4) « Description » (le détail de l'anomalie constatée ou la mention de conformité) ; 5) « Conclusion » (le verdict final sur la ligne).",
+          "exemple_commande": null
+        },
+        {
+          "numero": 69,
+          "code": "Q69",
+          "question": "Comment interpréter les valeurs d'Assertion, de Pointage et de Conclusion dans une feuille de test ?",
+          "reponse": "Dans la colonne « Assertion », le logiciel indique l'assertion en anomalie parmi : Validité, Exhaustivité, Comptabilisation, Séparation des exercices ou Évaluation (elle reste vide si aucun écart n'est constaté). Dans les colonnes de « Pointage » (CTR X), + signifie contrôle satisfaisant, - signifie contrôle non satisfaisant, et N/A signifie non applicable. Enfin, « Conclusion » prend l'une des 4 valeurs : Satisfaisant, Non-satisfaisant, Limitation ou Non applicable.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 70,
+          "code": "Q70",
+          "question": "À quoi sert la variable [Nature de test] et quels types de calculs propose-t-elle ?",
+          "reponse": "[Nature de test] permet au logiciel de structurer automatiquement les dernières colonnes chiffrées juste avant la colonne « Ecart » et d'appliquer la formule de calcul exacte selon l'opération auditée. Cinq natures de test existent : Validation, Mouvement, Rapprochement, Séparation (des exercices) et Estimation.",
+          "exemple_commande": "[Command] = Couverture\n[Processus] = Trésorerie caisse\n[Nature de test] = Rapprochement\n[Nb de lignes] = 15"
+        },
+        {
+          "numero": 71,
+          "code": "Q71",
+          "question": "Comment la colonne « Ecart » est-elle calculée pour chacune des 5 natures de test ?",
+          "reponse": "Voici les 5 schémas de calcul appliqués aux colonnes situées juste avant la colonne Ecart (lues de gauche à droite A, B, C, D, E) : 1) Validation (3 colonnes A, B, C, D selon la structure totale) : vérifie que C = A + B et calcule Ecart = C - D ; 2) Mouvement (5 colonnes, ex. stock initial + entrées - sorties vs stock final) : calcule D = (A + B - C) puis Ecart = D - E ; 3) Rapprochement (3 colonnes, ex. Solde théorique vs Solde physique) : calcule C = A - B et Ecart = C ; 4) Séparation (3 colonnes de dates ou d'années) : calcule C = A - B (écart de jours ou d'exercice) et Ecart = C ; 5) Estimation (4 colonnes dont B est un taux) : calcule C = A * B puis Ecart = C - D.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 72,
+          "code": "Q72",
+          "question": "Comment injecter mon propre échantillon de données de terrain dans une feuille de couverture ?",
+          "reponse": "Vous pouvez fournir votre échantillon directement dans la commande grâce à [Echantillon] ou [Données de base], ou en joignant votre fichier Excel. Le logiciel remplit alors les colonnes « Données de test » avec vos vrais numéros de PV, noms de caissiers et montants, tout en conservant vos en-têtes d'origine (ou en créant des en-têtes clairs si votre tableau n'en a pas).",
+          "exemple_commande": "[Command] = Couverture\n[Processus] = Inventaire de caisse\n[Modele de test] = [Données de base]\n[Données de base] = pièce jointe"
+        },
+        {
+          "numero": 73,
+          "code": "Q73",
+          "question": "Que produit exactement [Demo] = Activate sur une Feuille couverture ?",
+          "reponse": "En plus de remplir toutes les lignes du tableau de test avec des données réalistes (incluant des lignes conformes et des lignes en anomalie, par exemple un manquant de caisse de 50 000 FCFA ou un PV non signé), [Demo] = Activate ajoute un tableau pédagogique explicatif. Ce tableau détaille ligne par ligne le lien logique entre les montants observés, l'écart obtenu, l'assertion retenue, les pointages + ou - et la conclusion finale.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 74,
+          "code": "Q74",
+          "question": "À quoi sert l'option [Revue] = Activate pour les auditeurs juniors et les managers ?",
+          "reponse": "[Revue] = Activate aide à finaliser et vérifier automatiquement les feuilles de test préparées par un auditeur junior avant la revue du manager. À partir des données chiffrées et des constats décrits dans la colonne « Description », E-audit complète et met en cohérence les colonnes Assertion, Pointage et Conclusion pour chaque ligne laissée inachevée.",
+          "exemple_commande": "[Command] = Couverture\n[Processus] = Inventaire de caisse\n[Données de base] = pièce jointe\n[Revue] = Activate"
+        },
+        {
+          "numero": 75,
+          "code": "Q75",
+          "question": "Quelle règle de cohérence le logiciel applique-t-il quand une ligne de test ne présente aucun écart ?",
+          "reponse": "Dès lors que l'écart est nul (0) et que les contrôles décrits sont satisfaisants, E-audit laisse automatiquement la colonne « Assertion » vide (car il n'y a aucune anomalie sur les comptes ou le processus), place le signe + dans les colonnes de pointage applicables, et inscrit la conclusion « Satisfaisant ».",
+          "exemple_commande": null
+        }
+      ]
+    },
+    {
+      "domaine_numero": 8,
+      "titre": "Rédiger les FRAP, rapports et suivre les recommandations (Phase de conclusion)",
+      "plage_questions": "Q76 à Q83",
+      "questions": [
+        {
+          "numero": 76,
+          "code": "Q76",
+          "question": "Quelles sont les 6 étapes de la Phase de conclusion dans E-audit pro ?",
+          "reponse": "La Phase de conclusion couvre tout le cycle de restitution et de suivi : 1) Frap (Norme 14.3) ; 2) Synthèse des Frap (Norme 14.2) ; 3) Rapport provisoire (Norme 14.5) ; 4) Réunion de clôture (Norme 11.3) ; 5) Rapport final (Norme 15.1) ; 6) Suivi des recos (Norme 15.2).",
+          "exemple_commande": null
+        },
+        {
+          "numero": 77,
+          "code": "Q77",
+          "question": "Comment générer une FRAP complète à partir d'un constat de terrain ?",
+          "reponse": "Sélectionnez Phase de conclusion -> Frap dans le menu Démarrer et renseignez les 4 éléments de la commande /Frap : [Processus], [Assertion], [Anomalie] (le dysfonctionnement constaté) et [Constat] (le fait observé avec sa période ou sa preuve). E-audit rédige alors la FRAP structurée complète (problème, fait, cause, conséquence, recommandation) conforme à la Norme 14.3.",
+          "exemple_commande": "[Command] = /Frap\n[Processus] = Sécurité de la trésorerie caisse\n[Assertion] = validité, formalisation\n[Anomalie] = Absence de double signature sur les PV d'inventaire de caisse\n[Constat] = 4 PV d'inventaire de caisse sur 10 entre janvier et mars 2026 ne portent pas la signature du superviseur"
+        },
+        {
+          "numero": 78,
+          "code": "Q78",
+          "question": "Comment passer de plusieurs FRAP individuelles à une « Synthèse des Frap » ?",
+          "reponse": "Si vos FRAP ont été générées dans la même discussion, cliquez sur Synthèse des Frap -> Normal ([Command] = Table_Template avec [Node] = Frap) : le logiciel les regroupe et les hiérarchise automatiquement. Si vos FRAP sont dans un fichier externe, utilisez le Mode Document avec /Table synthese et joignez votre fichier de FRAP via le trombone.",
+          "exemple_commande": "[Command] = /Table synthese\n[Command Manuel] = Étape mission\n[Étape précédente] = Frap\n[Étape mission] = Synthèse des Frap\n[Pièces jointes] = Frap de la mission\n[Router] = Document"
+        },
+        {
+          "numero": 79,
+          "code": "Q79",
+          "question": "Comment obtenir rapidement le « Rapport provisoire » de la mission ?",
+          "reponse": "Une fois la Synthèse des FRAP validée, lancez l'étape Rapport provisoire en mode Normal ([Node] = Synthèse) ou en Mode Document (/Table rapport_provisoire en joignant votre synthèse). Le logiciel rédige le projet de rapport structuré prêt pour la phase contradictoire avec les audités, conformément à la Norme 14.5.",
+          "exemple_commande": "[Command] = Table_Template\n[Node] = Synthèse"
+        },
+        {
+          "numero": 80,
+          "code": "Q80",
+          "question": "Comment préparer la « Réunion de clôture » avec les responsables audités ?",
+          "reponse": "L'étape Réunion de clôture (Norme 11.3) vous aide à préparer l'ordre du jour, les points clés à présenter, la synthèse des constats majeurs et la validation des plans d'action avec les audités. Vous disposez de 6 modes : Mode normal, Demo (pour voir un exemple complet de restitution), Avancé, Methodo audit, Guide des commandes et Manuel.",
+          "exemple_commande": "[Command] = Réunion de clôture\n[Processus] = Sécurité de la trésorerie caisse\n[Objectif] = Valider les constats d'audit et arrêter le calendrier des actions correctives avec la Direction Financière"
+        },
+        {
+          "numero": 81,
+          "code": "Q81",
+          "question": "Comment générer le « Rapport final » après la réunion de clôture ?",
+          "reponse": "Choisissez Rapport final (Norme 15.1). En mode Normal, la commande reprend le noeud Rapport provisoire pour produire la version définitive intégrant la structure formelle du rapport d'audit interne. En mode Avancé ou Document, vous pouvez joindre votre rapport provisoire annoté des réponses des audités pour intégrer leurs commentaires et plans d'action.",
+          "exemple_commande": "[Command] = /Table rapport_final\n[Command Manuel] = Étape mission\n[Étape précédente] = Rapport provisoire\n[Étape mission] = Rapport final\n[Pièces jointes] = Rapport provisoire\n[Router] = Document"
+        },
+        {
+          "numero": 82,
+          "code": "Q82",
+          "question": "Comment fonctionne l'étape « Suivi des recos » et l'option [Instruction recos] ?",
+          "reponse": "L'étape Suivi des recos (Norme 15.2) transforme votre Rapport final en un tableau de suivi opérationnel des recommandations (numéro, recommandation, responsable, échéance, niveau d'avancement, preuve attendue). Si vous utilisez l'option complémentaire [Instruction recos] avec Template, E-audit insère en plus un tableau synthétique complémentaire (5 lignes présentant les principales opérations et les acteurs concernés) juste avant le tableau de téléchargement.",
+          "exemple_commande": "[Command] = Table_Template\n[Node] = Rapport final"
+        },
+        {
+          "numero": 83,
+          "code": "Q83",
+          "question": "Puis-je combiner le Mode Document et le Mode Database durant toute la phase de conclusion ?",
+          "reponse": "Oui. Chaque étape de la phase de conclusion (Frap, Synthèse des Frap, Rapport provisoire, Rapport final et Suivi des recos) propose à la fois le Mode Document (si vous travaillez avec des fichiers joints Word/Excel/PDF) et le Mode Database (si vous travaillez avec les données enregistrées dans votre espace de travail).",
+          "exemple_commande": null
+        }
+      ]
+    },
+    {
+      "domaine_numero": 9,
+      "titre": "Utiliser E-révision (Planification, Matrice des comptes, Revue analytique, Tests par cycles)",
+      "plage_questions": "Q84 à Q93",
+      "questions": [
+        {
+          "numero": 84,
+          "code": "Q84",
+          "question": "Comment est organisé le logiciel E-révision pour les missions d'audit comptable et financier ?",
+          "reponse": "E-révision suit la méthodologie utilisée dans les cabinets d'audit financier et les services de révision comptable. Il s'articule dans le menu Démarrer autour de 3 phases : 1) Planification (Design, Implémentation, Évaluation des risques, Feuille de couverture implémentation, Matrice de contrôle des comptes) ; 2) Revue analytique ; 3) Programme de contrôle par cycle comptable. Chaque mission dispose d'un dossier de mission et d'un dossier permanent.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 85,
+          "code": "Q85",
+          "question": "Quelle est la différence entre les étapes « Design » et « Implementation » en Planification de E-révision ?",
+          "reponse": "L'étape « Design » vérifie la conception théorique du contrôle interne chez l'entité (les procédures et contrôles prévus suffisent-ils sur le papier à prévenir les anomalies ?). L'étape « Implementation » vérifie ensuite sur des pièces réelles que ces contrôles clés existent et fonctionnent effectivement dans la pratique, en reprenant les résultats du Design via [Contexte de base].",
+          "exemple_commande": "[Command] = Etape de mission\n[Processus] = rapprochements bancaires\n[test] : DD155\n[Etape précédente] = Prise de connaissance du domaine audite\n[Etape de mission] = Design\n[Integration] = Design\n[Nb de lignes] = 10"
+        },
+        {
+          "numero": 86,
+          "code": "Q86",
+          "question": "À quoi servent « Evaluation risque » et « Feuille de couverture implementation » dans E-révision ?",
+          "reponse": "« Evaluation risque » permet d'évaluer la criticité des risques liés au cycle audité (avec une matrice alphabétique à 4 niveaux par défaut) pour orienter l'effort de révision. « Feuille de couverture implementation » génère le tableau de test pratique permettant de prouver par échantillon qu'un contrôle clé (comme la validation périodique des rapprochements bancaires) a bien été appliqué sur toute la période.",
+          "exemple_commande": "[Command] = Evaluation des risques\n[Processus] = Controle des rapprochements bancaires\n[Matrice de criticite] = Matrice alphabetique - 4 niveau\n[Integration] = Implementation_cartographie\n[Nb de lignes] = 25"
+        },
+        {
+          "numero": 87,
+          "code": "Q87",
+          "question": "Comment fonctionne la « Matrice de contrôle des comptes » et quels cycles couvre-t-elle ?",
+          "reponse": "La Matrice de contrôle des comptes génère le programme de contrôle comptable adapté à votre cycle et au niveau de risque identifié. Elle couvre 10 grands cycles ou processus : Trésorerie, Ventes, Stocks, Capitaux propres, Achats (fournisseurs), Immobilisations, Personnel, Emprunts (et clients), Impôt et taxes, et Charges d'exploitation.",
+          "exemple_commande": "[Command] : Programme_controle_comptes\n[Processus] : Trésorerie\n[Niveau de risque R] = 3\n[Assertion] = Validité, Exhaustivité, Comptabilisation, Séparation des périodes"
+        },
+        {
+          "numero": 88,
+          "code": "Q88",
+          "question": "Comment évoluent les assertions testées selon le niveau de risque R (1, 2 ou 3) dans la Matrice de contrôle des comptes ?",
+          "reponse": "Plus le risque sur un cycle est élevé, plus les contrôles couvrent d'assertions comptables : au niveau Risque 1 ([Niveau de risque R] = 1), le test cible la « Validité » ; au niveau Risque 2 (R = 2), il couvre « Validité, Exhaustivité » ; au niveau Risque 3 (R = 3), il ajoute « Comptabilisation » ainsi que l'assertion critique du cycle : « Séparation des périodes » (pour Trésorerie, Ventes, Achats, Personnel, Impôts et taxes, Charges d'exploitation), « Évaluation » (pour Stocks, Immobilisations, Emprunts) ou « Présentation » (pour Capitaux propres).",
+          "exemple_commande": null
+        },
+        {
+          "numero": 89,
+          "code": "Q89",
+          "question": "À quoi servent les 4 outils de la phase « Revue analytique » de E-révision ?",
+          "reponse": "Cette phase comprend : 1) « Règles et méthodes comptables » pour vérifier l'application des principes comptables sur le cycle ; 2) « Lead balance » (Lead_balance = Activate) pour générer les feuilles maîtresses à partir de l'importation des balances comptables ; 3) « Leadsheet » pour produire la feuille maîtresse détaillée d'un cycle précis (ex. Trésorerie) ; 4) « Revue analytique générale » pour analyser les variations entre exercices et identifier les soldes et échantillons à tester en priorité.",
+          "exemple_commande": "[Command] = Leadsheet\n[Processus] = Trésorerie\n[Données de base] = pièce jointe"
+        },
+        {
+          "numero": 90,
+          "code": "Q90",
+          "question": "Quels sont les tests préétablis disponibles dans le « Programme de contrôle » de E-révision ?",
+          "reponse": "Le menu Démarrer propose directement des feuilles de test prêtes à l'emploi classées par cycle : Trésorerie (AA040 Rapprochements, AA145 Décaissements après clôture, AA160 Décaissements avant clôture, AA200 Caisse, AA400 Suspens Banque, AA465 Note de synthèse rapprochement) ; Ventes (BB20 Rapprochement solde CA TVA_TSE, BB30 CA-TSE-TVA, BB040 Rapprochement CA, BB145 Séparation exercices ventes, BB160 Séparation exercices avoir, BB300 Validation analytique, BB545 Note de synthèse) ; Stocks (CC020 Centralisation, CC025 Phys_Théorique, CC030 Physi_Inventorié, CC035 PV_Valorisé, CC040 Rapprochement BG fichier stock, CC104 Variation stock, CC120 Rapprochement Valorisation, CC145 Valorisation CUMP AAN, CC300 Provisions Dépréciation) ; Immobilisations (DD040 Mouvements immob, DD043 Dotations, DD045 BG fichier immob, DD104 Acquisitions, DD120 Cessions, DD145 Dotations aux amortissements).",
+          "exemple_commande": "[Command] = /feuille couverture\n[Processus] = Trésorerie\n[test] = AA200\n[reference] = Caisse\n[Nb de lignes] = 10"
+        },
+        {
+          "numero": 91,
+          "code": "Q91",
+          "question": "Comment lire la référence d'un test comptable (comme AA200, BB145, CC025 ou DD104) ?",
+          "reponse": "La référence suit une codification claire par cycle comptable : les lettres « AA » identifient le cycle Trésorerie (ex. AA200 pour la Caisse), « BB » identifie le cycle Ventes (ex. BB145 pour la séparation des exercices ventes), « CC » identifie le cycle Stocks (ex. CC025 pour le rapprochement physique/théorique) et « DD » identifie le cycle Immobilisations (ex. DD104 pour le test des acquisitions). Cela permet de classer et de retrouver instantanément chaque papier de travail dans le dossier de mission.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 92,
+          "code": "Q92",
+          "question": "Quelle est la richesse de la base de feuilles de test intégrée dans E-révision ?",
+          "reponse": "La base interne de E-révision couvre de façon exhaustive 25 cycles comptables répartis sur 3 secteurs d'activité : 123 feuilles de test de base totalisant 480 contrôles pour tout secteur (trésorerie, personnel, achats, ventes, etc.), 64 feuilles spécifiques au secteur bancaire totalisant 260 contrôles (crédit, interbancaire, opérations à la clientèle, trésorerie bancaire, engagements) et 66 feuilles pour le secteur des assurances totalisant 226 contrôles (sinistres, production, provisions techniques).",
+          "exemple_commande": null
+        },
+        {
+          "numero": 93,
+          "code": "Q93",
+          "question": "Comment la revue manager fonctionne-t-elle dans E-révision ?",
+          "reponse": "Dans E-révision, le manager peut consulter instantanément en temps réel les feuilles de test en cours d'exécution et effectuer sa revue directement dans l'application, sans attendre l'envoi de fichiers par e-mail. Avec le mode « Papier de travail », les feuilles intègrent déjà les renvois documentaires, les totaux, la signature du préparateur et la zone de revue du manager.",
+          "exemple_commande": null
+        }
+      ]
+    },
+    {
+      "domaine_numero": 10,
+      "titre": "Exploiter les autres logiciels de la suite et bonnes pratiques quotidiennes",
+      "plage_questions": "Q94 à Q100",
+      "questions": [
+        {
+          "numero": 94,
+          "code": "Q94",
+          "question": "Comment E-cartographie élabore-t-il automatiquement une cartographie des risques et un programme de travail ?",
+          "reponse": "Dans E-cartographie, vous évaluez le dispositif de maîtrise des risques d'un cycle ou d'un processus (jusqu'à 1 000 risques identifiables). Le logiciel calcule la criticité de chaque risque en croisant la probabilité de survenance et l'impact, puis génère automatiquement en 1 minute la cartographie complète avec le plan d'action et le programme de travail ciblé sur les anomalies critiques.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 95,
+          "code": "Q95",
+          "question": "Comment construire mon plan annuel d'audit interne en 1 minute avec E-audit plan ?",
+          "reponse": "Importez votre cartographie des risques au format Excel dans E-audit plan (E-audit manager). Le logiciel assure la cotation, la priorisation et la hiérarchisation des risques pour formuler votre plan annuel d'audit interne selon les risques critiques en une minute (contre 1 à 2 mois habituellement), dans le strict respect de l'approche par les risques exigée par les normes d'audit (Norme 2010 / Norme 9.4).",
+          "exemple_commande": null
+        },
+        {
+          "numero": 96,
+          "code": "Q96",
+          "question": "Comment mener les missions de surveillance permanente (niveaux 1 et 2) avec E-contrôle ?",
+          "reponse": "Ouvrez E-contrôle pour exécuter les vérifications récurrentes de niveaux 1 et 2 ou des missions thématiques d'évaluation du contrôle interne. Vous disposez d'une base de 1 200 contrôles classés par cycles, objectifs et risques, avec possibilité d'importer vos propres programmes de contrôle, de suivre vos tableaux de bord et d'exporter automatiquement vos rapports en Word ou PDF avec le suivi des recommandations.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 97,
+          "code": "Q97",
+          "question": "Comment utiliser E-CIA exam pour réussir la certification CIA dès le premier essai ?",
+          "reponse": "Depuis le menu Démarrer, accédez directement à la partie que vous préparez : E-CIA exam part 1, part 2 ou part 3. Vous bénéficiez de cours synthétisés en français pour chaque partie et d'un simulateur d'entraînement comprenant 1 000 questions-réponses pour la Partie 1, 1 000 pour la Partie 2 et 1 000 pour la Partie 3.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 98,
+          "code": "Q98",
+          "question": "À quoi servent les outils E-Data analyst, E-Syscohada révisé et Bibliothèque dans le menu Démarrer ?",
+          "reponse": "Ces trois entrées enrichissent votre quotidien d'auditeur : « E-Data analyst » vous accompagne pour analyser et extraire des anomalies dans vos fichiers de données comptables et opérationnelles ; « E-Syscohada révisé » vous assiste sur les comptes, classes, écritures et traitements conformes au référentiel SYSCOHADA révisé ; « Bibliothèque » centralise vos modèles et référentiels prêts à être réutilisés.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 99,
+          "code": "Q99",
+          "question": "Comment suivre l'avancement des missions et la performance des auditeurs dans E-audit ?",
+          "reponse": "Utilisez la rubrique « Dashboard » dans le menu de gauche. Les tableaux de bord intégrés affichent en temps réel l'état d'avancement des travaux en cours, les indicateurs de performance par mission et par auditeur, ainsi que le tableau automatisé de suivi des recommandations pour chaque mission.",
+          "exemple_commande": null
+        },
+        {
+          "numero": 100,
+          "code": "Q100",
+          "question": "Quelle est la marche à suivre conseillée pour démarrer concrètement ma première mission aujourd'hui ?",
+          "reponse": "Pour réussir votre première mission en toute simplicité : 1) Ouvrez une nouvelle conversation dans Chat et sélectionnez « Wide screen » en haut à droite si vous travaillez sur de grands tableaux ; 2) Cliquez sur « ▶ Démarrer » -> E-audit pro -> Phase de préparation, et lancez d'abord « Collecte documentaire » puis « Cartographie des risques » et « Programme de travail » en adaptant simplement [Processus] ; 3) En phase de réalisation, lancez « Feuille couverture » en mode Demo pour voir la logique, puis avec vos vraies données ; 4) Terminez par « Frap », « Synthèse des Frap », « Rapport provisoire », « Rapport final » et « Suivi des recos » avant d'exporter en Word pour finalisation.",
+          "exemple_commande": null
+        }
+      ]
+    }
+  ]
+}

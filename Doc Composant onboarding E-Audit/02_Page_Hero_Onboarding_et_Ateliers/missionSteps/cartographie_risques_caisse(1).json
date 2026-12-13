@@ -1,0 +1,576 @@
+{
+  "Etape mission - Cartographie des risques": [
+    {
+      "table 1": {
+        "Etape de mission": "Cartographie des risques",
+        "Norme": "13.2 Évaluation des risques dans le cadre de la mission",
+        "Processus": "Sécurité de la trésorerie caisse",
+        "Cycle": "Trésorerie",
+        "Reference": "CART-CAISSE-001"
+      }
+    },
+    {
+      "table 1b - Modélisation design": [
+        {
+          "Niveau 1 (entête)": "Cycle par sous-processus",
+          "Niveau 2 (colonnes regroupées)": [
+            "Sous-processus",
+            "Tâche clé"
+          ]
+        },
+        {
+          "Niveau 1 (entête)": "Analyse du risque",
+          "Niveau 2 (colonnes regroupées)": [
+            "Cause racine",
+            "Risque identifié"
+          ]
+        },
+        {
+          "Niveau 1 (entête)": "Risque inhérent",
+          "Niveau 2 (colonnes regroupées)": [
+            "Probabilité",
+            "Impact",
+            "Criticité brute"
+          ]
+        },
+        {
+          "Niveau 1 (entête)": "Dispositif de maîtrise des risques",
+          "Niveau 2 (colonnes regroupées)": [
+            "Dispositif de maîtrise des risques",
+            "Nature du dispositif"
+          ]
+        },
+        {
+          "Niveau 1 (entête)": "Risque résiduel",
+          "Niveau 2 (colonnes regroupées)": [
+            "Criticité nette"
+          ]
+        }
+      ]
+    },
+    {
+      "table 2": [
+        {
+          "no": 1,
+          "Sous-processus": "Approvisionnement des caisses",
+          "Tâche clé": "Établir la prévision des besoins en numéraire",
+          "Cause racine": "Absence de prévision formalisée et de plafond d'encaisse",
+          "Risque identifié": "Sur-approvisionnement (fonds oisifs exposés au vol) ou rupture de liquidités",
+          "Probabilité": "Moyenne (2)",
+          "Impact": "Modéré (2)",
+          "Criticité brute": "Modérée (4)",
+          "Dispositif de maîtrise des risques": "Prévision hebdomadaire validée par le DAF",
+          "Nature du dispositif": "Préventif",
+          "Criticité nette": "Faible (2)"
+        },
+        {
+          "no": 2,
+          "Sous-processus": "Approvisionnement des caisses",
+          "Tâche clé": "Émettre la demande d'approvisionnement de caisse",
+          "Cause racine": "Absence d'autorisation préalable de la demande",
+          "Risque identifié": "Demande fictive ou surdimensionnée facilitant un détournement",
+          "Probabilité": "Moyenne (2)",
+          "Impact": "Majeur (3)",
+          "Criticité brute": "Modérée (6)",
+          "Dispositif de maîtrise des risques": "Double signature sur la demande",
+          "Nature du dispositif": "Préventif",
+          "Criticité nette": "Faible (3)"
+        },
+        {
+          "no": 3,
+          "Sous-processus": "Approvisionnement des caisses",
+          "Tâche clé": "Autoriser le chèque ou l'ordre de virement de nivellement",
+          "Cause racine": "Délégations de signature non respectées",
+          "Risque identifié": "Émission sans double signature, fonds détournés",
+          "Probabilité": "Moyenne (2)",
+          "Impact": "Critique (4)",
+          "Criticité brute": "Élevée (8)",
+          "Dispositif de maîtrise des risques": "Contrôle de la double signature par la banque",
+          "Nature du dispositif": "Préventif",
+          "Criticité nette": "Modérée (4)"
+        },
+        {
+          "no": 4,
+          "Sous-processus": "Approvisionnement des caisses",
+          "Tâche clé": "Comptabiliser le transfert via le compte de virement interne 581",
+          "Cause racine": "Absence de rapprochement des deux jambes du virement",
+          "Risque identifié": "Compte 581 non soldé, fonds en transit non rapprochés",
+          "Probabilité": "Forte (3)",
+          "Impact": "Majeur (3)",
+          "Criticité brute": "Élevée (9)",
+          "Dispositif de maîtrise des risques": "Apurement hebdomadaire du 581 visé par le Chef Comptable",
+          "Nature du dispositif": "Détectif",
+          "Criticité nette": "Modérée (6)"
+        },
+        {
+          "no": 5,
+          "Sous-processus": "Approvisionnement des caisses",
+          "Tâche clé": "Convoyer les fonds vers le site de caisse",
+          "Cause racine": "Convoyage non sécurisé, itinéraires prévisibles",
+          "Risque identifié": "Vol ou agression lors du transport de fonds",
+          "Probabilité": "Moyenne (2)",
+          "Impact": "Critique (4)",
+          "Criticité brute": "Élevée (8)",
+          "Dispositif de maîtrise des risques": "Contrat avec transporteur agréé et assurance",
+          "Nature du dispositif": "Préventif",
+          "Criticité nette": "Modérée (4)"
+        },
+        {
+          "no": 6,
+          "Sous-processus": "Approvisionnement des caisses",
+          "Tâche clé": "Réceptionner et compter les fonds reçus",
+          "Cause racine": "Comptage non contradictoire à la réception",
+          "Risque identifié": "Écart entre fonds envoyés et fonds reçus non détecté",
+          "Probabilité": "Moyenne (2)",
+          "Impact": "Majeur (3)",
+          "Criticité brute": "Modérée (6)",
+          "Dispositif de maîtrise des risques": "Comptage à deux agents avec PV",
+          "Nature du dispositif": "Détectif",
+          "Criticité nette": "Faible (3)"
+        },
+        {
+          "no": 7,
+          "Sous-processus": "Approvisionnement des caisses",
+          "Tâche clé": "Enregistrer l'approvisionnement en caisse",
+          "Cause racine": "Saisie manuelle tardive, absence de contrôle de séquence",
+          "Risque identifié": "Entrée non enregistrée ou enregistrée deux fois",
+          "Probabilité": "Forte (3)",
+          "Impact": "Modéré (2)",
+          "Criticité brute": "Modérée (6)",
+          "Dispositif de maîtrise des risques": "Numérotation séquentielle des pièces dans l'ERP",
+          "Nature du dispositif": "Détectif",
+          "Criticité nette": "Modérée (4)"
+        },
+        {
+          "no": 8,
+          "Sous-processus": "Encaissements",
+          "Tâche clé": "Recevoir le règlement client (espèces, chèque)",
+          "Cause racine": "Absence de reçu systématique",
+          "Risque identifié": "Encaissement non enregistré ou détourné (vente sans reçu)",
+          "Probabilité": "Forte (3)",
+          "Impact": "Critique (4)",
+          "Criticité brute": "Critique (12)",
+          "Dispositif de maîtrise des risques": "Émission obligatoire du reçu par l'ERP",
+          "Nature du dispositif": "Préventif",
+          "Criticité nette": "Élevée (8)"
+        },
+        {
+          "no": 9,
+          "Sous-processus": "Encaissements",
+          "Tâche clé": "Vérifier l'authenticité des billets et la validité des chèques",
+          "Cause racine": "Absence de détecteur, formation insuffisante des caissiers",
+          "Risque identifié": "Acceptation de faux billets ou de chèques irréguliers",
+          "Probabilité": "Moyenne (2)",
+          "Impact": "Modéré (2)",
+          "Criticité brute": "Modérée (4)",
+          "Dispositif de maîtrise des risques": "Détecteur de faux billets et check-list chèque",
+          "Nature du dispositif": "Préventif",
+          "Criticité nette": "Faible (2)"
+        },
+        {
+          "no": 10,
+          "Sous-processus": "Encaissements",
+          "Tâche clé": "Endosser les chèques reçus",
+          "Cause racine": "Endos tardif ou non restrictif",
+          "Risque identifié": "Détournement de chèque au profit d'un tiers",
+          "Probabilité": "Moyenne (2)",
+          "Impact": "Majeur (3)",
+          "Criticité brute": "Modérée (6)",
+          "Dispositif de maîtrise des risques": "Cachet d'endos restrictif",
+          "Nature du dispositif": "Préventif",
+          "Criticité nette": "Faible (3)"
+        },
+        {
+          "no": 11,
+          "Sous-processus": "Encaissements",
+          "Tâche clé": "Saisir l'encaissement dans le logiciel",
+          "Cause racine": "Saisie différée en fin de période",
+          "Risque identifié": "Encaissement de N+1 comptabilisé en N (ou inversement)",
+          "Probabilité": "Forte (3)",
+          "Impact": "Majeur (3)",
+          "Criticité brute": "Élevée (9)",
+          "Dispositif de maîtrise des risques": "Verrouillage des périodes clôturées",
+          "Nature du dispositif": "Détectif",
+          "Criticité nette": "Modérée (6)"
+        },
+        {
+          "no": 12,
+          "Sous-processus": "Encaissements",
+          "Tâche clé": "Imputer l'encaissement au compte client",
+          "Cause racine": "Erreur de référence client, absence de revue du lettrage",
+          "Risque identifié": "Imputation erronée, créance non apurée, lettrage faux",
+          "Probabilité": "Forte (3)",
+          "Impact": "Modéré (2)",
+          "Criticité brute": "Modérée (6)",
+          "Dispositif de maîtrise des risques": "Lettrage mensuel revu",
+          "Nature du dispositif": "Détectif",
+          "Criticité nette": "Modérée (4)"
+        },
+        {
+          "no": 13,
+          "Sous-processus": "Encaissements",
+          "Tâche clé": "Respecter le plafond réglementaire des paiements en espèces",
+          "Cause racine": "Méconnaissance du plafond applicable",
+          "Risque identifié": "Encaissement espèces au-delà du plafond applicable, non-conformité",
+          "Probabilité": "Moyenne (2)",
+          "Impact": "Majeur (3)",
+          "Criticité brute": "Modérée (6)",
+          "Dispositif de maîtrise des risques": "Paramétrage d'alerte dans l'ERP",
+          "Nature du dispositif": "Préventif",
+          "Criticité nette": "Faible (3)"
+        },
+        {
+          "no": 14,
+          "Sous-processus": "Encaissements",
+          "Tâche clé": "Délivrer le reçu et archiver les pièces",
+          "Cause racine": "Archivage non structuré",
+          "Risque identifié": "Perte de pièces, impossibilité de justifier les recettes",
+          "Probabilité": "Forte (3)",
+          "Impact": "Majeur (3)",
+          "Criticité brute": "Élevée (9)",
+          "Dispositif de maîtrise des risques": "Classement chronologique avec contrôle mensuel",
+          "Nature du dispositif": "Préventif",
+          "Criticité nette": "Modérée (4)"
+        },
+        {
+          "no": 15,
+          "Sous-processus": "Décaissements et menues dépenses",
+          "Tâche clé": "Recevoir et valider la demande de décaissement",
+          "Cause racine": "Absence de validation hiérarchique préalable",
+          "Risque identifié": "Dépense non autorisée ou fictive",
+          "Probabilité": "Forte (3)",
+          "Impact": "Majeur (3)",
+          "Criticité brute": "Élevée (9)",
+          "Dispositif de maîtrise des risques": "Approbation hiérarchique avant paiement",
+          "Nature du dispositif": "Préventif",
+          "Criticité nette": "Modérée (6)"
+        },
+        {
+          "no": 16,
+          "Sous-processus": "Décaissements et menues dépenses",
+          "Tâche clé": "Vérifier le plafond unitaire de décaissement",
+          "Cause racine": "Contrôle uniquement manuel",
+          "Risque identifié": "Fractionnement de dépenses pour contourner le plafond",
+          "Probabilité": "Forte (3)",
+          "Impact": "Majeur (3)",
+          "Criticité brute": "Élevée (9)",
+          "Dispositif de maîtrise des risques": "Blocage paramétré dans l'ERP",
+          "Nature du dispositif": "Préventif",
+          "Criticité nette": "Modérée (6)"
+        },
+        {
+          "no": 17,
+          "Sous-processus": "Décaissements et menues dépenses",
+          "Tâche clé": "Contrôler la pièce justificative",
+          "Cause racine": "Tolérance de pièces non conformes",
+          "Risque identifié": "Paiement sans pièce probante, rejet fiscal des charges",
+          "Probabilité": "Forte (3)",
+          "Impact": "Majeur (3)",
+          "Criticité brute": "Élevée (9)",
+          "Dispositif de maîtrise des risques": "Check-list de conformité des pièces",
+          "Nature du dispositif": "Préventif",
+          "Criticité nette": "Modérée (6)"
+        },
+        {
+          "no": 18,
+          "Sous-processus": "Décaissements et menues dépenses",
+          "Tâche clé": "Payer le bénéficiaire et apposer le cachet PAYÉ",
+          "Cause racine": "Pièce non annulée après paiement",
+          "Risque identifié": "Double paiement de la même pièce",
+          "Probabilité": "Moyenne (2)",
+          "Impact": "Majeur (3)",
+          "Criticité brute": "Modérée (6)",
+          "Dispositif de maîtrise des risques": "Cachet PAYÉ daté et paraphé",
+          "Nature du dispositif": "Préventif",
+          "Criticité nette": "Faible (3)"
+        },
+        {
+          "no": 19,
+          "Sous-processus": "Décaissements et menues dépenses",
+          "Tâche clé": "Apurer les bons de caisse provisoires et avances",
+          "Cause racine": "Délai d'apurement non suivi",
+          "Risque identifié": "Avances non justifiées ou utilisées à titre personnel",
+          "Probabilité": "Forte (3)",
+          "Impact": "Majeur (3)",
+          "Criticité brute": "Élevée (9)",
+          "Dispositif de maîtrise des risques": "État de suivi des avances revu hebdomadairement",
+          "Nature du dispositif": "Détectif",
+          "Criticité nette": "Modérée (6)"
+        },
+        {
+          "no": 20,
+          "Sous-processus": "Décaissements et menues dépenses",
+          "Tâche clé": "Enregistrer la sortie et imputer au compte de charge",
+          "Cause racine": "Saisie sans contrôle d'imputation",
+          "Risque identifié": "Mauvaise imputation ou sortie non comptabilisée",
+          "Probabilité": "Forte (3)",
+          "Impact": "Modéré (2)",
+          "Criticité brute": "Modérée (6)",
+          "Dispositif de maîtrise des risques": "Revue mensuelle du grand-livre",
+          "Nature du dispositif": "Détectif",
+          "Criticité nette": "Modérée (4)"
+        },
+        {
+          "no": 21,
+          "Sous-processus": "Décaissements et menues dépenses",
+          "Tâche clé": "Gérer les avances et frais de mission",
+          "Cause racine": "Absence de suivi et de barème de frais",
+          "Risque identifié": "Avances non remboursées ou frais non justifiés",
+          "Probabilité": "Moyenne (2)",
+          "Impact": "Majeur (3)",
+          "Criticité brute": "Modérée (6)",
+          "Dispositif de maîtrise des risques": "Barème validé et revue par la DAF",
+          "Nature du dispositif": "Préventif",
+          "Criticité nette": "Faible (3)"
+        },
+        {
+          "no": 22,
+          "Sous-processus": "Arrêté quotidien et inventaire de caisse",
+          "Tâche clé": "Effectuer le décompte physique quotidien",
+          "Cause racine": "Comptage par une seule personne",
+          "Risque identifié": "Erreur de comptage ou détournement dissimulé",
+          "Probabilité": "Forte (3)",
+          "Impact": "Majeur (3)",
+          "Criticité brute": "Élevée (9)",
+          "Dispositif de maîtrise des risques": "Double comptage caissier et superviseur",
+          "Nature du dispositif": "Détectif",
+          "Criticité nette": "Modérée (6)"
+        },
+        {
+          "no": 23,
+          "Sous-processus": "Arrêté quotidien et inventaire de caisse",
+          "Tâche clé": "Établir le procès-verbal d'arrêté de caisse",
+          "Cause racine": "Absence de formalisation systématique",
+          "Risque identifié": "PV non établi ou non signé",
+          "Probabilité": "Forte (3)",
+          "Impact": "Modéré (2)",
+          "Criticité brute": "Modérée (6)",
+          "Dispositif de maîtrise des risques": "Double signature obligatoire",
+          "Nature du dispositif": "Préventif",
+          "Criticité nette": "Modérée (4)"
+        },
+        {
+          "no": 24,
+          "Sous-processus": "Arrêté quotidien et inventaire de caisse",
+          "Tâche clé": "Rapprocher le solde physique et le solde théorique",
+          "Cause racine": "Brouillard de caisse non à jour",
+          "Risque identifié": "Écart non détecté ou masqué",
+          "Probabilité": "Forte (3)",
+          "Impact": "Majeur (3)",
+          "Criticité brute": "Élevée (9)",
+          "Dispositif de maîtrise des risques": "Rapprochement quotidien formalisé",
+          "Nature du dispositif": "Détectif",
+          "Criticité nette": "Modérée (6)"
+        },
+        {
+          "no": 25,
+          "Sous-processus": "Arrêté quotidien et inventaire de caisse",
+          "Tâche clé": "Analyser et justifier les écarts de caisse",
+          "Cause racine": "Absence de seuil et de justification systématique",
+          "Risque identifié": "Écarts récurrents dissimulés par cavalerie",
+          "Probabilité": "Forte (3)",
+          "Impact": "Critique (4)",
+          "Criticité brute": "Critique (12)",
+          "Dispositif de maîtrise des risques": "Seuil de tolérance et escalade au DAF",
+          "Nature du dispositif": "Détectif",
+          "Criticité nette": "Élevée (8)"
+        },
+        {
+          "no": 26,
+          "Sous-processus": "Arrêté quotidien et inventaire de caisse",
+          "Tâche clé": "Réaliser l'inventaire inopiné de caisse",
+          "Cause racine": "Inventaires planifiés et prévisibles",
+          "Risque identifié": "Absence d'inventaires inopinés, fraude non détectée",
+          "Probabilité": "Forte (3)",
+          "Impact": "Critique (4)",
+          "Criticité brute": "Critique (12)",
+          "Dispositif de maîtrise des risques": "Programme d'inventaires inopinés",
+          "Nature du dispositif": "Détectif",
+          "Criticité nette": "Élevée (8)"
+        },
+        {
+          "no": 27,
+          "Sous-processus": "Arrêté quotidien et inventaire de caisse",
+          "Tâche clé": "Transmettre le PV et le brouillard au Chef Comptable",
+          "Cause racine": "Transmission tardive des documents",
+          "Risque identifié": "Absence de revue hiérarchique",
+          "Probabilité": "Moyenne (2)",
+          "Impact": "Majeur (3)",
+          "Criticité brute": "Modérée (6)",
+          "Dispositif de maîtrise des risques": "Visa quotidien du Chef Comptable",
+          "Nature du dispositif": "Détectif",
+          "Criticité nette": "Faible (3)"
+        },
+        {
+          "no": 28,
+          "Sous-processus": "Arrêté quotidien et inventaire de caisse",
+          "Tâche clé": "Régulariser comptablement les écarts et excédents",
+          "Cause racine": "Absence de procédure de régularisation",
+          "Risque identifié": "Écarts non comptabilisés ou comptabilisés en compensation",
+          "Probabilité": "Moyenne (2)",
+          "Impact": "Majeur (3)",
+          "Criticité brute": "Modérée (6)",
+          "Dispositif de maîtrise des risques": "Procédure de régularisation validée",
+          "Nature du dispositif": "Correctif",
+          "Criticité nette": "Faible (3)"
+        },
+        {
+          "no": 29,
+          "Sous-processus": "Remises en banque et suivi des valeurs",
+          "Tâche clé": "Préparer les bordereaux de remise",
+          "Cause racine": "Bordereau préparé sans contrôle",
+          "Risque identifié": "Erreur de montant ou omission de valeurs",
+          "Probabilité": "Forte (3)",
+          "Impact": "Majeur (3)",
+          "Criticité brute": "Élevée (9)",
+          "Dispositif de maîtrise des risques": "Double contrôle du bordereau",
+          "Nature du dispositif": "Préventif",
+          "Criticité nette": "Modérée (6)"
+        },
+        {
+          "no": 30,
+          "Sous-processus": "Remises en banque et suivi des valeurs",
+          "Tâche clé": "Respecter le délai de remise en banque",
+          "Cause racine": "Absence de suivi du délai de remise",
+          "Risque identifié": "Retard exposant au vol, fonds disponibles tardivement",
+          "Probabilité": "Forte (3)",
+          "Impact": "Majeur (3)",
+          "Criticité brute": "Élevée (9)",
+          "Dispositif de maîtrise des risques": "Tableau de suivi des délais de remise",
+          "Nature du dispositif": "Détectif",
+          "Criticité nette": "Modérée (6)"
+        },
+        {
+          "no": 31,
+          "Sous-processus": "Remises en banque et suivi des valeurs",
+          "Tâche clé": "Convoyer et déposer les valeurs à la banque",
+          "Cause racine": "Transport par un seul agent, absence de sécurisation",
+          "Risque identifié": "Vol ou perte lors du dépôt",
+          "Probabilité": "Moyenne (2)",
+          "Impact": "Critique (4)",
+          "Criticité brute": "Élevée (8)",
+          "Dispositif de maîtrise des risques": "Transporteur de fonds ou escorte",
+          "Nature du dispositif": "Préventif",
+          "Criticité nette": "Modérée (4)"
+        },
+        {
+          "no": 32,
+          "Sous-processus": "Remises en banque et suivi des valeurs",
+          "Tâche clé": "Suivre les reçus et avis de crédit de la banque",
+          "Cause racine": "Absence de suivi des avis d'opéré",
+          "Risque identifié": "Remise non créditée non détectée",
+          "Probabilité": "Moyenne (2)",
+          "Impact": "Majeur (3)",
+          "Criticité brute": "Modérée (6)",
+          "Dispositif de maîtrise des risques": "Pointage hebdomadaire des avis",
+          "Nature du dispositif": "Détectif",
+          "Criticité nette": "Faible (3)"
+        },
+        {
+          "no": 33,
+          "Sous-processus": "Remises en banque et suivi des valeurs",
+          "Tâche clé": "Établir le rapprochement bancaire",
+          "Cause racine": "Rapprochement non indépendant ou tardif",
+          "Risque identifié": "Suspens anciens non apurés, écarts masqués",
+          "Probabilité": "Forte (3)",
+          "Impact": "Majeur (3)",
+          "Criticité brute": "Élevée (9)",
+          "Dispositif de maîtrise des risques": "Revue mensuelle des états par le DAF",
+          "Nature du dispositif": "Détectif",
+          "Criticité nette": "Modérée (6)"
+        },
+        {
+          "no": 34,
+          "Sous-processus": "Remises en banque et suivi des valeurs",
+          "Tâche clé": "Traiter les chèques impayés",
+          "Cause racine": "Absence de suivi des rejets",
+          "Risque identifié": "Créance irrécouvrable, absence de relance",
+          "Probabilité": "Forte (3)",
+          "Impact": "Modéré (2)",
+          "Criticité brute": "Modérée (6)",
+          "Dispositif de maîtrise des risques": "Registre des impayés revu mensuellement",
+          "Nature du dispositif": "Correctif",
+          "Criticité nette": "Modérée (4)"
+        },
+        {
+          "no": 35,
+          "Sous-processus": "Sécurité physique et habilitations",
+          "Tâche clé": "Conserver les fonds dans un coffre-fort",
+          "Cause racine": "Fonds hors coffre ou coffre non sécurisé",
+          "Risque identifié": "Vol interne ou externe",
+          "Probabilité": "Moyenne (2)",
+          "Impact": "Critique (4)",
+          "Criticité brute": "Élevée (8)",
+          "Dispositif de maîtrise des risques": "Coffre blindé à double fermeture",
+          "Nature du dispositif": "Préventif",
+          "Criticité nette": "Modérée (4)"
+        },
+        {
+          "no": 36,
+          "Sous-processus": "Sécurité physique et habilitations",
+          "Tâche clé": "Gérer les clés et les combinaisons",
+          "Cause racine": "Absence de gestion des clés et de renouvellement des codes",
+          "Risque identifié": "Accès non autorisé suite à duplication ou divulgation",
+          "Probabilité": "Moyenne (2)",
+          "Impact": "Critique (4)",
+          "Criticité brute": "Élevée (8)",
+          "Dispositif de maîtrise des risques": "Séparation clé et code",
+          "Nature du dispositif": "Préventif",
+          "Criticité nette": "Modérée (4)"
+        },
+        {
+          "no": 37,
+          "Sous-processus": "Sécurité physique et habilitations",
+          "Tâche clé": "Habiliter les accès au local de caisse",
+          "Cause racine": "Liste d'habilitation non mise à jour",
+          "Risque identifié": "Intrusion ou accès par personne non habilitée",
+          "Probabilité": "Moyenne (2)",
+          "Impact": "Majeur (3)",
+          "Criticité brute": "Modérée (6)",
+          "Dispositif de maîtrise des risques": "Contrôle d'accès biométrique",
+          "Nature du dispositif": "Préventif",
+          "Criticité nette": "Faible (3)"
+        },
+        {
+          "no": 38,
+          "Sous-processus": "Sécurité physique et habilitations",
+          "Tâche clé": "Gérer les profils et droits dans l'ERP",
+          "Cause racine": "Profils non revus, droits excessifs",
+          "Risque identifié": "Cumul de fonctions incompatibles, fraude en système",
+          "Probabilité": "Forte (3)",
+          "Impact": "Critique (4)",
+          "Criticité brute": "Critique (12)",
+          "Dispositif de maîtrise des risques": "Revue semestrielle des droits",
+          "Nature du dispositif": "Détectif",
+          "Criticité nette": "Élevée (8)"
+        },
+        {
+          "no": 39,
+          "Sous-processus": "Sécurité physique et habilitations",
+          "Tâche clé": "Assurer la vidéosurveillance et la conservation des enregistrements",
+          "Cause racine": "Caméras hors service, enregistrements non conservés",
+          "Risque identifié": "Absence de preuve en cas de sinistre ou de fraude",
+          "Probabilité": "Moyenne (2)",
+          "Impact": "Majeur (3)",
+          "Criticité brute": "Modérée (6)",
+          "Dispositif de maîtrise des risques": "Maintenance et sauvegarde des enregistrements",
+          "Nature du dispositif": "Détectif",
+          "Criticité nette": "Faible (3)"
+        },
+        {
+          "no": 40,
+          "Sous-processus": "Sécurité physique et habilitations",
+          "Tâche clé": "Assurer les fonds et formaliser le plan de gestion de sinistre",
+          "Cause racine": "Police d'assurance inadaptée, absence de plan",
+          "Risque identifié": "Perte financière non couverte en cas de vol ou sinistre",
+          "Probabilité": "Moyenne (2)",
+          "Impact": "Critique (4)",
+          "Criticité brute": "Élevée (8)",
+          "Dispositif de maîtrise des risques": "Revue annuelle de la couverture",
+          "Nature du dispositif": "Correctif",
+          "Criticité nette": "Modérée (4)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "Etape mission - Rapport d'orientation": [
+    {
+      "table 1": {
+        "Etape de mission": "Rapport d'orientation",
+        "Norme": "13.3 Objectifs et périmètre de la mission",
+        "Processus": "Sécurité de la trésorerie caisse",
+        "Source": "RCI-CAISSE-001",
+        "Reference": "RO-CAISSE-001"
+      }
+    },
+    {
+      "table 1b - Modélisation design": [
+        {
+          "Niveau 1 (entête)": "Périmètre & Axe",
+          "Niveau 2 (colonnes regroupées)": [
+            "Processus"
+          ]
+        },
+        {
+          "Niveau 1 (entête)": "Cadrage des objectifs d'audit",
+          "Niveau 2 (colonnes regroupées)": [
+            "Objectifs generaux de contrôle interne",
+            "Objectifs spécifiques"
+          ]
+        }
+      ]
+    },
+    {
+      "table 2": [
+        {
+          "no": 1,
+          "Processus": "Approvisionnement des caisses",
+          "Objectifs generaux de contrôle interne": "Maîtriser les appels de fonds et les encaisses maximales par site",
+          "Objectifs spécifiques": "Vérifier l'existence et le respect des prévisions hebdomadaires de trésorerie et des plafonds d'encaisse autorisés."
+        },
+        {
+          "no": 2,
+          "Processus": "Approvisionnement des caisses",
+          "Objectifs generaux de contrôle interne": "Garantir l'autorisation hiérarchique préalable des besoins",
+          "Objectifs spécifiques": "Tester la présence systématique d'une demande écrite et signée avant tout retrait bancaire destiné aux caisses."
+        },
+        {
+          "no": 3,
+          "Processus": "Approvisionnement des caisses",
+          "Objectifs generaux de contrôle interne": "Sécuriser les instruments de paiement de nivellement",
+          "Objectifs spécifiques": "Contrôler l'application effective de la double signature (DG/DAF) conformément aux spécimens déposés en banque."
+        },
+        {
+          "no": 4,
+          "Processus": "Approvisionnement des caisses",
+          "Objectifs generaux de contrôle interne": "Assurer la piste d'audit des virements de fonds internes",
+          "Objectifs spécifiques": "Vérifier que le compte SYSCOHADA 581000 est utilisé pour tout nivellement et apuré sans suspens ancien."
+        },
+        {
+          "no": 5,
+          "Processus": "Approvisionnement des caisses",
+          "Objectifs generaux de contrôle interne": "Protéger l'intégrité physique des fonds durant le transport",
+          "Objectifs spécifiques": "S'assurer du recours effectif à une société de transport de valeurs agréée et de la validité des bordereaux de convoyage."
+        },
+        {
+          "no": 6,
+          "Processus": "Approvisionnement des caisses",
+          "Objectifs generaux de contrôle interne": "Garantir la réalité des sommes réceptionnées aux guichets",
+          "Objectifs spécifiques": "Vérifier l'existence de procès-verbaux de comptage contradictoire à l'arrivée des fonds sur tous les sites."
+        },
+        {
+          "no": 7,
+          "Processus": "Approvisionnement des caisses",
+          "Objectifs generaux de contrôle interne": "Fiabiliser l'enregistrement comptable des approvisionnements",
+          "Objectifs spécifiques": "Tester l'exhaustivité et le délai d'inscription à J des entrées de fonds dans Sage 100 Trésorerie."
+        },
+        {
+          "no": 8,
+          "Processus": "Encaissement et réception des fonds",
+          "Objectifs generaux de contrôle interne": "Garantir l'exhaustivité de la collecte des recettes au comptant",
+          "Objectifs spécifiques": "Vérifier la continuité de la séquence numérique des reçus ERP émis pour chaque encaissement client."
+        },
+        {
+          "no": 9,
+          "Processus": "Encaissement et réception des fonds",
+          "Objectifs generaux de contrôle interne": "Prévenir les pertes liées à la circulation de faux billets",
+          "Objectifs spécifiques": "Contrôler le fonctionnement des détecteurs de faux billets dans les guichets et la sensibilisation des caissiers."
+        },
+        {
+          "no": 10,
+          "Processus": "Encaissement et réception des fonds",
+          "Objectifs generaux de contrôle interne": "Sécuriser les valeurs et effets de commerce reçus en paiement",
+          "Objectifs spécifiques": "S'assurer de l'endossement restrictif immédiat de tous les chèques clients et de leur consignation au registre."
+        },
+        {
+          "no": 11,
+          "Processus": "Encaissement et réception des fonds",
+          "Objectifs generaux de contrôle interne": "Assurer la cohérence entre flux commerciaux et flux financiers",
+          "Objectifs spécifiques": "Évaluer l'effectivité des rapprochements quotidiens entre factures comptant, bons de livraison et journal de caisse."
+        },
+        {
+          "no": 12,
+          "Processus": "Encaissement et réception des fonds",
+          "Objectifs generaux de contrôle interne": "Garantir le respect de l'indépendance des exercices (cut-off)",
+          "Objectifs spécifiques": "Tester l'absence de chevauchement de dates d'encaissement autour de la clôture et le verrouillage Sage 100."
+        },
+        {
+          "no": 13,
+          "Processus": "Encaissement et réception des fonds",
+          "Objectifs generaux de contrôle interne": "Prévenir le détournement d'encaissements par cavalerie",
+          "Objectifs spécifiques": "Vérifier que le lettrage des comptes clients 411 est assuré par un agent indépendant de la tenue de caisse."
+        },
+        {
+          "no": 14,
+          "Processus": "Encaissement et réception des fonds",
+          "Objectifs generaux de contrôle interne": "Encadrer strictement les annulations d'opérations de recette",
+          "Objectifs spécifiques": "Contrôler que toute annulation de reçu est approuvée par le superviseur et appuyée par la souche originale."
+        },
+        {
+          "no": 15,
+          "Processus": "Décaissements par caisse",
+          "Objectifs generaux de contrôle interne": "Garantir la légitimité et l'autorisation des dépenses payées",
+          "Objectifs spécifiques": "Tester la présence d'un bon de caisse approuvé préalablement par un responsable budgétaire habilité."
+        },
+        {
+          "no": 16,
+          "Processus": "Décaissements par caisse",
+          "Objectifs generaux de contrôle interne": "Faire respecter le seuil réglementaire des règlements en espèces",
+          "Objectifs spécifiques": "Rechercher dans le grand-livre tout décaissement > 100 000 FCFA TTC ou fractionnement de factures."
+        },
+        {
+          "no": 17,
+          "Processus": "Décaissements par caisse",
+          "Objectifs generaux de contrôle interne": "Assurer la validité juridique et fiscale des charges décaissées",
+          "Objectifs spécifiques": "Rapprocher un échantillon de décaissements (AA050) des factures originales probantes et conformes."
+        },
+        {
+          "no": 18,
+          "Processus": "Décaissements par caisse",
+          "Objectifs generaux de contrôle interne": "Empêcher le double paiement d'un même justificatif",
+          "Objectifs spécifiques": "Vérifier l'apposition effective du cachet humide 'PAYÉ PAR CAISSE' daté sur chaque pièce acquittée."
+        },
+        {
+          "no": 19,
+          "Processus": "Décaissements par caisse",
+          "Objectifs generaux de contrôle interne": "Maîtriser l'encours et l'apurement des avances de caisse",
+          "Objectifs spécifiques": "Examiner l'ancienneté des bons provisoires ouverts et vérifier le respect du délai maximal d'apurement de 48 heures."
+        },
+        {
+          "no": 20,
+          "Processus": "Décaissements par caisse",
+          "Objectifs generaux de contrôle interne": "Garantir l'exactitude comptable et analytique par site",
+          "Objectifs spécifiques": "Contrôler l'imputation quotidienne sur les bons comptes de charges SYSCOHADA et sur le bon code caisse."
+        },
+        {
+          "no": 21,
+          "Processus": "Inventaire et contrôle de caisse",
+          "Objectifs generaux de contrôle interne": "Assurer le suivi contradictoire journalier de l'encaisse",
+          "Objectifs spécifiques": "Vérifier l'établissement régulier des procès-verbaux de billetterie à 16h30 signés conjointement."
+        },
+        {
+          "no": 22,
+          "Processus": "Inventaire et contrôle de caisse",
+          "Objectifs generaux de contrôle interne": "Détecter les irrégularités via des contrôles surprises",
+          "Objectifs spécifiques": "Évaluer la fréquence, le caractère inopiné et la couverture géographique des inventaires sur les caisses décentralisées."
+        },
+        {
+          "no": 23,
+          "Processus": "Inventaire et contrôle de caisse",
+          "Objectifs generaux de contrôle interne": "Garantir l'exactitude du solde comptable de caisse (571)",
+          "Objectifs spécifiques": "Revoir le rapprochement entre existants physiques inventoriés et soldes théoriques du brouillard de caisse."
+        },
+        {
+          "no": 24,
+          "Processus": "Inventaire et contrôle de caisse",
+          "Objectifs generaux de contrôle interne": "Assurer le traitement rapide et régulier des écarts constatés",
+          "Objectifs spécifiques": "Vérifier l'émission des ordres de recette (déficits) et l'enregistrement des excédents au crédit du compte 7581."
+        },
+        {
+          "no": 25,
+          "Processus": "Remises en banque et dépôts",
+          "Objectifs generaux de contrôle interne": "Réduire l'exposition au risque par évacuation rapide des surplus",
+          "Objectifs spécifiques": "Calculer les délais réels de remise en banque des espèces excédentaires et des chèques par rapport au standard J+1."
+        },
+        {
+          "no": 26,
+          "Processus": "Remises en banque et dépôts",
+          "Objectifs generaux de contrôle interne": "S'assurer du dénouement bancaire complet des dépôts",
+          "Objectifs spécifiques": "Pointer les bordereaux de versement visés avec les relevés de banque et analyser tout suspens > 30 jours."
+        },
+        {
+          "no": 27,
+          "Processus": "Sécurité physique et informatique",
+          "Objectifs generaux de contrôle interne": "Prévenir les vols par une protection matérielle à double accès",
+          "Objectifs spécifiques": "Inspecter les coffres-forts des sites et vérifier la séparation effective clé/code entre caissier et superviseur."
+        },
+        {
+          "no": 28,
+          "Processus": "Sécurité physique et informatique",
+          "Objectifs generaux de contrôle interne": "Garantir la sûreté d'accès et la traçabilité vidéo des guichets",
+          "Objectifs spécifiques": "Contrôler l'accès biométrique aux locaux caisse et l'archivage continu des enregistrements vidéo sur 90 jours."
+        },
+        {
+          "no": 29,
+          "Processus": "Sécurité physique et informatique",
+          "Objectifs generaux de contrôle interne": "Maintenir la ségrégation informatique des tâches incompatibles",
+          "Objectifs spécifiques": "Auditer la matrice des profils Sage 100 pour confirmer qu'aucun agent ne cumule caisse, ordonnancement et comptabilité."
+        },
+        {
+          "no": 30,
+          "Processus": "Sécurité physique et informatique",
+          "Objectifs generaux de contrôle interne": "Assurer la protection financière face aux sinistres majeurs",
+          "Objectifs spécifiques": "Comparer les plafonds d'assurance vol/transport aux encaisses maximales observées sur les 6 caisses de SICOA SA."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "Etape mission - Référentiel de contrôle interne": [
+    {
+      "table 1": {
+        "Etape de mission": "Referentiel de controle interne",
+        "Norme": "13.2 Contrôle interne et cadre de référence",
+        "Processus": "Sécurité de la trésorerie caisse",
+        "Source": "CART-CAISSE-001",
+        "Reference": "RCI-CAISSE-001"
+      }
+    },
+    {
+      "table 1b - Modélisation design": [
+        {
+          "Niveau 1 (entête)": "Périmètre opérationnel",
+          "Niveau 2 (colonnes regroupées)": [
+            "Processus",
+            "Tache clé"
+          ]
+        },
+        {
+          "Niveau 1 (entête)": "Exigence de maîtrise",
+          "Niveau 2 (colonnes regroupées)": [
+            "objectif de contrôle",
+            "risques"
+          ]
+        },
+        {
+          "Niveau 1 (entête)": "Dispositif attendu",
+          "Niveau 2 (colonnes regroupées)": [
+            "contrôles clé"
+          ]
+        }
+      ]
+    },
+    {
+      "table 2": [
+        {
+          "no": 1,
+          "Processus": "Approvisionnement des caisses",
+          "Tache clé": "Établir la prévision des besoins en numéraire",
+          "objectif de contrôle": "Garantir l'adéquation des fonds appelés aux besoins réels tout en respectant le plafond d'encaisse.",
+          "risques": "Sur-approvisionnement exposant les liquidités au vol ou rupture d'encaisse bloquant les opérations.",
+          "contrôles clé": "Prévision hebdomadaire formalisée par site, comparée au plafond autorisé et validée par le DAF."
+        },
+        {
+          "no": 2,
+          "Processus": "Approvisionnement des caisses",
+          "Tache clé": "Émettre la demande d'approvisionnement de caisse",
+          "objectif de contrôle": "S'assurer que tout approvisionnement de caisse répond à un besoin autorisé.",
+          "risques": "Demande fictive, non justifiée ou surdimensionnée facilitant un détournement.",
+          "contrôles clé": "Bon de demande pré-numéroté revêtu de la double signature du demandeur et du DAF."
+        },
+        {
+          "no": 3,
+          "Processus": "Approvisionnement des caisses",
+          "Tache clé": "Autoriser le chèque ou l'ordre de virement de nivellement",
+          "objectif de contrôle": "Garantir le respect strict des pouvoirs bancaires et délégations de signature.",
+          "risques": "Émission d'un chèque ou virement sans double signature entraînant une sortie de fonds frauduleuse.",
+          "contrôles clé": "Double signature conjointe (DG + DAF) et vérification des spécimens par la banque."
+        },
+        {
+          "no": 4,
+          "Processus": "Approvisionnement des caisses",
+          "Tache clé": "Comptabiliser le transfert via le compte de virement interne 581",
+          "objectif de contrôle": "Assurer la traçabilité et l'apurement complet des fonds en transit.",
+          "risques": "Compte 581 non soldé masquant des fonds détournés ou non comptabilisés à destination.",
+          "contrôles clé": "Rapprochement et apurement hebdomadaire du compte 581000 visé par le Chef Comptable."
+        },
+        {
+          "no": 5,
+          "Processus": "Approvisionnement des caisses",
+          "Tache clé": "Convoyer les fonds vers le site de caisse",
+          "objectif de contrôle": "Protéger l'intégrité physique des liquidités pendant leur acheminement.",
+          "risques": "Vol, perte ou agression durant le transport des espèces entre banque et sites.",
+          "contrôles clé": "Convention avec un transporteur agréé blindé, remise sous scellés et couverture d'assurance."
+        },
+        {
+          "no": 6,
+          "Processus": "Approvisionnement des caisses",
+          "Tache clé": "Réceptionner et compter les fonds reçus",
+          "objectif de contrôle": "Confirmer la concordance exacte entre les fonds expédiés et les fonds reçus.",
+          "risques": "Manquant en transit ou erreur de comptage non détectée à la réception.",
+          "contrôles clé": "Comptage contradictoire immédiat et établissement d'un PV de réception cosigné."
+        },
+        {
+          "no": 7,
+          "Processus": "Approvisionnement des caisses",
+          "Tache clé": "Enregistrer l'approvisionnement en caisse",
+          "objectif de contrôle": "Garantir l'exhaustivité et la célérité de la comptabilisation des approvisionnements.",
+          "risques": "Omission d'écriture ou double enregistrement d'une entrée de fonds.",
+          "contrôles clé": "Enregistrement immédiat à J dans Sage 100 avec contrôle de séquence des pièces."
+        },
+        {
+          "no": 8,
+          "Processus": "Encaissement et réception des fonds",
+          "Tache clé": "Enregistrer les encaissements au guichet",
+          "objectif de contrôle": "Assurer l'exhaustivité de l'enregistrement de toutes les recettes d'espèces.",
+          "risques": "Détournement de ventes au comptant par non-délivrance de reçu.",
+          "contrôles clé": "Édition obligatoire d'un reçu séquentiel ERP et affichage client 'Exigez votre reçu'."
+        },
+        {
+          "no": 9,
+          "Processus": "Encaissement et réception des fonds",
+          "Tache clé": "Vérifier l'authenticité des coupures reçues",
+          "objectif de contrôle": "Prévenir l'acceptation de fausse monnaie en caisse.",
+          "risques": "Perte financière directe liée à l'encaissement de billets contrefaits.",
+          "contrôles clé": "Passage systématique de toutes les grosses coupures au détecteur UV/MG."
+        },
+        {
+          "no": 10,
+          "Processus": "Encaissement et réception des fonds",
+          "Tache clé": "Endosser et conserver les chèques reçus",
+          "objectif de contrôle": "Sécuriser les chèques contre le vol et le détournement d'encaissement.",
+          "risques": "Endossement au profit d'un tiers ou disparition de chèques en attente de remise.",
+          "contrôles clé": "Endossement restrictif immédiat au profit de SICOA SA et inscription au registre."
+        },
+        {
+          "no": 11,
+          "Processus": "Encaissement et réception des fonds",
+          "Tache clé": "Rapprocher les ventes au comptant des encaissements",
+          "objectif de contrôle": "Corréler les sorties de stocks/factures comptant avec les fonds en caisse.",
+          "risques": "Écart dissimulé entre facturation comptant et espèces effectivement versées.",
+          "contrôles clé": "Rapprochement journalier indépendant Gestion Commerciale / Journal de caisse."
+        },
+        {
+          "no": 12,
+          "Processus": "Encaissement et réception des fonds",
+          "Tache clé": "Respecter la séparation des exercices à la clôture",
+          "objectif de contrôle": "Rattacher chaque mouvement de trésorerie à son exercice exact.",
+          "risques": "Glissement d'encaissements N+1 en N (window dressing) ou inversement.",
+          "contrôles clé": "Verrouillage informatique des périodes clôturées dans Sage 100 et contrôle cut-off."
+        },
+        {
+          "no": 13,
+          "Processus": "Encaissement et réception des fonds",
+          "Tache clé": "Lettrer les règlements clients en espèces",
+          "objectif de contrôle": "Maintenir la fiabilité des comptes clients 411 et prévenir la cavalerie.",
+          "risques": "Cavalerie sur encaissements clients ou imputation sur un mauvais compte tiers.",
+          "contrôles clé": "Lettrage hebdomadaire réalisé par le comptable clients indépendant du caissier."
+        },
+        {
+          "no": 14,
+          "Processus": "Encaissement et réception des fonds",
+          "Tache clé": "Encadrer l'annulation des reçus d'encaissement",
+          "objectif de contrôle": "Empêcher les annulations frauduleuses de recettes déjà encaissées.",
+          "risques": "Annulation a posteriori d'un reçu valide pour détourner l'argent correspondant.",
+          "contrôles clé": "Validation écrite préalable du superviseur et archivage des reçus originaux annulés."
+        },
+        {
+          "no": 15,
+          "Processus": "Décaissements par caisse",
+          "Tache clé": "Valider la demande de décaissement (bon de caisse)",
+          "objectif de contrôle": "N'autoriser que les dépenses approuvées et conformes au budget.",
+          "risques": "Paiement de dépenses fictives, personnelles ou non autorisées.",
+          "contrôles clé": "Bon de caisse pré-numéroté approuvé par le responsable habilité avant remise des fonds."
+        },
+        {
+          "no": 16,
+          "Processus": "Décaissements par caisse",
+          "Tache clé": "Appliquer le plafond unitaire de décaissement en espèces",
+          "objectif de contrôle": "Limiter les paiements importants par caisse et imposer le circuit bancaire.",
+          "risques": "Contournement des circuits bancaires sécurisés et non-conformité fiscale.",
+          "contrôles clé": "Blocage système ERP à 100 000 FCFA TTC et analyse des fractionnements de factures."
+        },
+        {
+          "no": 17,
+          "Processus": "Décaissements par caisse",
+          "Tache clé": "Contrôler les pièces justificatives avant paiement",
+          "objectif de contrôle": "Justifier la réalité, l'évaluation exacte et la déductibilité fiscale des sorties.",
+          "risques": "Décaissements sans pièce probante ou rejet fiscal de charges (OHADA / CGI).",
+          "contrôles clé": "Check-list de conformité : facture originale, NCC, bon de réception et acquit."
+        },
+        {
+          "no": 18,
+          "Processus": "Décaissements par caisse",
+          "Tache clé": "Annuler les pièces justificatives après paiement",
+          "objectif de contrôle": "Éliminer tout risque de double règlement d'une même facture.",
+          "risques": "Re-présentation frauduleuse d'une facture déjà payée par caisse ou par banque.",
+          "contrôles clé": "Apposition immédiate du cachet humide indélébile 'PAYÉ PAR CAISSE' daté."
+        },
+        {
+          "no": 19,
+          "Processus": "Décaissements par caisse",
+          "Tache clé": "Suivre et apurer les bons provisoires et avances",
+          "objectif de contrôle": "Assurer le remboursement ou la justification rapide des avances remises.",
+          "risques": "Avances de fonds non justifiées transformées en pertes ou détournements déguisés.",
+          "contrôles clé": "État nominatif hebdomadaire suivi par le Trésorier avec blocage au-delà de 48 h."
+        },
+        {
+          "no": 20,
+          "Processus": "Décaissements par caisse",
+          "Tache clé": "Comptabiliser les décaissements par nature et site",
+          "objectif de contrôle": "Garantir l'exactitude de l'imputation comptable et analytique par caisse.",
+          "risques": "Erreur de compte de charge ou confusion entre les caisses Siège et Agences.",
+          "contrôles clé": "Saisie journalière avec code site obligatoire et revue du brouillard par le Chef Comptable."
+        },
+        {
+          "no": 21,
+          "Processus": "Inventaire et contrôle de caisse",
+          "Tache clé": "Réaliser l'arrêté quotidien de caisse",
+          "objectif de contrôle": "Vérifier chaque jour la concordance entre billets comptés et solde comptable.",
+          "risques": "Écarts non détectés s'accumulant ou dissimulés d'un jour sur l'autre.",
+          "contrôles clé": "Arrêté contradictoire quotidien à 16h30 avec billetterie signée par le superviseur."
+        },
+        {
+          "no": 22,
+          "Processus": "Inventaire et contrôle de caisse",
+          "Tache clé": "Effectuer des inventaires physiques inopinés",
+          "objectif de contrôle": "Tester par surprise l'existence réelle des espèces sur tous les sites.",
+          "risques": "Préparation frauduleuse de la caisse avant contrôle (emprunt temporaire de fonds).",
+          "contrôles clé": "Inventaires mensuels inopinés réalisés sur chaque agence avec double signature obligatoire."
+        },
+        {
+          "no": 23,
+          "Processus": "Inventaire et contrôle de caisse",
+          "Tache clé": "Analyser et justifier les écarts d'inventaire",
+          "objectif de contrôle": "Identifier immédiatement l'origine de tout écart positif ou négatif.",
+          "risques": "Détournement couvert sous forme de tolérance d'erreur ou d'écart non expliqué.",
+          "contrôles clé": "Rapprochement instantané physique/théorique et escalade immédiate au DAF."
+        },
+        {
+          "no": 24,
+          "Processus": "Inventaire et contrôle de caisse",
+          "Tache clé": "Comptabiliser les régularisations d'écarts de caisse",
+          "objectif de contrôle": "Refléter fidèlement les manquants ou excédents dans les comptes annuels.",
+          "risques": "Caisse faussée à l'actif ou non-enregistrement d'un produit exceptionnel (7581).",
+          "contrôles clé": "Ordre de recette (mise en débet) ou écriture 7581 validée par le Chef Comptable."
+        },
+        {
+          "no": 25,
+          "Processus": "Remises en banque et dépôts",
+          "Tache clé": "Effectuer les versements d'espèces et chèques à J+1",
+          "objectif de contrôle": "Limiter la détention prolongée d'espèces au-delà du plafond et encaisser vite les chèques.",
+          "risques": "Sinistre aggravé sur encaisse excessive ou perte/forclusion de chèques.",
+          "contrôles clé": "Suivi des délais J+1 et évacuation systématique de tout surplus au-delà du plafond."
+        },
+        {
+          "no": 26,
+          "Processus": "Remises en banque et dépôts",
+          "Tache clé": "Rapprocher les bordereaux de remise et relevés bancaires",
+          "objectif de contrôle": "Confirmer le crédit effectif et sans anomalie sur le compte bancaire 521.",
+          "risques": "Bordereau non crédité, manquant bancaire ou fraude à la remise.",
+          "contrôles clé": "Rapprochement bimensuel entre souches visées par la banque et extraits bancaires."
+        },
+        {
+          "no": 27,
+          "Processus": "Sécurité physique et informatique",
+          "Tache clé": "Protéger les fonds dans un coffre-fort à double sécurité",
+          "objectif de contrôle": "Empêcher l'accès unilatéral aux espèces stockées hors heures d'ouverture.",
+          "risques": "Vol interne ou effraction du coffre avec mise en jeu d'un seul agent.",
+          "contrôles clé": "Coffre blindé scellé avec clé détenue par le caissier et code secret par le superviseur."
+        },
+        {
+          "no": 28,
+          "Processus": "Sécurité physique et informatique",
+          "Tache clé": "Sécuriser le périmètre guichet et local caisse",
+          "objectif de contrôle": "Dissuader les intrusions et tracer tout accès physique aux zones sensibles.",
+          "risques": "Intrusion de personnel non autorisé ou agression au guichet sans preuve vidéo.",
+          "contrôles clé": "Contrôle d'accès biométrique journalisé et vidéosurveillance 24/7 conservée 90 jours."
+        },
+        {
+          "no": 29,
+          "Processus": "Sécurité physique et informatique",
+          "Tache clé": "Gérer les habilitations et la séparation des tâches ERP",
+          "objectif de contrôle": "Prévenir les conflits de tâches incompatibles dans le système d'information.",
+          "risques": "Modification rétroactive du brouillard de caisse ou cumul manipulation/comptabilisation.",
+          "contrôles clé": "Matrice SoD stricte dans Sage 100, revue semestrielle et audit des logs système."
+        },
+        {
+          "no": 30,
+          "Processus": "Sécurité physique et informatique",
+          "Tache clé": "Couvrir les risques d'encaisse par une police d'assurance",
+          "objectif de contrôle": "Transférer financièrement le risque résiduel de vol majeur ou d'agression.",
+          "risques": "Sous-assurance laissant à la charge de l'entreprise une perte importante.",
+          "contrôles clé": "Revue annuelle des plafonds garantis au contrat d'assurance vs encaisses réelles."
+        }
+      ]
+    }
+  ]
+}

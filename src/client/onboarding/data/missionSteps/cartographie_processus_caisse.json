@@ -1,0 +1,246 @@
+{
+  "Etape mission - Cartographie des processus": [
+    {
+      "table 1": {
+        "Etape de mission": "Cartographie des processus",
+        "Norme": "13.1 Compréhension des processus de l'organisation",
+        "Cycle": "Trésorerie",
+        "Processus": "Sécurité de la trésorerie caisse",
+        "Source": "QPC-CAISSE-001",
+        "Reference": "PROC-CAISSE-001"
+      }
+    },
+    {
+      "table 1b - Modélisation design": [
+        {
+          "Niveau 1 (entête)": "Structuration macro",
+          "Niveau 2 (colonnes regroupées)": [
+            "Cycle",
+            "Processus"
+          ]
+        },
+        {
+          "Niveau 1 (entête)": "Décomposition opérationnelle",
+          "Niveau 2 (colonnes regroupées)": [
+            "sous processus",
+            "operations"
+          ]
+        }
+      ]
+    },
+    {
+      "table 2": [
+        {
+          "no": 1,
+          "Cycle": "Trésorerie",
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Approvisionnement des caisses",
+          "operations": "Estimer les besoins hebdomadaires en numéraire par site (Siège Vridi, San-Pédro, Bouaké, agences) selon le budget et les plafonds d'encaisse"
+        },
+        {
+          "no": 2,
+          "Cycle": "Trésorerie",
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Approvisionnement des caisses",
+          "operations": "Établir et soumettre le bon de demande d'approvisionnement de caisse visé par le responsable d'entité"
+        },
+        {
+          "no": 3,
+          "Cycle": "Trésorerie",
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Approvisionnement des caisses",
+          "operations": "Émettre et signer conjointement (DG + DAF) le chèque barré ou l'ordre de virement de nivellement conformément à la grille de délégation"
+        },
+        {
+          "no": 4,
+          "Cycle": "Trésorerie",
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Approvisionnement des caisses",
+          "operations": "Enregistrer le transfert de fonds banque vers caisse via le compte de virement interne SYSCOHADA 581000 et suivre son apurement"
+        },
+        {
+          "no": 5,
+          "Cycle": "Trésorerie",
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Approvisionnement des caisses",
+          "operations": "Organiser l'enlèvement et le convoyage blindé des liquidités par le prestataire agréé sous bordereau de remise scellé"
+        },
+        {
+          "no": 6,
+          "Cycle": "Trésorerie",
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Approvisionnement des caisses",
+          "operations": "Réceptionner physiquement les fonds convoyés, procéder au comptage contradictoire et établir le PV de réception signé"
+        },
+        {
+          "no": 7,
+          "Cycle": "Trésorerie",
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Approvisionnement des caisses",
+          "operations": "Comptabiliser immédiatement l'entrée d'espèces dans le journal de caisse Sage 100 (débit 571 / crédit 581)"
+        },
+        {
+          "no": 8,
+          "Cycle": "Trésorerie",
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Encaissement et réception des fonds",
+          "operations": "Accueillir le client ou livreur au guichet sécurisé, compter les billets reçus et éditer séance tenante le reçu séquentiel ERP"
+        },
+        {
+          "no": 9,
+          "Cycle": "Trésorerie",
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Encaissement et réception des fonds",
+          "operations": "Contrôler systématiquement l'authenticité des coupures via le détecteur UV/MG avant validation de l'encaissement"
+        },
+        {
+          "no": 10,
+          "Cycle": "Trésorerie",
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Encaissement et réception des fonds",
+          "operations": "Vérifier la régularité formelle des chèques reçus, apposer l'endossement restrictif 'SICOA SA' et enregistrer dans le registre chèques"
+        },
+        {
+          "no": 11,
+          "Cycle": "Trésorerie",
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Encaissement et réception des fonds",
+          "operations": "Rapprocher chaque fin de journée les encaissements enregistrés en caisse avec les factures au comptant et bons de livraison"
+        },
+        {
+          "no": 12,
+          "Cycle": "Trésorerie",
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Encaissement et réception des fonds",
+          "operations": "Contrôler le respect de la date d'opération (cut-off) lors de l'imputation au journal de caisse sur les périodes ouvertes"
+        },
+        {
+          "no": 13,
+          "Cycle": "Trésorerie",
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Encaissement et réception des fonds",
+          "operations": "Transmettre les bordereaux de reçus à la comptabilité clients pour lettrage indépendant des comptes 411 et prévention de la cavalerie"
+        },
+        {
+          "no": 14,
+          "Cycle": "Trésorerie",
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Encaissement et réception des fonds",
+          "operations": "Soumettre toute demande d'annulation ou de modification d'un reçu à l'autorisation écrite du superviseur et conserver l'original annulé"
+        },
+        {
+          "no": 15,
+          "Cycle": "Trésorerie",
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Décaissements par caisse",
+          "operations": "Vérifier l'existence d'un bon de caisse pré-numéroté dûment approuvé par le responsable budgétaire et le DAF avant tout paiement"
+        },
+        {
+          "no": 16,
+          "Cycle": "Trésorerie",
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Décaissements par caisse",
+          "operations": "Contrôler le respect du plafond unitaire de 100 000 FCFA TTC et rejeter tout fractionnement de facture sur un même fournisseur"
+        },
+        {
+          "no": 17,
+          "Cycle": "Trésorerie",
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Décaissements par caisse",
+          "operations": "Valider l'authenticité, la conformité fiscale (NCC, facture originale) et l'acquit du bénéficiaire sur la pièce justificative"
+        },
+        {
+          "no": 18,
+          "Cycle": "Trésorerie",
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Décaissements par caisse",
+          "operations": "Appposer séance tenante le cachet indélébile 'PAYÉ PAR CAISSE' daté et référencé sur l'ensemble des pièces acquittées"
+        },
+        {
+          "no": 19,
+          "Cycle": "Trésorerie",
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Décaissements par caisse",
+          "operations": "Enregistrer et suivre les avances provisoires dans un état nominatif jusqu'à justification complète sous 48 heures"
+        },
+        {
+          "no": 20,
+          "Cycle": "Trésorerie",
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Décaissements par caisse",
+          "operations": "Comptabiliser quotidiennement chaque bon de caisse dans Sage 100 sur les comptes de charges appropriés (605, 61, 624, 628) avec code site"
+        },
+        {
+          "no": 21,
+          "Cycle": "Trésorerie",
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Inventaire et contrôle de caisse",
+          "operations": "Clôturer le guichet à 16h30, procéder au décompte physique des coupures et pièces et établir le PV contradictoire de billetterie"
+        },
+        {
+          "no": 22,
+          "Cycle": "Trésorerie",
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Inventaire et contrôle de caisse",
+          "operations": "Réaliser des inventaires physiques inopinés mensuels dans chaque agence et usine avec double signature caissier/contrôleur"
+        },
+        {
+          "no": 23,
+          "Cycle": "Trésorerie",
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Inventaire et contrôle de caisse",
+          "operations": "Rapprocher instantanément l'existant physique inventorié du solde théorique issu du brouillard de caisse Sage 100"
+        },
+        {
+          "no": 24,
+          "Cycle": "Trésorerie",
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Inventaire et contrôle de caisse",
+          "operations": "Documenter, escalader au DAF et comptabiliser tout écart (déficit en mise en débet ou excédent en compte 7581)"
+        },
+        {
+          "no": 25,
+          "Cycle": "Trésorerie",
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Remises en banque et dépôts",
+          "operations": "Préparer les remises en banque à J+1 dès dépassement du plafond d'encaisse et pour l'intégralité des chèques détenus"
+        },
+        {
+          "no": 26,
+          "Cycle": "Trésorerie",
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Remises en banque et dépôts",
+          "operations": "Pointer les bordereaux de versement visés par la banque avec les crédits sur relevés bancaires et confectionner l'état de rapprochement"
+        },
+        {
+          "no": 27,
+          "Cycle": "Trésorerie",
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Sécurité physique et informatique",
+          "operations": "Conserver les fonds et valeurs sous coffre blindé à double sécurité disjonctive (clé tenue par caissier, code par superviseur)"
+        },
+        {
+          "no": 28,
+          "Cycle": "Trésorerie",
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Sécurité physique et informatique",
+          "operations": "Contrôler les accès physiques au local caisse par lecteur biométrique et vérifier la continuité de la vidéosurveillance (90 jours)"
+        },
+        {
+          "no": 29,
+          "Cycle": "Trésorerie",
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Sécurité physique et informatique",
+          "operations": "Administrer les habilitations Sage 100 selon la séparation stricte des fonctions et auditer périodiquement les logs système"
+        },
+        {
+          "no": 30,
+          "Cycle": "Trésorerie",
+          "Processus": "Sécurité de la trésorerie caisse",
+          "sous processus": "Sécurité physique et informatique",
+          "operations": "Actualiser annuellement la couverture d'assurance vol/transport de fonds en adéquation avec les encaisses maximales des sites"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1228 @@
+{
+  "softwares": [
+    {
+      "softwareNumber": 1,
+      "id": "e-revision",
+      "logiciel": "E-revision",
+      "shortTitle": "E-revision",
+      "subtitle": "Planification & Contrôle des comptes (DD155, Couverture, Matrice des comptes)",
+      "description": "Études de cas pratiques pour maîtriser les commandes de planification dans E-revision : Design, Implémentation, Évaluation des risques, Feuilles de couverture et Matrice de contrôle des comptes.",
+      "cases": [
+        {
+          "QCM_no": 1,
+          "Logiciel": "E-revision",
+          "Phase": "Planification",
+          "Etape_de_mission": "Design",
+          "Norme_CRIPP": "Norme 13.6 - Programme de travail / Norme 2240",
+          "Cible_concernee": "Manager audit groupe, Chef de mission audit interne",
+          "Etude_de_cas": "Koffi, Manager audit groupe à Abidjan, supervise la révision des comptes d'une société commerciale appliquant le SYSCOHADA révisé.\n\nSon équipe vient de boucler la prise de connaissance sur les « rapprochements bancaires ».\n\nAvant d'aller sur les pièces comptables, il veut lancer rapidement l'évaluation de la conception du contrôle interne (Design) sur 10 lignes avec la feuille standard DD155.",
+          "Question": "Quelle commande Koffi doit-il exécuter en mode Normal dans E-revision ?",
+          "Choix_de_reponses": {
+            "A": "[Command] = Etape de mission\n[Processus] = rapprochements bancaires\n[test] : DD155\n[Etape précédente] = Design du contrôle interne\n[Etape de mission] = Implementation du contrôle interne\n[Integration] = Implementation_modelisation\n[Nb de lignes] = 25",
+            "B": "[Command] = Etape de mission\n[Processus] = rapprochements bancaires\n[test] : DD155\n[Etape précédente] = Prise de connaissance du domaine audite\n[Etape de mission] = Design\n[Integration] = Design\n[Nb de lignes] = 10",
+            "C": "[Command] = /feuille couverture\n[Processus] = Trésorerie\n[test] = AA040\n[reference] = Rapprochements\n[Nb de lignes] = 10",
+            "D": "[Command] = Etape de mission\n[Processus] = rapprochements bancaires\n[test] : DD155\n[Etape précédente] = Prise de connaissance du domaine audite\n[Etape de mission] = Design\n[Integration] = Design\n[Demo] = Activate\n[Nb de lignes] = 10"
+          },
+          "Bonne_reponse": "B",
+          "Analyse_des_autres_choix": {
+            "Choix A": "Incorrect : [Etape de mission] et [Integration] lancent l'Implementation sur 25 lignes au lieu du Design.",
+            "Choix C": "Incorrect : [Command] = /feuille couverture lance un test substantif du programme de contrôle (AA040) et non l'étape de planification Design.",
+            "Choix D": "Incorrect : ajoute [Demo] = Activate qui active des données de simulation au lieu du mode Normal demandé."
+          },
+          "Explication_variables_bonne_reponse": [
+            {
+              "Commande no": 1,
+              "Etape de mission": "Design",
+              "Commande": "[Command]",
+              "Quoi": "C'est l'ordre de base qui demande à E-revision de générer une étape de planification structurée.",
+              "Pourquoi": "Cela te place tout de suite dans le bon cadre méthodologique de révision sans devoir tracer un tableau à la main.",
+              "Comment": "Clique sur Démarrer > E-revision > Planification > Design > Normal, ou saisis « [Command] = Etape de mission ».",
+              "Correlation avec les autres Commandes": "Il lance l'étape nommée dans [Etape de mission] après celle indiquée dans [Etape précédente]."
+            },
+            {
+              "Commande no": 1,
+              "Etape de mission": "Design",
+              "Commande": "[Processus]",
+              "Quoi": "C'est le processus précis examiné par ton équipe, ici les « rapprochements bancaires ».",
+              "Pourquoi": "Cela évite les généralités et cible directement les contrôles liés à la banque et à la trésorerie.",
+              "Comment": "Tu inscris le nom exact du processus après « [Processus] = ».",
+              "Correlation avec les autres Commandes": "Le [Processus] oriente les risques et contrôles générés dans la feuille [test]."
+            },
+            {
+              "Commande no": 1,
+              "Etape de mission": "Design",
+              "Commande": "[test]",
+              "Quoi": "C'est le code de classement du papier de travail dans la bibliothèque E-revision, ici « DD155 ».",
+              "Pourquoi": "Chaque feuille porte une référence unique pour faciliter le classement du dossier et la revue du manager.",
+              "Comment": "Ce code s'insère automatiquement depuis le bouton Démarrer ou s'écrit « [test] : DD155 ».",
+              "Correlation avec les autres Commandes": "Il rattache le [Processus] au modèle prévu pour [Etape de mission] = Design."
+            },
+            {
+              "Commande no": 1,
+              "Etape de mission": "Design",
+              "Commande": "[Etape précédente]",
+              "Quoi": "C'est le travail déjà terminé juste avant, ici « Prise de connaissance du domaine audite ».",
+              "Pourquoi": "On vérifie si un contrôle est bien conçu uniquement après avoir compris comment fonctionne le service.",
+              "Comment": "Tu laisses ou saisis l'intitulé de l'étape antérieure déjà validée.",
+              "Correlation avec les autres Commandes": "Elle assure la suite logique entre la prise de connaissance et l'évaluation du Design."
+            },
+            {
+              "Commande no": 1,
+              "Etape de mission": "Design",
+              "Commande": "[Etape de mission]",
+              "Quoi": "C'est l'étape précise demandée au logiciel : « Design ».",
+              "Pourquoi": "Le Design vérifie si les procédures sur le papier suffisent à prévenir les erreurs avant de tester leur application réelle.",
+              "Comment": "Tu sélectionnes Design dans le menu Démarrer ou tu écris « [Etape de mission] = Design ».",
+              "Correlation avec les autres Commandes": "Elle commande le contenu du tableau en lien avec [Integration] = Design."
+            },
+            {
+              "Commande no": 1,
+              "Etape de mission": "Design",
+              "Commande": "[Integration]",
+              "Quoi": "C'est le réglage interne qui adapte la forme du tableau spécifiquement pour le Design.",
+              "Pourquoi": "Les colonnes d'évaluation du Design sont différentes de celles de l'Implementation ou des comptes.",
+              "Comment": "Ce paramètre est géré automatiquement par le menu Démarrer ; conserve la valeur « Design ».",
+              "Correlation avec les autres Commandes": "Il travaille en paire avec [Etape de mission] = Design."
+            },
+            {
+              "Commande no": 1,
+              "Etape de mission": "Design",
+              "Commande": "[Nb de lignes]",
+              "Quoi": "C'est le nombre exact de points de contrôle analysés dans le tableau, fixé à 10.",
+              "Pourquoi": "Dix lignes ciblées suffisent pour couvrir les points essentiels des rapprochements bancaires sans alourdir la planification.",
+              "Comment": "Tu indiques simplement « [Nb de lignes] = 10 » en fin de commande.",
+              "Correlation avec les autres Commandes": "Il fixe la hauteur du tableau généré pour [test] : DD155."
+            }
+          ]
+        },
+        {
+          "QCM_no": 2,
+          "Logiciel": "E-revision",
+          "Phase": "Planification",
+          "Etape_de_mission": "Design",
+          "Norme_CRIPP": "Norme 13.6 - Programme de travail",
+          "Cible_concernee": "Auditeur interne senior, Chef de mission audit interne",
+          "Etude_de_cas": "Aminata encadre un auditeur débutant à Dakar sur l'audit des « rapprochements bancaires ».\n\nAvant d'évaluer les vraies procédures du client, elle veut lui montrer un exemple complet et déjà rempli de la feuille DD155 (Design) avec des situations simulées.\n\nElle demande 10 lignes de démonstration pour lui faire voir concrètement comment conclure sur la conception d'un contrôle.",
+          "Question": "Quelle commande active ce mode d'entraînement dans E-revision ?",
+          "Choix_de_reponses": {
+            "A": "[Command] = Etape de mission\n[Processus] = rapprochements bancaires\n[test] : DD155\n[Etape précédente] = Prise de connaissance du domaine audite\n[Etape de mission] = Design\n[Integration] = Design\n[Nb de lignes] = 10",
+            "B": "[Command] = Etape de mission\n[Processus] = rapprochements bancaires\n[test] : DD155\n[Etape précédente] = Prise de connaissance du domaine audite\n[Etape de mission] = Design\n[Integration] = Design\n[Guide des commandes] : Activate\n[Nb de lignes] = 10",
+            "C": "[Command] = Etape de mission\n[Processus] = rapprochements bancaires\n[test] : DD155\n[Etape précédente] = Prise de connaissance du domaine audite\n[Etape de mission] = Design\n[Integration] = Design\n[Demo] = Activate\n[Nb de lignes] = 10",
+            "D": "[Command] = Etape de mission\n[Processus] = rapprochements bancaires\n[test] : DD155\n[Etape précédente] = Design du contrôle interne\n[Etape de mission] = Implementation du contrôle interne\n[Integration] = Implementation_modelisation\n[Demo] = Activate\n[Nb de lignes] = 25"
+          },
+          "Bonne_reponse": "C",
+          "Analyse_des_autres_choix": {
+            "Choix A": "Incorrect : sans [Demo] = Activate, le logiciel reste en mode Normal sans générer les exemples de démonstration.",
+            "Choix B": "Incorrect : [Guide des commandes] explique les variables de la commande, mais ne remplit pas un exemple de cas simulé.",
+            "Choix D": "Incorrect : lance l'étape Implementation sur 25 lignes au lieu du Design sur 10 lignes."
+          },
+          "Explication_variables_bonne_reponse": [
+            {
+              "Commande no": 2,
+              "Etape de mission": "Design",
+              "Commande": "[Command]",
+              "Quoi": "C'est l'ordre qui demande à E-revision de préparer une étape de mission complète.",
+              "Pourquoi": "Il garde ton exercice dans la structure officielle du cabinet ou de la direction d'audit.",
+              "Comment": "Passe par Démarrer > E-revision > Planification > Design > Demo, ou tape « [Command] = Etape de mission ».",
+              "Correlation avec les autres Commandes": "Il pilote l'étape définie dans [Etape de mission]."
+            },
+            {
+              "Commande no": 2,
+              "Etape de mission": "Design",
+              "Commande": "[Processus]",
+              "Quoi": "C'est le sujet sur lequel porte la simulation : « rapprochements bancaires ».",
+              "Pourquoi": "L'auditeur débutant s'exerce sur un cas de trésorerie réaliste qu'il retrouvera sur le terrain.",
+              "Comment": "Tu conserves ou adaptes le processus après « [Processus] = ».",
+              "Correlation avec les autres Commandes": "Il oriente le contenu des exemples générés par [Demo]."
+            },
+            {
+              "Commande no": 2,
+              "Etape de mission": "Design",
+              "Commande": "[test]",
+              "Quoi": "C'est la référence standard « DD155 » correspondant à la feuille d'évaluation du Design.",
+              "Pourquoi": "Le junior apprend dès le départ les bons codes de classement des dossiers.",
+              "Comment": "Renseigné tout seul via le menu Démarrer ou écrit « [test] : DD155 ».",
+              "Correlation avec les autres Commandes": "Il identifie la trame de travail liée à [Etape de mission]."
+            },
+            {
+              "Commande no": 2,
+              "Etape de mission": "Design",
+              "Commande": "[Etape précédente]",
+              "Quoi": "C'est l'étape antérieure de référence : « Prise de connaissance du domaine audite ».",
+              "Pourquoi": "Cela rappelle au junior que le Design s'appuie toujours sur ce qu'on a compris du fonctionnement de l'entreprise.",
+              "Comment": "Tu indiques l'étape qui précède dans le cheminement logique.",
+              "Correlation avec les autres Commandes": "Elle précède directement [Etape de mission] = Design."
+            },
+            {
+              "Commande no": 2,
+              "Etape de mission": "Design",
+              "Commande": "[Etape de mission]",
+              "Quoi": "C'est l'étape précise générée : « Design ».",
+              "Pourquoi": "Elle apprend à distinguer ce qui est écrit dans les procédures de ce qui est réellement appliqué.",
+              "Comment": "Tu sélectionnes Design dans le menu Démarrer ou écris « [Etape de mission] = Design ».",
+              "Correlation avec les autres Commandes": "Elle fonctionne avec [Integration] = Design et [Demo] = Activate."
+            },
+            {
+              "Commande no": 2,
+              "Etape de mission": "Design",
+              "Commande": "[Integration]",
+              "Quoi": "C'est le réglage qui prépare les liaisons propres à l'étape du Design.",
+              "Pourquoi": "Il garantit que les assertions, risques et conclusions s'enchaînent correctement.",
+              "Comment": "Garde la valeur « Design » pré-remplie par le menu.",
+              "Correlation avec les autres Commandes": "Il adapte la structure du tableau pour [Etape de mission] = Design."
+            },
+            {
+              "Commande no": 2,
+              "Etape de mission": "Design",
+              "Commande": "[Demo]",
+              "Quoi": "C'est l'interrupteur réglé sur « Activate » pour remplir le tableau avec des exemples fictifs réalistes.",
+              "Pourquoi": "C'est le meilleur moyen de former un junior avant la mission : il observe des lignes satisfaisantes et des anomalies déjà rédigées.",
+              "Comment": "Clique sur le mode « Demo » dans Démarrer ou ajoute « [Demo] = Activate ».",
+              "Correlation avec les autres Commandes": "Il remplit les [Nb de lignes] = 10 du [Processus] en respectant [Integration] = Design."
+            },
+            {
+              "Commande no": 2,
+              "Etape de mission": "Design",
+              "Commande": "[Nb de lignes]",
+              "Quoi": "C'est le nombre de situations simulées dans la feuille de démonstration, ici 10.",
+              "Pourquoi": "Dix cas variés permettent de faire un atelier rapide et efficace sans surcharger l'apprenant.",
+              "Comment": "Tu indiques « [Nb de lignes] = 10 » en dernière ligne.",
+              "Correlation avec les autres Commandes": "Il borne le nombre de cas générés par [Demo]."
+            }
+          ]
+        },
+        {
+          "QCM_no": 3,
+          "Logiciel": "E-revision",
+          "Phase": "Planification",
+          "Etape_de_mission": "Design",
+          "Norme_CRIPP": "Norme 2240 / Norme 13.6 - Programme de travail",
+          "Cible_concernee": "Manager audit groupe, Responsable audit interne",
+          "Etude_de_cas": "Dans une usine à Douala, Seydou veut vérifier la conception du contrôle interne des « rapprochements bancaires » (test DD155, 10 lignes).\n\nIl veut imposer un tableau détaillé à 10 colonnes (du Sous processus jusqu'à la Conclusion) et obtenir une explication complète de la méthode de révision comptable.\n\nIl souhaite aussi donner une consigne précise pour que l'outil simule à la fois des lignes satisfaisantes et des lignes non satisfaisantes.",
+          "Question": "Quelle commande répond exactement à l'attente de Seydou ?",
+          "Choix_de_reponses": {
+            "A": "[Command] = Etape de mission\n[Processus] = rapprochements bancaires\n[test] : DD155\n[Etape précédente] = Prise de connaissance du domaine audite\n[Etape de mission] = Design\n[Modele] : Sous processus, Objectif de contrôle, Taches cle, Questionnaire identification risque, Assertion, Dispositif de maitrises des risques du client, Contrôle cle attendus, references documentaire, Anomalies, Conclusion\n[Directive] = Remplir toutes les colonnes en simulant des lignes satisfaisantes et des lignes non satisfaisantes\n[Integration] = Design\n[Methodo revision] : Activate\n[Nb de lignes] = 10",
+            "B": "[Command] = Etape de mission\n[Processus] = rapprochements bancaires\n[test] : DD155\n[Etape précédente] = Prise de connaissance du domaine audite\n[Etape de mission] = Design\n[Integration] = Design\n[Demo] = Activate\n[Nb de lignes] = 10",
+            "C": "[Command] = Etape de mission\n[Processus] = rapprochements bancaires\n[test] : DD155\n[Etape précédente] = Prise de connaissance du domaine audite\n[Etape de mission] = Design\n[Modele] : Sous processus, Objectif de contrôle, Taches cle, Questionnaire identification risque, Assertion, Dispositif de maitrises des risques du client, Contrôle cle attendus, references documentaire, Anomalies, Conclusion\n[Directive] = Remplir toutes les colonnes en simulant des lignes satisfaisantes et des lignes non satisfaisantes\n[Integration] = Design\n[Guide des commandes] : Activate\n[Nb de lignes] = 10",
+            "D": "[Command] = Evaluation des risques\n[Processus] = Controle des rapprochements bancaires\n[Modele] : Sous processus, Taches cle, Assertion, risque, évaluation risque, probabilité, impact, controle audit\n[Matrice de criticite] = Matrice alphabetique - 4 niveau\n[Integration] = Implementation_cartographie\n[Methodo revision] : Activate\n[Nb de lignes] = 10"
+          },
+          "Bonne_reponse": "A",
+          "Analyse_des_autres_choix": {
+            "Choix B": "Incorrect : active [Demo] = Activate sans [Methodo revision], sans [Modele] à 10 colonnes et sans [Directive].",
+            "Choix C": "Incorrect : active [Guide des commandes] qui explique les variables de commande au lieu de [Methodo revision] qui explique la démarche de révision.",
+            "Choix D": "Incorrect : lance l'étape [Command] = Evaluation des risques avec matrice de criticité au lieu du Design (DD155)."
+          },
+          "Explication_variables_bonne_reponse": [
+            {
+              "Commande no": 3,
+              "Etape de mission": "Design",
+              "Commande": "[Command]",
+              "Quoi": "C'est l'ordre de génération d'une étape de révision structurée.",
+              "Pourquoi": "Il garantit que le travail produit s'intègre directement dans le dossier de planification.",
+              "Comment": "Clique sur Démarrer > E-revision > Planification > Design > Methodo revision, ou écris « [Command] = Etape de mission ».",
+              "Correlation avec les autres Commandes": "Il pilote [Etape de mission] et active les options de [Methodo revision]."
+            },
+            {
+              "Commande no": 3,
+              "Etape de mission": "Design",
+              "Commande": "[Processus]",
+              "Quoi": "C'est l'activité auditée : « rapprochements bancaires ».",
+              "Pourquoi": "Il concentre l'analyse sur les contrôles propres aux comptes bancaires.",
+              "Comment": "Tu renseignes le processus concerné après « [Processus] = ».",
+              "Correlation avec les autres Commandes": "Il donne le contenu métier aux 10 colonnes du [Modele]."
+            },
+            {
+              "Commande no": 3,
+              "Etape de mission": "Design",
+              "Commande": "[test]",
+              "Quoi": "C'est la référence du papier de travail : « DD155 ».",
+              "Pourquoi": "Il assure le bon référencement du test de conception dans le dossier permanent ou annuel.",
+              "Comment": "Inséré automatiquement via Démarrer ou saisi « [test] : DD155 ».",
+              "Correlation avec les autres Commandes": "Il relie ce tableau à l'étape [Etape de mission] = Design."
+            },
+            {
+              "Commande no": 3,
+              "Etape de mission": "Design",
+              "Commande": "[Etape précédente]",
+              "Quoi": "C'est l'étape antérieure : « Prise de connaissance du domaine audite ».",
+              "Pourquoi": "Le jugement sur la conception découle toujours des informations recueillies lors de la prise de connaissance.",
+              "Comment": "Tu gardes le nom de l'étape qui précède.",
+              "Correlation avec les autres Commandes": "Elle garantit la continuité logique avant [Etape de mission]."
+            },
+            {
+              "Commande no": 3,
+              "Etape de mission": "Design",
+              "Commande": "[Etape de mission]",
+              "Quoi": "C'est l'étape demandée : « Design ».",
+              "Pourquoi": "Elle évalue si la règle écrite chez le client protège vraiment contre le risque de fraude ou d'erreur.",
+              "Comment": "Sélectionnée dans Démarrer ou saisie après « [Etape de mission] = ».",
+              "Correlation avec les autres Commandes": "Elle est alignée sur [Integration] = Design."
+            },
+            {
+              "Commande no": 3,
+              "Etape de mission": "Design",
+              "Commande": "[Modele]",
+              "Quoi": "C'est la liste exacte des 10 colonnes imposées dans le tableau final.",
+              "Pourquoi": "On y compare directement ce qui est attendu par la norme (Contrôle clé attendu) à ce qui existe chez le client (Dispositif du client).",
+              "Comment": "Tu écris chaque titre de colonne séparé par une virgule après « [Modele] : ».",
+              "Correlation avec les autres Commandes": "La [Directive] vient remplir chacune de ces 10 colonnes sur les [Nb de lignes] demandées."
+            },
+            {
+              "Commande no": 3,
+              "Etape de mission": "Design",
+              "Commande": "[Directive]",
+              "Quoi": "C'est ta consigne personnalisée demandant de simuler des lignes satisfaisantes et non satisfaisantes.",
+              "Pourquoi": "Voir les deux cas côte à côte aide l'équipe à reconnaître immédiatement une faille de conception comme un cumul de tâches.",
+              "Comment": "Tu écris ton instruction en français simple après « [Directive] = ».",
+              "Correlation avec les autres Commandes": "Elle guide le contenu de la colonne Anomalies et Conclusion du [Modele]."
+            },
+            {
+              "Commande no": 3,
+              "Etape de mission": "Design",
+              "Commande": "[Integration]",
+              "Quoi": "C'est le réglage qui structure les données selon la logique du Design.",
+              "Pourquoi": "Il assure que les risques et les assertions sont correctement rattachés au dispositif du client.",
+              "Comment": "Laisse la valeur « Design » proposée par défaut.",
+              "Correlation avec les autres Commandes": "Il complète [Etape de mission] = Design."
+            },
+            {
+              "Commande no": 3,
+              "Etape de mission": "Design",
+              "Commande": "[Methodo revision]",
+              "Quoi": "C'est l'option réglée sur « Activate » pour afficher l'explication complète de la méthode de révision.",
+              "Pourquoi": "Tes auditeurs comprennent non seulement le tableau, mais aussi le raisonnement professionnel qui justifie chaque colonne.",
+              "Comment": "Choisis le mode « Methodo revision » dans Démarrer ou ajoute « [Methodo revision] : Activate ».",
+              "Correlation avec les autres Commandes": "Il accompagne le [Modele] et la [Directive] d'un guide méthodologique complet."
+            },
+            {
+              "Commande no": 3,
+              "Etape de mission": "Design",
+              "Commande": "[Nb de lignes]",
+              "Quoi": "C'est la longueur du tableau fixé à 10 lignes.",
+              "Pourquoi": "Dix lignes ciblées couvrent les points essentiels sans alourdir la revue du manager.",
+              "Comment": "Tu tapes « [Nb de lignes] = 10 ».",
+              "Correlation avec les autres Commandes": "Il délimite le nombre de situations générées selon [Modele] et [Directive]."
+            }
+          ]
+        },
+        {
+          "QCM_no": 4,
+          "Logiciel": "E-revision",
+          "Phase": "Planification",
+          "Etape_de_mission": "Design",
+          "Norme_CRIPP": "Norme 12.3 - Supervision et amélioration de la réalisation",
+          "Cible_concernee": "Responsable audit interne, Auditeur interne senior",
+          "Etude_de_cas": "Nadia prend en main E-revision pour la première fois dans un cabinet à Cotonou.\n\nElle veut lancer l'étape « Design » (test DD155, 10 lignes) sur les « rapprochements bancaires » avec le modèle à 10 colonnes et la consigne de simulation mixte.\n\nMais avant tout, elle veut que le logiciel lui explique le rôle de chaque paramètre de sa commande pour apprendre à les modifier toute seule.",
+          "Question": "Quelle commande Nadia doit-elle choisir dans le menu Démarrer ?",
+          "Choix_de_reponses": {
+            "A": "[Command] = Etape de mission\n[Processus] = rapprochements bancaires\n[test] : DD155\n[Etape précédente] = Prise de connaissance du domaine audite\n[Etape de mission] = Design\n[Modele] : Sous processus, Objectif de contrôle, Taches cle, Questionnaire identification risque, Assertion, Dispositif de maitrises des risques du client, Contrôle cle attendus, references documentaire, Anomalies, Conclusion\n[Directive] = Remplir toutes les colonnes en simulant des lignes satisfaisantes et des lignes non satisfaisantes\n[Integration] = Design\n[Methodo revision] : Activate\n[Nb de lignes] = 10",
+            "B": "[Command] = Etape de mission\n[Processus] = rapprochements bancaires\n[test] : DD155\n[Etape précédente] = Prise de connaissance du domaine audite\n[Etape de mission] = Design\n[Integration] = Design\n[Demo] = Activate\n[Nb de lignes] = 10",
+            "C": "[Command] = Etape de mission\n[Processus] = rapprochements bancaires\n[test] : DD155\n[Etape précédente] = Prise de connaissance du domaine audite\n[Etape de mission] = Design\n[Integration] = Design\n[Nb de lignes] = 10",
+            "D": "[Command] = Etape de mission\n[Processus] = rapprochements bancaires\n[test] : DD155\n[Etape précédente] = Prise de connaissance du domaine audite\n[Etape de mission] = Design\n[Modele] : Sous processus, Objectif de contrôle, Taches cle, Questionnaire identification risque, Assertion, Dispositif de maitrises des risques du client, Contrôle cle attendus, references documentaire, Anomalies, Conclusion\n[Directive] = Remplir toutes les colonnes en simulant des lignes satisfaisantes et des lignes non satisfaisantes\n[Integration] = Design\n[Guide des commandes] : Activate\n[Nb de lignes] = 10"
+          },
+          "Bonne_reponse": "D",
+          "Analyse_des_autres_choix": {
+            "Choix A": "Incorrect : [Methodo revision] explique la méthode d'audit comptable, mais n'explique pas les variables de commande du logiciel.",
+            "Choix B": "Incorrect : [Demo] = Activate génère un exemple rempli sans guide sur les paramètres de commande ni le modèle à 10 colonnes.",
+            "Choix C": "Incorrect : le mode Normal génère directement le tableau sans expliquer les variables ni appliquer la directive de simulation."
+          },
+          "Explication_variables_bonne_reponse": [
+            {
+              "Commande no": 4,
+              "Etape de mission": "Design",
+              "Commande": "[Command]",
+              "Quoi": "C'est l'ordre de création de l'étape de mission.",
+              "Pourquoi": "Il lance l'automatisation du tableau de Design dans E-revision.",
+              "Comment": "Menu Démarrer > E-revision > Planification > Design > Guide des commandes, ou saisis « [Command] = Etape de mission ».",
+              "Correlation avec les autres Commandes": "Il coordonne l'exécution de [Etape de mission] et [Guide des commandes]."
+            },
+            {
+              "Commande no": 4,
+              "Etape de mission": "Design",
+              "Commande": "[Processus]",
+              "Quoi": "C'est le processus étudié : « rapprochements bancaires ».",
+              "Pourquoi": "L'explication des commandes reste ancrée dans un exemple concret de trésorerie.",
+              "Comment": "Indique ton processus après « [Processus] = ».",
+              "Correlation avec les autres Commandes": "Il fixe le sujet du tableau [Modele]."
+            },
+            {
+              "Commande no": 4,
+              "Etape de mission": "Design",
+              "Commande": "[test]",
+              "Quoi": "C'est le code du papier de travail : « DD155 ».",
+              "Pourquoi": "Il montre à la nouvelle utilisatrice comment chaque test est rattaché à un code de dossier.",
+              "Comment": "Pré-rempli dans le menu ou écrit « [test] : DD155 ».",
+              "Correlation avec les autres Commandes": "Il référence la feuille liée à [Etape de mission] = Design."
+            },
+            {
+              "Commande no": 4,
+              "Etape de mission": "Design",
+              "Commande": "[Etape précédente]",
+              "Quoi": "C'est l'étape antérieure : « Prise de connaissance du domaine audite ».",
+              "Pourquoi": "Cela illustre comment relier deux étapes successives dans l'outil.",
+              "Comment": "Laisse ou modifie le nom de l'étape précédente.",
+              "Correlation avec les autres Commandes": "Elle précède logiquement [Etape de mission]."
+            },
+            {
+              "Commande no": 4,
+              "Etape_de_mission": "Design",
+              "Etape de mission": "Design",
+              "Commande": "[Etape de mission]",
+              "Quoi": "C'est l'étape visée : « Design ».",
+              "Pourquoi": "Cela indique au guide quelles spécificités du Design doivent être commentées.",
+              "Comment": "Renseigné automatiquement en choisissant Design dans Démarrer.",
+              "Correlation avec les autres Commandes": "Elle s'associe à [Integration] = Design."
+            },
+            {
+              "Commande no": 4,
+              "Etape de mission": "Design",
+              "Commande": "[Modele]",
+              "Quoi": "C'est la liste exacte des 10 colonnes demandées pour ce tableau.",
+              "Pourquoi": "Nadia apprend comment ajouter ou retirer des colonnes selon le format de son cabinet.",
+              "Comment": "Liste les colonnes séparées par des virgules après « [Modele] : ».",
+              "Correlation avec les autres Commandes": "Le [Guide des commandes] expliquera comment adapter ce [Modele]."
+            },
+            {
+              "Commande no": 4,
+              "Etape de mission": "Design",
+              "Commande": "[Directive]",
+              "Quoi": "C'est la consigne sur mesure pour obtenir des lignes satisfaisantes et non satisfaisantes.",
+              "Pourquoi": "Cela montre comment piloter la sortie du logiciel avec une phrase claire.",
+              "Comment": "Écris ton instruction après « [Directive] = ».",
+              "Correlation avec les autres Commandes": "Elle pilote le remplissage du [Modele]."
+            },
+            {
+              "Commande no": 4,
+              "Etape de mission": "Design",
+              "Commande": "[Integration]",
+              "Quoi": "C'est le paramètre d'alignement réglé sur « Design ».",
+              "Pourquoi": "Le guide montre que ce réglage assure la bonne structure du papier de travail.",
+              "Comment": "Conserve la valeur « Design » issue du menu.",
+              "Correlation avec les autres Commandes": "Il suit [Etape de mission] = Design."
+            },
+            {
+              "Commande no": 4,
+              "Etape de mission": "Design",
+              "Commande": "[Guide des commandes]",
+              "Quoi": "C'est l'option réglée sur « Activate » pour recevoir l'explication détaillée de chaque paramètre utilisé.",
+              "Pourquoi": "C'est le mode d'auto-formation intégré : en une commande, un utilisateur débutant comprend comment personnaliser ses futures requêtes.",
+              "Comment": "Clique sur « Guide des commandes » dans Démarrer ou ajoute « [Guide des commandes] : Activate ».",
+              "Correlation avec les autres Commandes": "Il analyse et commente toutes les autres variables présentes dans cette commande."
+            },
+            {
+              "Commande no": 4,
+              "Etape de mission": "Design",
+              "Commande": "[Nb de lignes]",
+              "Quoi": "C'est la taille du tableau fixée à 10 lignes.",
+              "Pourquoi": "Nadia voit tout de suite comment ajuster le volume des travaux.",
+              "Comment": "Inscris « [Nb de lignes] = 10 ».",
+              "Correlation avec les autres Commandes": "Il calibre le volume final généré avec le [Modele]."
+            }
+          ]
+        },
+        {
+          "QCM_no": 5,
+          "Logiciel": "E-revision",
+          "Phase": "Planification",
+          "Etape_de_mission": "Implementation",
+          "Norme_CRIPP": "Norme 14.2 - Analyses et constats potentiels",
+          "Cible_concernee": "Chef de mission audit interne, Auditeur interne senior",
+          "Etude_de_cas": "Après avoir validé le Design du contrôle interne sur les « rapprochements bancaires » (référence DD155), Issa passe à l'étape suivante à Bamako.\n\nIl veut maintenant tester si les contrôles prévus sont réellement mis en œuvre au quotidien chez le client.\n\nIl lance l'étape « Implementation du contrôle interne » en mode Normal sur 25 lignes.",
+          "Question": "Quelle commande Issa doit-il utiliser dans E-revision ?",
+          "Choix_de_reponses": {
+            "A": "[Command] = Etape de mission\n[Processus] = rapprochements bancaires\n[test] : DD155\n[Etape précédente] = Prise de connaissance du domaine audite\n[Etape de mission] = Design\n[Integration] = Design\n[Nb de lignes] = 10",
+            "B": "[Command] = Etape de mission\n[Processus] = rapprochements bancaires\n[test] : DD155\n[Etape précédente] = Design du contrôle interne\n[Etape de mission] = Implementation du contrôle interne\n[Integration] = Implementation_modelisation\n[Nb de lignes] = 25",
+            "C": "[Command] = Etape de mission\n[Processus] = rapprochements bancaires\n[test] : DD155\n[Etape précédente] = Design du contrôle interne\n[Etape de mission] = Implementation du contrôle interne\n[Integration] = Implementation_modelisation\n[Demo] = Activate\n[Nb de lignes] = 25",
+            "D": "[Command] = Couverture\n[Processus] = Controle des rapprochements bancaires\n[Contrôle] = vérifier que les rapprochements bancaires ont été étables et approuvés sur la periode\n[Integration] = Implementation_programme_controle\n[Nb de lignes] = 25"
+          },
+          "Bonne_reponse": "B",
+          "Analyse_des_autres_choix": {
+            "Choix A": "Incorrect : reste bloqué à l'étape précédente ([Etape de mission] = Design sur 10 lignes).",
+            "Choix C": "Incorrect : active [Demo] = Activate alors qu'Issa a demandé le mode Normal.",
+            "Choix D": "Incorrect : lance une feuille de couverture ([Command] = Couverture) au lieu du tableau de modélisation d'Implementation."
+          },
+          "Explication_variables_bonne_reponse": [
+            {
+              "Commande no": 5,
+              "Etape de mission": "Implementation",
+              "Commande": "[Command]",
+              "Quoi": "C'est la commande qui génère l'étape de planification demandée.",
+              "Pourquoi": "Elle assure un passage propre du Design vers les travaux de vérification de l'Implementation.",
+              "Comment": "Démarrer > E-revision > Planification > Implementation > Normal, ou saisis « [Command] = Etape de mission ».",
+              "Correlation avec les autres Commandes": "Il active la trame correspondant à [Etape de mission]."
+            },
+            {
+              "Commande no": 5,
+              "Etape de mission": "Implementation",
+              "Commande": "[Processus]",
+              "Quoi": "C'est le même processus suivi depuis le Design : « rapprochements bancaires ».",
+              "Pourquoi": "Garder le même intitulé garantit que l'on teste l'application des mêmes contrôles.",
+              "Comment": "Conserve « rapprochements bancaires » après « [Processus] = ».",
+              "Correlation avec les autres Commandes": "Il lie la feuille [test] : DD155 aux opérations bancaires."
+            },
+            {
+              "Commande no": 5,
+              "Etape de mission": "Implementation",
+              "Commande": "[test]",
+              "Quoi": "C'est la référence du papier de travail : « DD155 ».",
+              "Pourquoi": "Cela permet de classer l'Implementation juste à côté du Design dans le dossier de révision.",
+              "Comment": "Laisse « [test] : DD155 » généré par le menu.",
+              "Correlation avec les autres Commandes": "Il identifie la feuille associée à [Etape de mission]."
+            },
+            {
+              "Commande no": 5,
+              "Etape de mission": "Implementation",
+              "Commande": "[Etape précédente]",
+              "Quoi": "C'est l'étape qui vient juste avant : « Design du contrôle interne ».",
+              "Pourquoi": "On ne teste la mise en œuvre que des contrôles dont la conception a d'abord été analysée.",
+              "Comment": "Indique « Design du contrôle interne » après « [Etape précédente] = ».",
+              "Correlation avec les autres Commandes": "Elle fait le pont entre les résultats du Design et la nouvelle [Etape de mission]."
+            },
+            {
+              "Commande no": 5,
+              "Etape de mission": "Implementation",
+              "Commande": "[Etape de mission]",
+              "Quoi": "C'est l'étape demandée maintenant : « Implementation du contrôle interne ».",
+              "Pourquoi": "Un beau manuel de procédures ne sert à rien si le comptable ne l'applique pas. Cette étape vérifie la réalité sur le terrain.",
+              "Comment": "Choisis Implementation dans Démarrer ou écris « [Etape de mission] = Implementation du contrôle interne ».",
+              "Correlation avec les autres Commandes": "Elle détermine le mode de structuration [Integration] = Implementation_modelisation."
+            },
+            {
+              "Commande no": 5,
+              "Etape de mission": "Implementation",
+              "Commande": "[Integration]",
+              "Quoi": "C'est le réglage interne fixé sur « Implementation_modelisation ».",
+              "Pourquoi": "Il adapte automatiquement les colonnes pour passer de la théorie (Design) aux preuves d'application (Implementation).",
+              "Comment": "Conserve ce paramètre tel que fourni par le menu Démarrer.",
+              "Correlation avec les autres Commandes": "Il adapte le format de [Etape de mission]."
+            },
+            {
+              "Commande no": 5,
+              "Etape de mission": "Implementation",
+              "Commande": "[Nb de lignes]",
+              "Quoi": "C'est la taille du tableau fixée à 25 lignes.",
+              "Pourquoi": "Vingt-cinq lignes offrent assez d'espace pour couvrir les principaux contrôles bancaires à vérifier sur la période.",
+              "Comment": "Tu inscris « [Nb de lignes] = 25 ».",
+              "Correlation avec les autres Commandes": "Il détermine le nombre de tests modélisés pour [Processus]."
+            }
+          ]
+        },
+        {
+          "QCM_no": 6,
+          "Logiciel": "E-revision",
+          "Phase": "Planification",
+          "Etape_de_mission": "Implementation",
+          "Norme_CRIPP": "Norme 14.2 - Analyses et constats potentiels",
+          "Cible_concernee": "Auditeur interne senior, Chef de mission audit interne",
+          "Etude_de_cas": "Salif forme deux auditeurs juniors à Lomé avant de lancer les tests de terrain sur l'Implementation des « rapprochements bancaires » (référence DD155).\n\nIl veut générer l'étape « Implementation du contrôle interne » sur 25 lignes, mais avec des données fictives déjà remplies pour leur montrer comment renseigner les résultats et conclusions.",
+          "Question": "Quelle commande Salif doit-il envoyer ?",
+          "Choix_de_reponses": {
+            "A": "[Command] = Etape de mission\n[Processus] = rapprochements bancaires\n[test] : DD155\n[Etape précédente] = Design du contrôle interne\n[Etape de mission] = Implementation du contrôle interne\n[Integration] = Implementation_modelisation\n[Demo] = Activate\n[Nb de lignes] = 25",
+            "B": "[Command] = Etape de mission\n[Processus] = rapprochements bancaires\n[test] : DD155\n[Etape précédente] = Design du contrôle interne\n[Etape de mission] = Implementation du contrôle interne\n[Integration] = Implementation_modelisation\n[Nb de lignes] = 25",
+            "C": "[Command] = Etape de mission\n[Processus] = rapprochements bancaires\n[test] : DD155\n[Etape précédente] = Prise de connaissance du domaine audite\n[Etape de mission] = Design\n[Integration] = Design\n[Demo] = Activate\n[Nb de lignes] = 10",
+            "D": "[Command] = Couverture\n[Processus] = Controle des rapprochements bancaires\n[Contrôle] = vérifier que les rapprochements bancaires ont été étables et approuvés sur la periode\n[Integration] = Implementation_programme_controle\n[Nb de lignes] = 25\n[Demo] = Activate"
+          },
+          "Bonne_reponse": "A",
+          "Analyse_des_autres_choix": {
+            "Choix B": "Incorrect : en mode Normal sans [Demo] = Activate, le logiciel ne produit pas de simulation de démonstration.",
+            "Choix C": "Incorrect : lance l'étape Design (10 lignes) au lieu d'Implementation (25 lignes).",
+            "Choix D": "Incorrect : génère une feuille de couverture ([Command] = Couverture) au lieu de la modélisation d'Implementation."
+          },
+          "Explication_variables_bonne_reponse": [
+            {
+              "Commande no": 6,
+              "Etape de mission": "Implementation",
+              "Commande": "[Command]",
+              "Quoi": "C'est l'ordre de générer une étape de mission dans E-revision.",
+              "Pourquoi": "Il garantit que la démonstration suit le format exact de la feuille de travail d'Implementation.",
+              "Comment": "Démarrer > E-revision > Planification > Implementation > Demo, ou saisis « [Command] = Etape de mission ».",
+              "Correlation avec les autres Commandes": "Il orchestre [Etape de mission] avec [Demo] = Activate."
+            },
+            {
+              "Commande no": 6,
+              "Etape de mission": "Implementation",
+              "Commande": "[Processus]",
+              "Quoi": "C'est le processus étudié : « rapprochements bancaires ».",
+              "Pourquoi": "Les exemples simulés porteront sur des contrôles concrets de banque (signatures, suspens, délais).",
+              "Comment": "Indique « rapprochements bancaires » après « [Processus] = ».",
+              "Correlation avec les autres Commandes": "Il alimente en cas pratiques l'étape [Etape de mission]."
+            },
+            {
+              "Commande no": 6,
+              "Etape de mission": "Implementation",
+              "Commande": "[test]",
+              "Quoi": "C'est la référence du papier de travail : « DD155 ».",
+              "Pourquoi": "Il garde le lien de classement avec la feuille de Design.",
+              "Comment": "Laisse « [test] : DD155 ».",
+              "Correlation avec les autres Commandes": "Il identifie le test de contrôle interne."
+            },
+            {
+              "Commande no": 6,
+              "Etape de mission": "Implementation",
+              "Commande": "[Etape précédente]",
+              "Quoi": "C'est l'étape antérieure : « Design du contrôle interne ».",
+              "Pourquoi": "Cela montre aux juniors que l'Implementation vérifie sur pièces ce qui a été validé en Design.",
+              "Comment": "Renseigne « Design du contrôle interne ».",
+              "Correlation avec les autres Commandes": "Elle précède logiquement [Etape de mission]."
+            },
+            {
+              "Commande no": 6,
+              "Etape de mission": "Implementation",
+              "Commande": "[Etape de mission]",
+              "Quoi": "C'est l'étape ciblée : « Implementation du contrôle interne ».",
+              "Pourquoi": "Elle apprend aux juniors à documenter si un contrôle fonctionne réellement ou s'il reste purement théorique.",
+              "Comment": "Choisis Implementation dans Démarrer ou saisis son intitulé exact.",
+              "Correlation avec les autres Commandes": "Elle est liée à [Integration] = Implementation_modelisation."
+            },
+            {
+              "Commande no": 6,
+              "Etape de mission": "Implementation",
+              "Commande": "[Integration]",
+              "Quoi": "C'est le réglage interne « Implementation_modelisation ».",
+              "Pourquoi": "Il prépare le bon affichage des colonnes de tests de fonctionnement.",
+              "Comment": "Conserve la valeur par défaut générée par le menu.",
+              "Correlation avec les autres Commandes": "Il structure le tableau rempli par [Demo]."
+            },
+            {
+              "Commande no": 6,
+              "Etape de mission": "Implementation",
+              "Commande": "[Demo]",
+              "Quoi": "C'est l'option réglée sur « Activate » qui remplit le tableau avec des exemples de tests complets.",
+              "Pourquoi": "Tes juniors voient tout de suite comment relier un échantillon, un document de test et une conclusion.",
+              "Comment": "Sélectionne « Demo » dans Démarrer ou écris « [Demo] = Activate ».",
+              "Correlation avec les autres Commandes": "Il remplit les [Nb de lignes] = 25 de l'[Etape de mission]."
+            },
+            {
+              "Commande no": 6,
+              "Etape de mission": "Implementation",
+              "Commande": "[Nb de lignes]",
+              "Quoi": "C'est le volume du tableau fixé à 25 lignes.",
+              "Pourquoi": "Vingt-cinq exemples offrent un panel varié de contrôles réussis et de défaillances.",
+              "Comment": "Tu tapes « [Nb de lignes] = 25 ».",
+              "Correlation avec les autres Commandes": "Il fixe la longueur du tableau généré par [Demo]."
+            }
+          ]
+        },
+        {
+          "QCM_no": 7,
+          "Logiciel": "E-revision",
+          "Phase": "Planification",
+          "Etape_de_mission": "Implementation",
+          "Norme_CRIPP": "Norme 2240 / Norme 14.2",
+          "Cible_concernee": "Manager audit groupe, Responsable audit interne",
+          "Etude_de_cas": "Lors du Design des « rapprochements bancaires », Aïcha a découvert à Dakar que le comptable fournisseurs émet les paiements et prépare aussi les rapprochements bancaires (cumul de fonctions).\n\nElle veut maintenant lancer l'étape « Implementation du contrôle interne » (test DD155, 25 lignes) en fournissant au logiciel ces résultats du Design.\n\nElle exige l'aide méthodologique de révision et un modèle précis à 7 colonnes (Objectif de contrôle, Travaux a effectuer, Resultat, Tableau de test, Document de test, Echantillon, Conclusion).",
+          "Question": "Quelle commande permet d'exploiter les résultats du Design pour construire les tests d'Implementation ?",
+          "Choix_de_reponses": {
+            "A": "[Command] = Etape de mission\n[Processus] = rapprochements bancaires\n[test] : DD155\n[Etape précédente] = Design du contrôle interne\n[Etape de mission] = Implementation du contrôle interne\n[Modele] : Objectif de contrôle, Travaux a effectuer, Resultat, Tableau de test, Document de test, Echantillon, Conclusion\n[Integration] = Implementation_modelisation\n[Methodo revision] : Activate\n[Nb de lignes] = 25",
+            "B": "[Command] = Etape de mission\n[Processus] = rapprochements bancaires\n[test] : DD155\n[Etape précédente] = Design du contrôle interne\n[Etape de mission] = Implementation du contrôle interne\n[Contexte de base] = Résultats des tests sur le Design (cumul de fonctions du comptable fournisseurs sur Sage - Non-Satisfaisant)\n[Modele] : Objectif de contrôle, Travaux a effectuer, Resultat, Tableau de test, Document de test, Echantillon, Conclusion\n[Integration] = Implementation_modelisation\n[Guide des commandes] : Activate\n[Nb de lignes] = 25",
+            "C": "[Command] = Etape de mission\n[Processus] = rapprochements bancaires\n[test] : DD155\n[Etape précédente] = Design du contrôle interne\n[Etape de mission] = Implementation du contrôle interne\n[Contexte de base] = Résultats des tests sur le Design (cumul de fonctions du comptable fournisseurs sur Sage - Non-Satisfaisant)\n[Modele] : Objectif de contrôle, Travaux a effectuer, Resultat, Tableau de test, Document de test, Echantillon, Conclusion\n[Integration] = Implementation_modelisation\n[Methodo revision] : Activate\n[Nb de lignes] = 25",
+            "D": "[Command] = Evaluation des risques\n[Processus] = Controle des rapprochements bancaires\n[Modele] : Sous processus, Taches cle, Assertion, risque, évaluation risque, probabilité, impact, controle audit\n[Matrice de criticite] = Matrice alphabetique - 4 niveau\n[Contexte de base] = Résultats du Design\n[Modelisation] : les informations des rapprochements bancaires\n[Integration] = Implementation_cartographie\n[Methodo revision] : Activate\n[Nb de lignes] = 25"
+          },
+          "Bonne_reponse": "C",
+          "Analyse_des_autres_choix": {
+            "Choix A": "Incorrect : oublie [Contexte de base], donc le logiciel ne connaît pas la faille réelle repérée lors du Design.",
+            "Choix B": "Incorrect : active [Guide des commandes] au lieu de [Methodo revision] : Activate.",
+            "Choix D": "Incorrect : lance l'Evaluation des risques avec matrice alphabétique au lieu du tableau de tests d'Implementation."
+          },
+          "Explication_variables_bonne_reponse": [
+            {
+              "Commande no": 7,
+              "Etape de mission": "Implementation",
+              "Commande": "[Command]",
+              "Quoi": "C'est l'ordre de générer l'étape structurée de planification.",
+              "Pourquoi": "Il lance l'atelier d'Implementation conforme à la démarche de révision.",
+              "Comment": "Démarrer > E-revision > Planification > Implementation > Methodo revision, ou saisis « [Command] = Etape de mission ».",
+              "Correlation avec les autres Commandes": "Il pilote [Etape de mission] en s'appuyant sur [Contexte de base]."
+            },
+            {
+              "Commande no": 7,
+              "Etape de mission": "Implementation",
+              "Commande": "[Processus]",
+              "Quoi": "C'est le processus audité : « rapprochements bancaires ».",
+              "Pourquoi": "Il maintient l'unité de sujet entre le Design et l'Implementation.",
+              "Comment": "Tu renseignes « rapprochements bancaires » après « [Processus] = ».",
+              "Correlation avec les autres Commandes": "Il cible les travaux du [Modele] sur la banque."
+            },
+            {
+              "Commande no": 7,
+              "Etape de mission": "Implementation",
+              "Commande": "[test]",
+              "Quoi": "C'est la référence du papier de travail : « DD155 ».",
+              "Pourquoi": "Elle assure la traçabilité du dossier de contrôle interne.",
+              "Comment": "Laisse « [test] : DD155 ».",
+              "Correlation avec les autres Commandes": "Il classe le tableau issu de [Etape de mission]."
+            },
+            {
+              "Commande no": 7,
+              "Etape de mission": "Implementation",
+              "Commande": "[Etape précédente]",
+              "Quoi": "C'est l'étape antérieure : « Design du contrôle interne ».",
+              "Pourquoi": "Elle rappelle l'origine des constats injectés dans l'outil.",
+              "Comment": "Indique « Design du contrôle interne ».",
+              "Correlation avec les autres Commandes": "C'est d'elle que provient le contenu de [Contexte de base]."
+            },
+            {
+              "Commande no": 7,
+              "Etape de mission": "Implementation",
+              "Commande": "[Etape de mission]",
+              "Quoi": "C'est l'étape à produire : « Implementation du contrôle interne ».",
+              "Pourquoi": "Elle transforme les constats du Design en tests concrets de vérification sur échantillon.",
+              "Comment": "Sélectionne Implementation dans Démarrer ou saisis son intitulé.",
+              "Correlation avec les autres Commandes": "Elle s'appuie sur [Contexte de base] et [Integration]."
+            },
+            {
+              "Commande no": 7,
+              "Etape de mission": "Implementation",
+              "Commande": "[Contexte de base]",
+              "Quoi": "Ce sont les résultats obtenus lors du Design que tu fournis à l'outil (ici le cumul de fonctions repéré sur Sage).",
+              "Pourquoi": "Au lieu de créer des tests génériques, E-revision adapte les vérifications à la faille exacte constatée chez le client.",
+              "Comment": "Tu colles les résultats du tableau Design ou tu résumes le constat juste après « [Contexte de base] = ».",
+              "Correlation avec les autres Commandes": "Il alimente directement la colonne Travaux a effectuer et Echantillon du [Modele]."
+            },
+            {
+              "Commande no": 7,
+              "Etape de mission": "Implementation",
+              "Commande": "[Modele]",
+              "Quoi": "Ce sont les 7 colonnes exactes exigées pour tester l'application des contrôles.",
+              "Pourquoi": "L'auditeur sait quel document demander, quel échantillon prélever et comment conclure.",
+              "Comment": "Écris les 7 colonnes séparées par des virgules après « [Modele] : ».",
+              "Correlation avec les autres Commandes": "Il met en forme les tests issus de [Contexte de base]."
+            },
+            {
+              "Commande no": 7,
+              "Etape de mission": "Implementation",
+              "Commande": "[Integration]",
+              "Quoi": "C'est le réglage interne fixé sur « Implementation_modelisation ».",
+              "Pourquoi": "Il adapte la présentation au suivi de mise en œuvre des contrôles.",
+              "Comment": "Conserve la valeur par défaut du menu Démarrer.",
+              "Correlation avec les autres Commandes": "Il complète [Etape de mission]."
+            },
+            {
+              "Commande no": 7,
+              "Etape de mission": "Implementation",
+              "Commande": "[Methodo revision]",
+              "Quoi": "C'est l'interrupteur « Activate » qui ajoute les explications de la démarche de révision.",
+              "Pourquoi": "L'équipe comprend comment confirmer ou infirmer l'application réelle d'un contrôle déjà jugé faible en Design.",
+              "Comment": "Choisis le mode Methodo revision dans Démarrer ou saisis « [Methodo revision] : Activate ».",
+              "Correlation avec les autres Commandes": "Il commente la logique qui relie [Contexte de base] au [Modele]."
+            },
+            {
+              "Commande no": 7,
+              "Etape de mission": "Implementation",
+              "Commande": "[Nb de lignes]",
+              "Quoi": "C'est le nombre de lignes du tableau, fixé à 25.",
+              "Pourquoi": "Il permet de couvrir tous les contrôles de l'étape Design avec leurs tests correspondants.",
+              "Comment": "Saisis « [Nb de lignes] = 25 ».",
+              "Correlation avec les autres Commandes": "Il borne la taille du [Modele]."
+            }
+          ]
+        },
+        {
+          "QCM_no": 8,
+          "Logiciel": "E-revision",
+          "Phase": "Planification",
+          "Etape_de_mission": "Evaluation risque",
+          "Norme_CRIPP": "Norme 13.2 - Évaluation des risques dans le cadre de la mission",
+          "Cible_concernee": "Directeur de l'audit interne, Manager audit groupe",
+          "Etude_de_cas": "Dans un groupe industriel à Abidjan, Oumar doit évaluer les risques liés au « Controle des rapprochements bancaires » après les tests de contrôle interne.\n\nSon groupe utilise une échelle alphabétique à 4 niveaux pour coter la gravité des risques sur 25 lignes.\n\nIl veut un tableau à 8 colonnes (Sous processus, Taches cle, Assertion, risque, évaluation risque, probabilité, impact, controle audit) en mode Normal.",
+          "Question": "Quelle commande Oumar doit-il saisir dans E-revision ?",
+          "Choix_de_reponses": {
+            "A": "[Command] = /Cartographie des risques\n[Processus] = Sécurité trésorerie\n[Modele] : operationnel, risque, évaluation risque, probabilité, impact, controle audit\n[Matrice de criticite] = Matrice numerique - 5 niveau\n[Integration] = integration_min\n[Nb de lignes] = 40",
+            "B": "[Command] = Evaluation des risques\n[Processus] = Controle des rapprochements bancaires\n[Modele] : Sous processus, Taches cle, Assertion, risque, évaluation risque, probabilité, impact, controle audit\n[Matrice de criticite] = Matrice numerique - 5 niveau\n[Contexte de base]\n[Modelisation] : les informations des rapprochements bancaires\n[Integration] = Implementation_cartographie\n[Nb de lignes] = 25",
+            "C": "[Command] = Evaluation des risques\n[Processus] = Controle des rapprochements bancaires\n[Modele] : Sous processus, Taches cle, Assertion, risque, évaluation risque, probabilité, impact, controle audit\n[Matrice de criticite] = Matrice alphabetique - 4 niveau\n[Contexte de base]\n[Modelisation] : les informations des rapprochements bancaires\n[Integration] = Implementation_cartographie\n[Demo] = Activate\n[Nb de lignes] = 25",
+            "D": "[Command] = Evaluation des risques\n[Processus] = Controle des rapprochements bancaires\n[Modele] : Sous processus, Taches cle, Assertion, risque, évaluation risque, probabilité, impact, controle audit\n[Matrice de criticite] = Matrice alphabetique - 4 niveau\n[Contexte de base]\n[Modelisation] : les informations des rapprochements bancaires\n[Integration] = Implementation_cartographie\n[Nb de lignes] = 25"
+          },
+          "Bonne_reponse": "D",
+          "Analyse_des_autres_choix": {
+            "Choix A": "Incorrect : utilise la commande de cartographie d'E-audit pro sur 40 lignes avec une matrice numérique à 5 niveaux.",
+            "Choix B": "Incorrect : utilise une matrice numérique à 5 niveaux au lieu de la matrice alphabétique à 4 niveaux exigée par le groupe.",
+            "Choix C": "Incorrect : active le mode [Demo] = Activate au lieu du mode Normal demandé."
+          },
+          "Explication_variables_bonne_reponse": [
+            {
+              "Commande no": 8,
+              "Etape de mission": "Evaluation risque",
+              "Commande": "[Command]",
+              "Quoi": "C'est l'ordre de lancer l'étape d'« Evaluation des risques » dans E-revision.",
+              "Pourquoi": "Avant de fixer l'étendue des tests sur les comptes, l'auditeur doit mesurer les risques résiduels du cycle.",
+              "Comment": "Démarrer > E-revision > Planification > Evaluation risque > Normal, ou tape « [Command] = Evaluation des risques ».",
+              "Correlation avec les autres Commandes": "Il lance l'analyse cotée selon la [Matrice de criticite]."
+            },
+            {
+              "Commande no": 8,
+              "Etape de mission": "Evaluation risque",
+              "Commande": "[Processus]",
+              "Quoi": "C'est le périmètre précis évalué : « Controle des rapprochements bancaires ».",
+              "Pourquoi": "Il évite d'évaluer toute la trésorerie d'un bloc et concentre la cotation sur les rapprochements.",
+              "Comment": "Indique le processus après « [Processus] = ».",
+              "Correlation avec les autres Commandes": "Il précise le sujet repris dans [Modelisation] et le [Modele]."
+            },
+            {
+              "Commande no": 8,
+              "Etape de mission": "Evaluation risque",
+              "Commande": "[Modele]",
+              "Quoi": "Ce sont les 8 colonnes de la grille d'analyse des risques.",
+              "Pourquoi": "Il relie chaque tâche clé et chaque assertion comptable à un risque, à sa note et au contrôle d'audit adapté.",
+              "Comment": "Liste les 8 colonnes séparées par des virgules après « [Modele] : ».",
+              "Correlation avec les autres Commandes": "Les colonnes probabilité et impact sont calculées via la [Matrice de criticite]."
+            },
+            {
+              "Commande no": 8,
+              "Etape de mission": "Evaluation risque",
+              "Commande": "[Matrice de criticite]",
+              "Quoi": "C'est la règle de notation des risques, réglée ici sur « Matrice alphabetique - 4 niveau ».",
+              "Pourquoi": "Cela permet d'aligner les notes d'audit exactement sur l'échelle officielle utilisée par ton groupe (A, B, C, D).",
+              "Comment": "Sélectionne ou inscris « Matrice alphabetique - 4 niveau ».",
+              "Correlation avec les autres Commandes": "Elle remplit les colonnes évaluation risque, probabilité et impact du [Modele]."
+            },
+            {
+              "Commande no": 8,
+              "Etape de mission": "Evaluation risque",
+              "Commande": "[Contexte de base]",
+              "Quoi": "C'est l'emplacement réservé aux informations ou constats issus des étapes précédentes (Design et Implementation).",
+              "Pourquoi": "Il permet d'ajuster la gravité du risque si un contrôle clé est défaillant chez le client.",
+              "Comment": "Tu peux y coller tes constats précédents ou le laisser prêt à recevoir le fil du dossier.",
+              "Correlation avec les autres Commandes": "Il complète les éléments décrits dans [Modelisation]."
+            },
+            {
+              "Commande no": 8,
+              "Etape de mission": "Evaluation risque",
+              "Commande": "[Modelisation]",
+              "Quoi": "C'est la précision sur la matière à structurer dans le tableau : « les informations des rapprochements bancaires ».",
+              "Pourquoi": "Elle rappelle à l'outil de bien organiser les données opérationnelles et comptables du rapprochement.",
+              "Comment": "Inscris le thème à modéliser après « [Modelisation] : ».",
+              "Correlation avec les autres Commandes": "Elle oriente le découpage des lignes du [Modele] en lien avec [Processus]."
+            },
+            {
+              "Commande no": 8,
+              "Etape de mission": "Evaluation risque",
+              "Commande": "[Integration]",
+              "Quoi": "C'est le réglage interne fixé sur « Implementation_cartographie ».",
+              "Pourquoi": "Il fait le lien direct entre les failles trouvées en Implementation et la cotation des risques.",
+              "Comment": "Conserve la valeur pré-remplie par le menu Démarrer.",
+              "Correlation avec les autres Commandes": "Il structure l'ensemble de [Command] = Evaluation des risques."
+            },
+            {
+              "Commande no": 8,
+              "Etape de mission": "Evaluation risque",
+              "Commande": "[Nb de lignes]",
+              "Quoi": "C'est le nombre de risques évalués dans le tableau, fixé à 25.",
+              "Pourquoi": "Vingt-cinq lignes couvrent l'ensemble des zones sensibles des rapprochements sans dispersion.",
+              "Comment": "Inscris « [Nb de lignes] = 25 ».",
+              "Correlation avec les autres Commandes": "Il limite la hauteur finale du [Modele]."
+            }
+          ]
+        },
+        {
+          "QCM_no": 9,
+          "Logiciel": "E-revision",
+          "Phase": "Planification",
+          "Etape_de_mission": "Evaluation risque",
+          "Norme_CRIPP": "Norme 13.2 - Évaluation des risques",
+          "Cible_concernee": "Chef de mission audit interne, Auditeur interne senior",
+          "Etude_de_cas": "Fatou reprend le dossier d'évaluation des risques sur le « Controle des rapprochements bancaires » (25 lignes, matrice alphabétique à 4 niveaux).\n\nSes deux auditeurs juniors ne savent pas comment relier une faille de contrôle interne à une assertion et à la cotation probabilité/impact.\n\nElle souhaite donc activer l'explication complète de la démarche de révision en plus du tableau à 8 colonnes.",
+          "Question": "Quelle option Fatou doit-elle ajouter à la commande d'Evaluation des risques ?",
+          "Choix_de_reponses": {
+            "A": "[Command] = Evaluation des risques\n[Processus] = Controle des rapprochements bancaires\n[Modele] : Sous processus, Taches cle, Assertion, risque, évaluation risque, probabilité, impact, controle audit\n[Matrice de criticite] = Matrice alphabetique - 4 niveau\n[Contexte de base]\n[Modelisation] : les informations des rapprochements bancaires\n[Integration] = Implementation_cartographie\n[Demo] = Activate\n[Nb de lignes] = 25",
+            "B": "[Command] = Evaluation des risques\n[Processus] = Controle des rapprochements bancaires\n[Modele] : Sous processus, Taches cle, Assertion, risque, évaluation risque, probabilité, impact, controle audit\n[Matrice de criticite] = Matrice alphabetique - 4 niveau\n[Contexte de base]\n[Modelisation] : les informations des rapprochements bancaires\n[Integration] = Implementation_cartographie\n[Methodo revision] : Activate\n[Nb de lignes] = 25",
+            "C": "[Command] = Evaluation des risques\n[Processus] = Controle des rapprochements bancaires\n[Modele] : Sous processus, Taches cle, Assertion, risque, évaluation risque, probabilité, impact, controle audit\n[Matrice de criticite] = Matrice alphabetique - 4 niveau\n[Contexte de base]\n[Modelisation] : les informations des rapprochements bancaires\n[Integration] = Implementation_cartographie\n[Guide des commandes] : Activate\n[Nb de lignes] = 25",
+            "D": "[Command] = Etape de mission\n[Processus] = rapprochements bancaires\n[test] : DD155\n[Etape précédente] = Prise de connaissance du domaine audite\n[Etape de mission] = Design\n[Integration] = Design\n[Methodo revision] : Activate\n[Nb de lignes] = 10"
+          },
+          "Bonne_reponse": "B",
+          "Analyse_des_autres_choix": {
+            "Choix A": "Incorrect : [Demo] = Activate produit des données d'exemple mais sans le détail méthodologique de révision.",
+            "Choix C": "Incorrect : [Guide des commandes] explique comment écrire la commande, pas comment coter les risques en révision comptable.",
+            "Choix D": "Incorrect : lance l'étape Design (DD155) au lieu d'Evaluation des risques."
+          },
+          "Explication_variables_bonne_reponse": [
+            {
+              "Commande no": 9,
+              "Etape de mission": "Evaluation risque",
+              "Commande": "[Command]",
+              "Quoi": "C'est l'ordre de générer l'étape « Evaluation des risques ».",
+              "Pourquoi": "Il permet d'identifier les assertions comptables exposées avant le contrôle des comptes.",
+              "Comment": "Démarrer > E-revision > Planification > Evaluation risque > Methodo revision, ou saisis « [Command] = Evaluation des risques ».",
+              "Correlation avec les autres Commandes": "Il lance la cotation avec la [Matrice de criticite] et les explications de [Methodo revision]."
+            },
+            {
+              "Commande no": 9,
+              "Etape de mission": "Evaluation risque",
+              "Commande": "[Processus]",
+              "Quoi": "C'est le périmètre analysé : « Controle des rapprochements bancaires ».",
+              "Pourquoi": "Il recentre la cotation uniquement sur les risques du rapprochement bancaire.",
+              "Comment": "Tu renseignes le nom du processus après « [Processus] = ».",
+              "Correlation avec les autres Commandes": "Il fixe le sujet de [Modelisation]."
+            },
+            {
+              "Commande no": 9,
+              "Etape de mission": "Evaluation risque",
+              "Commande": "[Modele]",
+              "Quoi": "Ce sont les 8 colonnes imposées pour évaluer chaque risque et son assertion.",
+              "Pourquoi": "Il montre clairement le chemin entre tâche clé, assertion menacée et contrôle d'audit.",
+              "Comment": "Liste les 8 entêtes séparées par des virgules.",
+              "Correlation avec les autres Commandes": "Il est commenté étape par étape grâce à [Methodo revision]."
+            },
+            {
+              "Commande no": 9,
+              "Etape de mission": "Evaluation risque",
+              "Commande": "[Matrice de criticite]",
+              "Quoi": "C'est l'échelle choisie : « Matrice alphabetique - 4 niveau ».",
+              "Pourquoi": "Elle assure une cotation homogène sur 4 niveaux de gravité.",
+              "Comment": "Garde la mention « Matrice alphabetique - 4 niveau ».",
+              "Correlation avec les autres Commandes": "Elle alimente les notes de probabilité et d'impact du [Modele]."
+            },
+            {
+              "Commande no": 9,
+              "Etape de mission": "Evaluation risque",
+              "Commande": "[Contexte de base]",
+              "Quoi": "C'est l'espace réservé aux faits collectés dans les étapes antérieures.",
+              "Pourquoi": "Il permet d'ancrer la cotation dans la réalité constatée chez le client.",
+              "Comment": "Laisse la rubrique prête ou insères-y tes constats de Design/Implementation.",
+              "Correlation avec les autres Commandes": "Il enrichit la [Modelisation]."
+            },
+            {
+              "Commande no": 9,
+              "Etape de mission": "Evaluation risque",
+              "Commande": "[Modelisation]",
+              "Quoi": "C'est l'indication « les informations des rapprochements bancaires ».",
+              "Pourquoi": "Elle guide la mise en tableau des points sensibles de la banque.",
+              "Comment": "Conserve la précision après « [Modelisation] : ».",
+              "Correlation avec les autres Commandes": "Elle précise le [Processus] pour le [Modele]."
+            },
+            {
+              "Commande no": 9,
+              "Etape de mission": "Evaluation risque",
+              "Commande": "[Integration]",
+              "Quoi": "C'est le réglage interne « Implementation_cartographie ».",
+              "Pourquoi": "Il assure la continuité entre les tests d'Implementation et la cartographie des risques.",
+              "Comment": "Conserve la valeur générée par le menu Démarrer.",
+              "Correlation avec les autres Commandes": "Il relie le tableau aux étapes précédentes de planification."
+            },
+            {
+              "Commande no": 9,
+              "Etape de mission": "Evaluation risque",
+              "Commande": "[Methodo revision]",
+              "Quoi": "C'est l'interrupteur réglé sur « Activate » qui affiche le raisonnement complet de révision.",
+              "Pourquoi": "Les juniors apprennent pourquoi telle défaillance du client augmente le risque sur l'assertion Validité ou Exhaustivité.",
+              "Comment": "Sélectionne « Methodo revision » dans Démarrer ou ajoute « [Methodo revision] : Activate ».",
+              "Correlation avec les autres Commandes": "Il explique comment utiliser les notes de la [Matrice de criticite] et les colonnes du [Modele]."
+            },
+            {
+              "Commande no": 9,
+              "Etape de mission": "Evaluation risque",
+              "Commande": "[Nb de lignes]",
+              "Quoi": "C'est la taille du tableau fixée à 25 lignes.",
+              "Pourquoi": "Vingt-cinq risques évalués offrent une vue complète sans lourdeur.",
+              "Comment": "Indique « [Nb de lignes] = 25 ».",
+              "Correlation avec les autres Commandes": "Il fixe le nombre de lignes du [Modele]."
+            }
+          ]
+        },
+        {
+          "QCM_no": 10,
+          "Logiciel": "E-revision",
+          "Phase": "Planification",
+          "Etape_de_mission": "Feuille de couverture implementation",
+          "Norme_CRIPP": "Norme 14.6 - Documentation relative à la mission",
+          "Cible_concernee": "Auditeur interne senior, Chef de mission audit interne",
+          "Etude_de_cas": "Dans une banque à Yaoundé, Ibrahim doit documenter sur une vraie feuille de test si les « rapprochements bancaires » ont bien été établis et approuvés sur toute la période.\n\nIl veut préparer une feuille de couverture vierge de 25 lignes prête à recevoir les preuves réelles du terrain en mode Normal.",
+          "Question": "Quelle commande Ibrahim doit-il exécuter dans E-revision ?",
+          "Choix_de_reponses": {
+            "A": "[Command] = Couverture\n[Processus] = Controle des rapprochements bancaires\n[Contrôle] = vérifier que les rapprochements bancaires ont été établis et approuvés sur la periode\n[Integration] = Implementation_programme_controle\n[Nb de lignes] = 25",
+            "B": "[Command] = Couverture\n[Processus] = Controle des rapprochements bancaires\n[Contrôle] = vérifier que les rapprochements bancaires ont été établis et approuvés sur la periode\n[Integration] = Implementation_programme_controle\n[Nb de lignes] = 25\n[Demo] = Activate",
+            "C": "[Command] = /feuille couverture\n[Processus] = Trésorerie\n[test] = AA040\n[reference] = Rapprochements\n[Nb de lignes] = 10",
+            "D": "[Command] = Etape de mission\n[Processus] = rapprochements bancaires\n[test] : DD155\n[Etape précédente] = Design du contrôle interne\n[Etape de mission] = Implementation du contrôle interne\n[Integration] = Implementation_modelisation\n[Nb de lignes] = 25"
+          },
+          "Bonne_reponse": "A",
+          "Analyse_des_autres_choix": {
+            "Choix B": "Incorrect : active [Demo] = Activate qui remplit le tableau avec des exemples fictifs au lieu d'une feuille vierge prête pour les vraies pièces.",
+            "Choix C": "Incorrect : lance le test substantif AA040 sur 10 lignes en phase Programme de contrôle au lieu de la feuille d'Implementation en Planification.",
+            "Choix D": "Incorrect : génère le tableau général de modélisation d'Implementation, pas la feuille de couverture d'un contrôle précis."
+          },
+          "Explication_variables_bonne_reponse": [
+            {
+              "Commande no": 10,
+              "Etape de mission": "Feuille de couverture implementation",
+              "Commande": "[Command]",
+              "Quoi": "C'est l'ordre de créer une feuille de couverture de test (« Couverture »).",
+              "Pourquoi": "Il produit le papier de travail normé (données, écart, assertion, pointage, conclusion) pour prouver que le contrôle fonctionne.",
+              "Comment": "Démarrer > E-revision > Planification > Feuille de couverture implementation > Normal, ou tape « [Command] = Couverture ».",
+              "Correlation avec les autres Commandes": "Il génère la grille de test pour le [Contrôle] demandé."
+            },
+            {
+              "Commande no": 10,
+              "Etape de mission": "Feuille de couverture implementation",
+              "Commande": "[Processus]",
+              "Quoi": "C'est le processus testé : « Controle des rapprochements bancaires ».",
+              "Pourquoi": "Il rattache la feuille de test au bon cycle de planification.",
+              "Comment": "Saisis le nom du processus après « [Processus] = ».",
+              "Correlation avec les autres Commandes": "Il contextualise le [Contrôle] à vérifier."
+            },
+            {
+              "Commande no": 10,
+              "Etape de mission": "Feuille de couverture implementation",
+              "Commande": "[Contrôle]",
+              "Quoi": "C'est la vérification exacte à effectuer : vérifier que les rapprochements bancaires ont été établis et approuvés sur la période.",
+              "Pourquoi": "Chaque feuille de test répond à un contrôle clé précis pour éviter les vérifications floues.",
+              "Comment": "Écris l'intitulé du contrôle clé après « [Contrôle] = ».",
+              "Correlation avec les autres Commandes": "Il détermine les colonnes de vérification générées par [Command] = Couverture."
+            },
+            {
+              "Commande no": 10,
+              "Etape de mission": "Feuille de couverture implementation",
+              "Commande": "[Integration]",
+              "Quoi": "C'est le paramètre fixé sur « Implementation_programme_controle ».",
+              "Pourquoi": "Il relie cette feuille de test à la phase d'évaluation du contrôle interne avant les contrôles de comptes.",
+              "Comment": "Conserve la valeur pré-remplie par le menu Démarrer.",
+              "Correlation avec les autres Commandes": "Il distingue cette feuille de planification des tests substantifs de clôture."
+            },
+            {
+              "Commande no": 10,
+              "Etape de mission": "Feuille de couverture implementation",
+              "Commande": "[Nb de lignes]",
+              "Quoi": "C'est le nombre de lignes du tableau de test, fixé à 25.",
+              "Pourquoi": "Vingt-cinq lignes permettent par exemple de tester plusieurs mois et plusieurs comptes bancaires de l'entreprise.",
+              "Comment": "Indique « [Nb de lignes] = 25 ».",
+              "Correlation avec les autres Commandes": "Il dimensionne le tableau généré pour le [Contrôle]."
+            }
+          ]
+        },
+        {
+          "QCM_no": 11,
+          "Logiciel": "E-revision",
+          "Phase": "Planification",
+          "Etape_de_mission": "Feuille de couverture implementation",
+          "Norme_CRIPP": "Norme 14.6 - Documentation relative à la mission",
+          "Cible_concernee": "Chef de mission audit interne, Auditeur interne senior",
+          "Etude_de_cas": "Binta veut montrer à son équipe à Ouagadougou un exemple complet de feuille de couverture d'Implementation pour le contrôle des rapprochements bancaires.\n\nElle veut que le tableau de 25 lignes affiche des données chiffrées simulées avec les signes de pointage, les assertions et les conclusions déjà remplis.\n\nElle souhaite aussi que les 3 colonnes de pointage affichent les libellés complets des contrôles au lieu de CTR 1, CTR 2, CTR 3.",
+          "Question": "Quelle commande Binta doit-elle envoyer ?",
+          "Choix_de_reponses": {
+            "A": "[Command] = Couverture\n[Processus] = Controle des rapprochements bancaires\n[Contrôle] = vérifier que les rapprochements bancaires ont été établis et approuvés sur la periode\n[Integration] = Implementation_programme_controle\n[Nb de lignes] = 25",
+            "B": "[Command] = Couverture\n[Processus] = Controle des rapprochements bancaires\n[Contrôle] = vérifier que les rapprochements bancaires ont été établis et approuvés sur la periode\n[Integration] = Implementation_programme_controle\n[CTR X] = 3\n[Revue] = Activate\n[Nb de lignes] = 25",
+            "C": "[Command] = Couverture\n[Processus] = Controle des rapprochements bancaires\n[Contrôle] = vérifier que les rapprochements bancaires ont été établis et approuvés sur la periode\n[Integration] = Implementation_programme_controle\n[CTR X] = contrôle\n[Demo] = Activate\n[Nb de lignes] = 25",
+            "D": "[Command] = Etape de mission\n[Processus] = rapprochements bancaires\n[test] : DD155\n[Etape précédente] = Design du contrôle interne\n[Etape de mission] = Implementation du contrôle interne\n[Integration] = Implementation_modelisation\n[Demo] = Activate\n[Nb de lignes] = 25"
+          },
+          "Bonne_reponse": "C",
+          "Analyse_des_autres_choix": {
+            "Choix A": "Incorrect : laisse la feuille vide (sans [Demo] = Activate) et garde les sigles par défaut CTR 1, CTR 2, CTR 3.",
+            "Choix B": "Incorrect : [Revue] = Activate suppose un tableau déjà saisi par un junior, et [CTR X] = 3 laisse des numéros au lieu des libellés complets.",
+            "Choix D": "Incorrect : génère le tableau de modélisation d'Implementation au lieu d'une feuille de couverture avec pointages."
+          },
+          "Explication_variables_bonne_reponse": [
+            {
+              "Commande no": 11,
+              "Etape de mission": "Feuille de couverture implementation",
+              "Commande": "[Command]",
+              "Quoi": "C'est l'ordre de créer une feuille de test (« Couverture »).",
+              "Pourquoi": "Il fournit le format standard de papier de travail avec écarts, pointages et conclusions.",
+              "Comment": "Démarrer > E-revision > Planification > Feuille de couverture implementation > Demo, ou tape « [Command] = Couverture ».",
+              "Correlation avec les autres Commandes": "Il active la feuille de test remplie par [Demo]."
+            },
+            {
+              "Commande no": 11,
+              "Etape de mission": "Feuille de couverture implementation",
+              "Commande": "[Processus]",
+              "Quoi": "C'est le processus contrôlé : « Controle des rapprochements bancaires ».",
+              "Pourquoi": "Les exemples simulés concerneront bien les états de rapprochement mensuels et les signatures du DAF.",
+              "Comment": "Indique le processus après « [Processus] = ».",
+              "Correlation avec les autres Commandes": "Il donne le contexte métier au [Contrôle]."
+            },
+            {
+              "Commande no": 11,
+              "Etape de mission": "Feuille de couverture implementation",
+              "Commande": "[Contrôle]",
+              "Quoi": "C'est le test précis vérifié sur la période (établissement et approbation des rapprochements).",
+              "Pourquoi": "Il définit exactement ce que les 3 colonnes de pointage doivent vérifier.",
+              "Comment": "Écris l'énoncé du contrôle après « [Contrôle] = ».",
+              "Correlation avec les autres Commandes": "Il sert de base aux intitulés générés par [CTR X] = contrôle."
+            },
+            {
+              "Commande no": 11,
+              "Etape de mission": "Feuille de couverture implementation",
+              "Commande": "[Integration]",
+              "Quoi": "C'est le paramètre fixé sur « Implementation_programme_controle ».",
+              "Pourquoi": "Il positionne ce test dans la phase de vérification du contrôle interne.",
+              "Comment": "Conserve la valeur issue du menu Démarrer.",
+              "Correlation avec les autres Commandes": "Il cadre [Command] = Couverture dans l'Implementation."
+            },
+            {
+              "Commande no": 11,
+              "Etape de mission": "Feuille de couverture implementation",
+              "Commande": "[CTR X]",
+              "Quoi": "En écrivant « contrôle », il remplace les sigles CTR 1, CTR 2, CTR 3 par le texte complet et numéroté de chaque vérification.",
+              "Pourquoi": "L'équipe lit tout de suite ce qui est vérifié dans chaque colonne sans chercher ailleurs.",
+              "Comment": "Ajoute « [CTR X] = contrôle » dans la commande.",
+              "Correlation avec les autres Commandes": "Les libellés viennent du [Contrôle] et reçoivent les signes de pointage de [Demo]."
+            },
+            {
+              "Commande no": 11,
+              "Etape de mission": "Feuille de couverture implementation",
+              "Commande": "[Demo]",
+              "Quoi": "C'est l'interrupteur « Activate » qui remplit la feuille avec des cas réalistes et un tableau explicatif.",
+              "Pourquoi": "Il montre à l'équipe comment justifier une conclusion « Satisfaisant » ou « Non-satisfaisant ».",
+              "Comment": "Choisis Demo dans Démarrer ou ajoute « [Demo] = Activate ».",
+              "Correlation avec les autres Commandes": "Il simule les données sur les [Nb de lignes] = 25."
+            },
+            {
+              "Commande no": 11,
+              "Etape de mission": "Feuille de couverture implementation",
+              "Commande": "[Nb de lignes]",
+              "Quoi": "C'est le nombre de lignes du test, fixé à 25.",
+              "Pourquoi": "Il offre un jeu d'essai complet sur plusieurs comptes et mois.",
+              "Comment": "Indique « [Nb de lignes] = 25 ».",
+              "Correlation avec les autres Commandes": "Il limite la taille de la feuille générée par [Demo]."
+            }
+          ]
+        },
+        {
+          "QCM_no": 12,
+          "Logiciel": "E-revision",
+          "Phase": "Planification",
+          "Etape_de_mission": "Matrice de contrôle des comptes",
+          "Norme_CRIPP": "Norme 13.2 - Évaluation des risques / Approche par les risques",
+          "Cible_concernee": "Manager audit groupe, Responsable audit interne",
+          "Etude_de_cas": "Dans une filiale à Dakar, le contrôle interne sur le cycle « Trésorerie » est jugé très solide lors de la planification.\n\nKoffi classe donc ce cycle en risque faible (Niveau de risque R = 1) et souhaite générer la matrice de contrôle des comptes correspondante, centrée uniquement sur l'assertion de Validité.",
+          "Question": "Quelle commande Koffi doit-il sélectionner dans E-revision ?",
+          "Choix_de_reponses": {
+            "A": "[Command] : Programme_controle_comptes\n[Processus] : Trésorerie\n[Niveau de risque R] = 3\n[Assertion] = Validité, Exhaustivité, Comptabilisation, Séparation des périodes",
+            "B": "[Command] : Programme_controle_comptes\n[Processus] : Trésorerie\n[Niveau de risque R] = 2\n[Assertion] = Validité, Exhaustivité",
+            "C": "[Command] = /feuille couverture\n[Processus] = Trésorerie\n[test] = AA200\n[reference] = Caisse\n[Nb de lignes] = 10",
+            "D": "[Command] : Programme_controle_comptes\n[Processus] : Trésorerie\n[Niveau de risque R] = 1\n[Assertion] = Validité"
+          },
+          "Bonne_reponse": "D",
+          "Analyse_des_autres_choix": {
+            "Choix A": "Incorrect : correspond à un risque élevé (R = 3) avec 4 assertions alors que le contrôle interne est jugé solide (R = 1).",
+            "Choix B": "Incorrect : correspond à un risque moyen (R = 2) couvrant Validité et Exhaustivité.",
+            "Choix C": "Incorrect : lance directement une feuille de test Caisse (AA200) au lieu de la matrice globale de contrôle des comptes."
+          },
+          "Explication_variables_bonne_reponse": [
+            {
+              "Commande no": 12,
+              "Etape de mission": "Matrice de contrôle des comptes",
+              "Commande": "[Command]",
+              "Quoi": "C'est l'ordre « Programme_controle_comptes » qui construit la matrice des contrôles comptables à effectuer.",
+              "Pourquoi": "Il adapte l'effort d'audit aux résultats du contrôle interne pour ne pas sur-auditer un cycle déjà bien maîtrisé.",
+              "Comment": "Démarrer > E-revision > Planification > Matrice de contrôle des comptes > Trésorerie - Risque 1, ou saisis « [Command] : Programme_controle_comptes ».",
+              "Correlation avec les autres Commandes": "Il calibre la liste des tests selon [Processus] et [Niveau de risque R]."
+            },
+            {
+              "Commande no": 12,
+              "Etape de mission": "Matrice de contrôle des comptes",
+              "Commande": "[Processus]",
+              "Quoi": "C'est le cycle comptable ciblé, ici la « Trésorerie ».",
+              "Pourquoi": "Le logiciel sélectionne les contrôles propres aux comptes de banques et de caisses (classe 5 SYSCOHADA).",
+              "Comment": "Indique « Trésorerie » après « [Processus] : ».",
+              "Correlation avec les autres Commandes": "Il donne la liste des comptes liés à [Assertion]."
+            },
+            {
+              "Commande no": 12,
+              "Etape de mission": "Matrice de contrôle des comptes",
+              "Commande": "[Niveau de risque R]",
+              "Quoi": "C'est l'indice de risque du cycle, fixé ici à « 1 » (risque faible).",
+              "Pourquoi": "Quand le contrôle interne est fiable, un niveau R = 1 allège le programme de travail sur les comptes et fait gagner un temps précieux.",
+              "Comment": "Choisis Risque 1 dans le menu ou inscris « [Niveau de risque R] = 1 ».",
+              "Correlation avec les autres Commandes": "Plus [Niveau de risque R] est bas (1), plus le nombre d'[Assertion] testées est restreint."
+            },
+            {
+              "Commande no": 12,
+              "Etape de mission": "Matrice de contrôle des comptes",
+              "Commande": "[Assertion]",
+              "Quoi": "C'est la qualité comptable vérifiée en priorité, ici la « Validité ».",
+              "Pourquoi": "À niveau de risque 1, on se concentre sur le fait que les soldes inscrits en trésorerie existent réellement.",
+              "Comment": "Inscris « Validité » après « [Assertion] = ».",
+              "Correlation avec les autres Commandes": "Elle découle directement du niveau choisi dans [Niveau de risque R] = 1."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "softwareNumber": 2,
+      "id": "e-audit-pro",
+      "logiciel": "E-audit pro",
+      "shortTitle": "E-audit pro",
+      "subtitle": "Phase de préparation de mission d'audit interne (Norme 13.1)",
+      "description": "Études de cas pratiques sur les commandes E-audit pro permettant d'automatiser la préparation et le pilotage structuré d'une mission d'audit interne.",
+      "cases": [
+        {
+          "QCM_no": 1,
+          "Logiciel": "E-audit pro",
+          "Phase": "Phase de préparation",
+          "Etape_de_mission": "Collecte documentaire",
+          "Norme_CRIPP": "Norme 13.1 - Communication relative à la mission",
+          "Cible_concernee": "Chef de mission audit interne, Auditeur interne senior",
+          "Etude_de_cas": "Moussa, Chef de mission à Abidjan, lance l'audit des « rapprochements bancaires » dans une banque commerciale.\n\nIl vient de valider la cartographie des risques et veut préparer rapidement la liste des pièces à demander aux services financiers.\n\nIl souhaite un tableau standard de 30 lignes avec les colonnes Processus, document, Direction et operationnel.",
+          "Question": "Quelle commande Moussa doit-il envoyer dans E-audit pro ?",
+          "Choix_de_reponses": {
+            "A": "[Command] = Etape de mission\n[Processus] = rapprochements bancaires\n[Etape précédente] = Cartographie des risques\n[Etape de mission] = Collecte documentaire\n[Modele] : Processus, document, Direction, operationnel\n[Nb de lignes] = 30",
+            "B": "[Command] = Etape de mission\n[Processus] = rapprochements bancaires\n[Etape précédente] = Collecte documentaire\n[Etape de mission] = Questionnaire prise de connaissance\n[Modele] : Processus, document, Direction, operationnel\n[Nb de lignes] = 30",
+            "C": "[Command] = Couverture\n[Processus] = rapprochements bancaires\n[Contrôle] = Collecte documentaire\n[Nb de lignes] = 30",
+            "D": "[Command] = Etape de mission\n[Processus] = rapprochements bancaires\n[Etape précédente] = Cartographie des risques\n[Etape de mission] = Collecte documentaire\n[Router] = Document\n[Nb de lignes] = 10"
+          },
+          "Bonne_reponse": "A",
+          "Analyse_des_autres_choix": {
+            "Choix B": "Incorrect : [Etape de mission] lance le Questionnaire prise de connaissance au lieu de la Collecte documentaire.",
+            "Choix C": "Incorrect : [Command] = Couverture sert aux tests chiffrés en Phase de réalisation, pas à demander des pièces.",
+            "Choix D": "Incorrect : il manque le [Modele] à 4 colonnes demandé, [Nb de lignes] est à 10 au lieu de 30 et aucun fichier n'est joint pour [Router] = Document."
+          },
+          "Explication_variables_bonne_reponse": [
+            {
+              "Commande no": 1,
+              "Etape de mission": "Collecte documentaire",
+              "Commande": "[Command]",
+              "Quoi": "C'est l'ordre qui demande à E-audit pro de générer une étape structurée de préparation.",
+              "Pourquoi": "Cela lance tout de suite la bonne démarche sans repartir d'un tableau vierge.",
+              "Comment": "Clique sur Démarrer > E-audit pro > Phase de préparation > Collecte documentaire > Normal, ou tape [Command] = Etape de mission.",
+              "Correlation avec les autres Commandes": "Il déclenche l'étape nommée dans [Etape de mission] à la suite de [Etape précédente]."
+            },
+            {
+              "Commande no": 1,
+              "Etape de mission": "Collecte documentaire",
+              "Commande": "[Processus]",
+              "Quoi": "C'est le sujet précis audité, ici les « rapprochements bancaires ».",
+              "Pourquoi": "Le logiciel cible uniquement les pièces utiles à la banque et à la trésorerie au lieu de lister des documents trop généraux.",
+              "Comment": "Tu inscris « rapprochements bancaires » après [Processus] =.",
+              "Correlation avec les autres Commandes": "Le [Processus] alimente les colonnes du [Modele] pour la Collecte documentaire."
+            },
+            {
+              "Commande no": 1,
+              "Etape de mission": "Collecte documentaire",
+              "Commande": "[Etape précédente]",
+              "Quoi": "C'est l'étape déjà réalisée juste avant, ici la « Cartographie des risques ».",
+              "Pourquoi": "La demande de pièces doit s'appuyer sur les risques déjà repérés pour éviter les oublis.",
+              "Comment": "Tu indiques le nom exact de l'étape précédente : Cartographie des risques.",
+              "Correlation avec les autres Commandes": "Elle assure la continuité logique du dossier vers [Etape de mission]."
+            },
+            {
+              "Commande no": 1,
+              "Etape de mission": "Collecte documentaire",
+              "Commande": "[Etape de mission]",
+              "Quoi": "C'est le nom de l'étape à produire maintenant : « Collecte documentaire ».",
+              "Pourquoi": "Elle produit une liste claire des pièces justificatives à réclamer avant l'arrivée sur le terrain.",
+              "Comment": "Sélectionne Collecte documentaire dans le menu Démarrer ou écris « [Etape de mission] = Collecte documentaire ».",
+              "Correlation avec les autres Commandes": "Elle détermine le type de livrable généré pour [Command] = Etape de mission."
+            },
+            {
+              "Commande no": 1,
+              "Etape de mission": "Collecte documentaire",
+              "Commande": "[Modele]",
+              "Quoi": "Ce sont les 4 colonnes exactes demandées : Processus, document, Direction et operationnel.",
+              "Pourquoi": "Chaque pièce demandée est ainsi rattachée à la direction détentrice et à l'opération auditée.",
+              "Comment": "Liste les 4 colonnes séparées par des virgules après « [Modele] : ».",
+              "Correlation avec les autres Commandes": "Il structure le tableau rempli pour le [Processus] sur les [Nb de lignes] demandées."
+            },
+            {
+              "Commande no": 1,
+              "Etape de mission": "Collecte documentaire",
+              "Commande": "[Nb de lignes]",
+              "Quoi": "C'est la taille du tableau de collecte fixée à 30 lignes.",
+              "Pourquoi": "Trente lignes permettent de couvrir l'ensemble des pièces bancaires et comptables utiles sans omission.",
+              "Comment": "Indique « [Nb de lignes] = 30 » en fin de commande.",
+              "Correlation avec les autres Commandes": "Il borne le nombre de documents générés dans le [Modele]."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

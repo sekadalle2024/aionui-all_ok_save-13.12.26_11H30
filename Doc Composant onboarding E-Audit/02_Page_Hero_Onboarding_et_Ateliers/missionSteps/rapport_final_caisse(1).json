@@ -1,0 +1,160 @@
+{
+  "Etape mission - Rapport final": [
+    {
+      "table 1": {
+        "Etape de mission": "Rapport final",
+        "Norme": "15.1 Communication des résultats définitifs de la mission",
+        "Processus": "Sécurité de la trésorerie caisse",
+        "Source": "RP-CAISSE-2026-001 / PV-CLOT-CAISSE-2026-001",
+        "Statut": "Validé en réunion de clôture le 04/12/2026",
+        "Reference": "RF-CAISSE-2026-001"
+      }
+    },
+    {
+      "table 1b - Modélisation design": [
+        {
+          "Niveau 1 (entête)": "Constat définitif validé",
+          "Niveau 2 (colonnes regroupées)": [
+            "Réf.",
+            "Intitulé",
+            "Constat définitif",
+            "Criticité"
+          ]
+        },
+        {
+          "Niveau 1 (entête)": "Recommandations & Engagements",
+          "Niveau 2 (colonnes regroupées)": [
+            "Recommandation définitive",
+            "Réponse validée de la Direction"
+          ]
+        },
+        {
+          "Niveau 1 (entête)": "Plan d'actions officiel",
+          "Niveau 2 (colonnes regroupées)": [
+            "Priorité",
+            "Pilote",
+            "Direction",
+            "Échéance",
+            "Statut initial"
+          ]
+        }
+      ]
+    },
+    {
+      "table 2": [
+        {
+          "no": 1,
+          "Réf.": "Frap-001 / Reco-01",
+          "Intitulé": "Double signature obligatoire des PV d'inventaire et transmission sous 24 h",
+          "Constat définitif": "4 PV sur 10 au T1 2026 non contresignés par le superviseur ; absence de remontée systématique au siège.",
+          "Criticité": "Élevée (9)",
+          "Recommandation définitive": "Rendre obligatoire la double signature des PV d'inventaire et leur transmission scannée au siège sous 24 heures.",
+          "Réponse validée de la Direction": "Acceptée en réunion de clôture : note de service diffusée et modèle de PV uniformisé déployé.",
+          "Priorité": "P1",
+          "Pilote": "Chef Comptable",
+          "Direction": "DAF",
+          "Échéance": "31/12/2026",
+          "Statut initial": "En cours (40 %)"
+        },
+        {
+          "no": 2,
+          "Réf.": "Frap-001 / Reco-02",
+          "Intitulé": "Mise en débet du caissier de Treichville (déficit de 50 000 FCFA)",
+          "Constat définitif": "Déficit physique injustifié de 50 000 FCFA constaté à l'agence de Treichville sans pièce justificative ni ordre de recette.",
+          "Criticité": "Élevée (9)",
+          "Recommandation définitive": "Émettre l'ordre de recette et mettre en débet le caissier de Treichville pour 50 000 FCFA.",
+          "Réponse validée de la Direction": "Ordre de recette établi et transmis à la DRH pour retenue sur la paie de décembre 2026.",
+          "Priorité": "P1",
+          "Pilote": "DRH",
+          "Direction": "DRH",
+          "Échéance": "15/12/2026",
+          "Statut initial": "En cours (60 %)"
+        },
+        {
+          "no": 3,
+          "Réf.": "Frap-001 / Reco-03-04",
+          "Intitulé": "Récupération du PV de Korhogo et programme mensuel d'inventaires inopinés",
+          "Constat définitif": "PV d'inventaire du 09.09.2026 non produit à Korhogo ; fréquence insuffisante des inventaires surprises en agences.",
+          "Criticité": "Élevée (9)",
+          "Recommandation définitive": "Exiger le PV du 09.09.2026 à Korhogo et planifier des inventaires inopinés mensuels sur toutes les caisses secondaires.",
+          "Réponse validée de la Direction": "Injonction formelle envoyée au chef d'agence ; calendrier annuel 2027 adopté conjointement avec la DAI.",
+          "Priorité": "P1",
+          "Pilote": "DAI / Agence Korhogo",
+          "Direction": "DAI / DAF",
+          "Échéance": "31/01/2027",
+          "Statut initial": "Planifiée"
+        },
+        {
+          "no": 4,
+          "Réf.": "Frap-002 / Reco-05-07",
+          "Intitulé": "Exhaustivité de saisie à J et régularisation des écarts (AJ-CAISSE-01)",
+          "Constat définitif": "Dépense de 75 000 FCFA non enregistrée à Marcory (BC-2026-049) et excédent de 2 000 FCFA non comptabilisé au compte 7581 à Bouaké.",
+          "Criticité": "Élevée (9)",
+          "Recommandation définitive": "Comptabiliser les écritures AJ-CAISSE-01 avant clôture, imposer la saisie le jour même et créer un compte dédié aux écarts.",
+          "Réponse validée de la Direction": "Dépense Marcory enregistrée (100 %) ; écriture AJ-CAISSE-01 intégrée au lot d'arrêté annuel.",
+          "Priorité": "P1",
+          "Pilote": "Chef Comptable / DAF",
+          "Direction": "DAF",
+          "Échéance": "20/12/2026",
+          "Statut initial": "En cours (50 %)"
+        },
+        {
+          "no": 5,
+          "Réf.": "Frap-003 / Reco-08-10",
+          "Intitulé": "Reclassement inter-caisses (800 000 FCFA) et apurement hebdomadaire du 581",
+          "Constat définitif": "800 000 FCFA destinés à Bouaké imputés sur la caisse Siège et présence de suspens non rapprochés sur le compte 581000.",
+          "Criticité": "Élevée (9)",
+          "Recommandation définitive": "Passer le reclassement AJ-CAISSE-02, imposer le code site dans Sage 100 et instaurer un rapprochement hebdomadaire du 581.",
+          "Réponse validée de la Direction": "Écriture AJ-CAISSE-02 exécutée et contrôlée ; évolution Sage 100 planifiée avec la DSI.",
+          "Priorité": "P1",
+          "Pilote": "Chef Comptable / DSI",
+          "Direction": "DAF / DSI",
+          "Échéance": "31/03/2027",
+          "Statut initial": "Réalisée (écriture)"
+        },
+        {
+          "no": 6,
+          "Réf.": "AA050 / Recos revision-001",
+          "Intitulé": "Extourne des 600 000 FCFA sans pièce et verrouillage du plafond de 100 000 FCFA",
+          "Constat définitif": "Décaissements de 600 000 FCFA (BC-2026-014, compte 605) au Siège Plateau dépourvus de pièce probante et d'approbation.",
+          "Criticité": "Critique (12)",
+          "Recommandation définitive": "Extourner les 600 000 FCFA (avec TVA afférente), paramétrer le blocage ERP > 100 000 FCFA et exiger le bon visé préalable.",
+          "Réponse validée de la Direction": "Extourne approuvée par le DAF ; procédure disciplinaire et blocage informatique activés.",
+          "Priorité": "P1",
+          "Pilote": "Chef Comptable / DSI",
+          "Direction": "DAF",
+          "Échéance": "20/12/2026",
+          "Statut initial": "En cours (30 %)"
+        },
+        {
+          "no": 7,
+          "Réf.": "AA050 / Recos revision-003-004",
+          "Intitulé": "Apurement du reliquat de Yopougon (45 000 FCFA) et levée de limitation Korhogo (95 000 FCFA)",
+          "Constat définitif": "Reliquat non restitué de 45 000 FCFA à Yopougon (BC-2026-028) et absence de transmission des justificatifs de 95 000 FCFA à Korhogo.",
+          "Criticité": "Modérée (6)",
+          "Recommandation définitive": "Régulariser le reliquat de 45 000 FCFA, produire les pièces de Korhogo (95 000 FCFA) et instaurer le suivi à 48 h des avances.",
+          "Réponse validée de la Direction": "Plan de recouvrement et d'apurement lancé ; tableau hebdomadaire des avances actif.",
+          "Priorité": "P2",
+          "Pilote": "DAF / Agence Korhogo",
+          "Direction": "DAF",
+          "Échéance": "15/01/2027",
+          "Statut initial": "En cours (20 %)"
+        },
+        {
+          "no": 8,
+          "Réf.": "Frap-006 / Reco-29-38",
+          "Intitulé": "Sécurité physique des agences, vidéosurveillance et revue des droits ERP",
+          "Constat définitif": "Coffre vétuste à Bouaké, vidéosurveillance incomplète à Treichville et absence de revue périodique des profils Sage 100.",
+          "Criticité": "Élevée (8)",
+          "Recommandation définitive": "Remplacer le coffre de Bouaké, achever la vidéosurveillance à Treichville et instituer la revue semestrielle des profils Sage 100.",
+          "Réponse validée de la Direction": "Coffre commandé (30 %), caméras en cours d'installation (60 %), revue DSI inscrite au plan trimestriel.",
+          "Priorité": "P1",
+          "Pilote": "DAF / DSI",
+          "Direction": "DG / DAF",
+          "Échéance": "30/06/2027",
+          "Statut initial": "En cours (45 %)"
+        }
+      ]
+    }
+  ]
+}

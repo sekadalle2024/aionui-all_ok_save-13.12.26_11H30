@@ -1,0 +1,117 @@
+{
+  "Etape mission - Synthèse des FRAP": [
+    {
+      "table 1": {
+        "Etape de mission": "Synthèse des FRAP",
+        "Norme": "14.2 Analyses et constats potentiels de la mission",
+        "Processus": "Sécurité de la trésorerie caisse",
+        "Source": "Frap-001 à Frap-005 / AA050",
+        "Reference": "SYNTH-FRAP-CAISSE-001"
+      }
+    },
+    {
+      "table 1b - Modélisation design": [
+        {
+          "Niveau 1 (entête)": "Identification du constat",
+          "Niveau 2 (colonnes regroupées)": [
+            "Réf. FRAP",
+            "Sous-processus",
+            "Intitulé"
+          ]
+        },
+        {
+          "Niveau 1 (entête)": "Qualification & Évaluation",
+          "Niveau 2 (colonnes regroupées)": [
+            "Assertion",
+            "Constat synthétique",
+            "Impact / Montant",
+            "Criticité"
+          ]
+        },
+        {
+          "Niveau 1 (entête)": "Traitement attendu",
+          "Niveau 2 (colonnes regroupées)": [
+            "Risque majeur",
+            "Recommandation clé"
+          ]
+        }
+      ]
+    },
+    {
+      "table 2": [
+        {
+          "no": 1,
+          "Réf. FRAP": "Frap-001",
+          "Sous-processus": "Inventaire et contrôle de caisse",
+          "Intitulé": "Absence de double signature sur 4 PV sur 10 et déficit injustifié à Treichville",
+          "Assertion": "Formalisation / Validité",
+          "Constat synthétique": "4 PV sur 10 sans visa du superviseur (T1 2026), manquant de 50 000 FCFA à Treichville et PV du 09.09.2026 absent à Korhogo.",
+          "Impact / Montant": "50 000 FCFA",
+          "Criticité": "Élevée (9)",
+          "Risque majeur": "Détournement dissimulé et impossibilité de mise en jeu de la responsabilité hiérarchique.",
+          "Recommandation clé": "Imposer la double signature + transmission 24 h, émettre l'ordre de recette de 50 000 FCFA et récupérer le PV de Korhogo."
+        },
+        {
+          "no": 2,
+          "Réf. FRAP": "Frap-002",
+          "Sous-processus": "Encaissement et réception des fonds",
+          "Intitulé": "Excédents et dépenses payées par caisse non comptabilisés dans les journaux",
+          "Assertion": "Exhaustivité",
+          "Constat synthétique": "Excédent physique de 2 000 FCFA non enregistré au compte 7581 à Bouaké et dépense payée de 75 000 FCFA non saisie à Marcory (BC-2026-049).",
+          "Impact / Montant": "77 000 FCFA",
+          "Criticité": "Élevée (9)",
+          "Risque majeur": "Sous-évaluation des charges et des produits et défaut d'exhaustivité du solde caisse 571.",
+          "Recommandation clé": "Passer l'écriture AJ-CAISSE-01, imposer la saisie à J des bons de caisse et ouvrir un compte d'attente des écarts."
+        },
+        {
+          "no": 3,
+          "Réf. FRAP": "Frap-003",
+          "Sous-processus": "Approvisionnement des caisses",
+          "Intitulé": "Confusion d'imputation inter-caisses et retards d'apurement du compte 581",
+          "Assertion": "Comptabilisation",
+          "Constat synthétique": "Entrées de caisse de 800 000 FCFA destinées à Bouaké imputées au compte 5711 Siège et suspens non apurés sur le compte 581000.",
+          "Impact / Montant": "800 000 FCFA",
+          "Criticité": "Élevée (9)",
+          "Risque majeur": "Soldes de caisse erronés par site et dissimulation possible de fonds en transit.",
+          "Recommandation clé": "Reclasser 800 000 FCFA (AJ-CAISSE-02), rendre obligatoire le code site ERP et instaurer un apurement hebdomadaire du 581."
+        },
+        {
+          "no": 4,
+          "Réf. FRAP": "Frap-004 (AA050)",
+          "Sous-processus": "Décaissements par caisse",
+          "Intitulé": "Décaissements au siège sans pièce justificative probante ni approbation préalable",
+          "Assertion": "Validité",
+          "Constat synthétique": "Bon de caisse BC-2026-014 de 600 000 FCFA comptabilisé en charges (compte 605) au Siège Plateau sans facture probante ni visa préalable.",
+          "Impact / Montant": "600 000 FCFA",
+          "Criticité": "Critique (12)",
+          "Risque majeur": "Dépenses fictives, fraude aux décaissements et rejet fiscal des charges non justifiées.",
+          "Recommandation clé": "Extourner les 600 000 FCFA (Recos revision-001), bloquer ERP > 100 000 FCFA et exiger le visa préalable sur bon de caisse."
+        },
+        {
+          "no": 5,
+          "Réf. FRAP": "Frap-005 (AA050)",
+          "Sous-processus": "Décaissements par caisse",
+          "Intitulé": "Justification partielle d'une avance de caisse et rétention documentaire en agence",
+          "Assertion": "Évaluation / Limitation",
+          "Constat synthétique": "Bon BC-2026-028 de 100 000 FCFA à Yopougon justifié à 55 000 FCFA (45 000 FCFA non restitués) et pièces manquantes pour 95 000 FCFA à Korhogo.",
+          "Impact / Montant": "140 000 FCFA",
+          "Criticité": "Modérée (6)",
+          "Risque majeur": "Conservation abusive de reliquats d'avances par les agents et limitation sur la réalité des charges.",
+          "Recommandation clé": "Recouvrer le reliquat de 45 000 FCFA, collecter les pièces de Korhogo (95 000 FCFA) et instaurer un suivi hebdomadaire à 48 h."
+        },
+        {
+          "no": 6,
+          "Réf. FRAP": "Frap-006",
+          "Sous-processus": "Sécurité physique et informatique",
+          "Intitulé": "Vulnérabilités matérielles et absence de revue des habilitations Sage 100 en agences",
+          "Assertion": "Validité / Formalisation",
+          "Constat synthétique": "Coffre-fort vétuste à Bouaké, absence de vidéosurveillance à Treichville et absence de revue périodique des profils Sage 100.",
+          "Impact / Montant": "Exposition globale caisses",
+          "Criticité": "Élevée (8)",
+          "Risque majeur": "Intrusion, sinistre non couvert et cumul de tâches incompatibles (saisie / validation) dans l'ERP.",
+          "Recommandation clé": "Remplacer le coffre de Bouaké, déployer la vidéosurveillance à Treichville et instaurer une revue semestrielle des profils ERP."
+        }
+      ]
+    }
+  ]
+}

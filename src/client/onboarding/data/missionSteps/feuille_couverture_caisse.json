@@ -1,0 +1,427 @@
+{
+  "Etape mission - Feuille couverture": [
+    {
+      "table 0 - Signature worksheet": [
+        {
+          "Client": "SICOA SA",
+          "Exercice": "2026",
+          "Preparer": "Kouamé N'GUESSAN (Auditeur Senior)",
+          "Reviewer": "Dr. Amadou DIALLO (Directeur de l'Audit Interne)"
+        }
+      ]
+    },
+    {
+      "table 1": [
+        {
+          "Etape de mission": "Feuille couverture",
+          "Norme": "14.1 Collecte des éléments probants",
+          "Processus": "Sécurité de la trésorerie caisse",
+          "Test": "AA050",
+          "Reference": "AA050-Décaissements",
+          "Nature de test": "Rapprochement"
+        }
+      ]
+    },
+    {
+      "table 2": [
+        {
+          "OBJECTIFS": "S'assurer de la validité et de l'évaluation des décaissements de caisse par le rapprochement des montants décaissés avec les pièces justificatives probantes, et du respect de l'approbation préalable et du plafond unitaire."
+        }
+      ]
+    },
+    {
+      "table 3": [
+        {
+          "no": "1",
+          "travaux a effectuer": "CTR 1 : rapprocher le montant décaissé comptabilisé avec la pièce justificative originale conforme et recalculer l'écart (Décaissé - Justifié)."
+        },
+        {
+          "no": "2",
+          "travaux a effectuer": "CTR 2 : vérifier l'approbation préalable du bon de caisse par un responsable habilité."
+        },
+        {
+          "no": "3",
+          "travaux a effectuer": "CTR 3 : vérifier le respect du plafond unitaire, le cachet PAYÉ et l'enregistrement le jour même."
+        }
+      ]
+    },
+    {
+      "table 4": [
+        {
+          "Résultats des tests": "Sur un échantillon de 15 bons de caisse de l'exercice 2026 représentant un montant décaissé cumulé de 1 443 000 FCFA : Validité : ajustement pour sur-évaluation des charges sur les transactions relatives au compte 605 pour un montant de 600 000 FCFA sur 1 transaction au 30.11.2026, décaissements sans pièce justificative probante au siège. Exhaustivité : ajustement pour sous-évaluation des charges de 75 000 FCFA sur 1 transaction au 30.11.2026, dépense payée à Marcory et non enregistrée. Evaluation : ajustement pour 45 000 FCFA sur 1 transaction au 30.11.2026, sortie de 100 000 FCFA justifiée à hauteur de 55 000 FCFA à Yopougon. Limitation : nous ne pouvons nous prononcer sur la validité de la sortie de 95 000 FCFA de l'agence de Korhogo (compte 624) au 11.06.2026, pièces non communiquées. Contrôle interne : non-conformité sur l'assertion d'autorisation, approbation préalable absente sur 2 bons de caisse sur 15."
+        }
+      ]
+    },
+    {
+      "table 5": [
+        {
+          "N°": "1",
+          "Date": "08/01/2026",
+          "Réf. bon de caisse": "BC-2026-007",
+          "Site": "Caisse Siège Plateau",
+          "Bénéficiaire": "SOGEPA Fournitures",
+          "Compte de charge (SYSCOHADA)": "605",
+          "Montant décaissé (A) (FCFA)": "45 000",
+          "Montant justifié (B) (FCFA)": "45 000",
+          "Ecart (C) = (A) - (B)": "0",
+          "Justification écart": "Néant",
+          "Approuvé (O/N)": "Oui",
+          "Assertion": "",
+          "CTR 1": "+",
+          "CTR 2": "+",
+          "CTR 3": "+",
+          "X-Ref": "[B02-01]",
+          "Description": "Bon de caisse approuvé, facture originale conforme, cachet PAYÉ apposé.",
+          "Conclusion": "Satisfaisant"
+        },
+        {
+          "N°": "2",
+          "Date": "21/01/2026",
+          "Réf. bon de caisse": "BC-2026-014",
+          "Site": "Caisse Siège Plateau",
+          "Bénéficiaire": "Divers fournisseurs",
+          "Compte de charge (SYSCOHADA)": "605",
+          "Montant décaissé (A) (FCFA)": "600 000",
+          "Montant justifié (B) (FCFA)": "0",
+          "Ecart (C) = (A) - (B)": "+600 000",
+          "Justification écart": "Aucune pièce produite",
+          "Approuvé (O/N)": "Non",
+          "Assertion": "Validité",
+          "CTR 1": "-",
+          "CTR 2": "-",
+          "CTR 3": "+",
+          "X-Ref": "[B02-02]",
+          "Description": "Décaissements de 600 000 FCFA comptabilisés en charges sans pièce justificative probante ni approbation préalable.",
+          "Conclusion": "Non-satisfaisant"
+        },
+        {
+          "N°": "3",
+          "Date": "05/02/2026",
+          "Réf. bon de caisse": "BC-2026-021",
+          "Site": "Usine Vridi",
+          "Bénéficiaire": "Garage Sahel",
+          "Compte de charge (SYSCOHADA)": "624",
+          "Montant décaissé (A) (FCFA)": "85 000",
+          "Montant justifié (B) (FCFA)": "85 000",
+          "Ecart (C) = (A) - (B)": "0",
+          "Justification écart": "Néant",
+          "Approuvé (O/N)": "Oui",
+          "Assertion": "",
+          "CTR 1": "+",
+          "CTR 2": "+",
+          "CTR 3": "+",
+          "X-Ref": "[B02-03]",
+          "Description": "Facture originale rapprochée, bon approuvé par le responsable de site.",
+          "Conclusion": "Satisfaisant"
+        },
+        {
+          "N°": "4",
+          "Date": "19/02/2026",
+          "Réf. bon de caisse": "BC-2026-028",
+          "Site": "Agence Yopougon",
+          "Bénéficiaire": "Transporteur Express",
+          "Compte de charge (SYSCOHADA)": "61",
+          "Montant décaissé (A) (FCFA)": "100 000",
+          "Montant justifié (B) (FCFA)": "55 000",
+          "Ecart (C) = (A) - (B)": "+45 000",
+          "Justification écart": "Reliquat non restitué",
+          "Approuvé (O/N)": "Oui",
+          "Assertion": "Evaluation",
+          "CTR 1": "-",
+          "CTR 2": "+",
+          "CTR 3": "+",
+          "X-Ref": "[B02-04]",
+          "Description": "Sortie de 100 000 FCFA pour une facture de 55 000 FCFA, 45 000 FCFA non justifiés.",
+          "Conclusion": "Non-satisfaisant"
+        },
+        {
+          "N°": "5",
+          "Date": "03/03/2026",
+          "Réf. bon de caisse": "BC-2026-035",
+          "Site": "Agence Treichville",
+          "Bénéficiaire": "Opérateur télécom",
+          "Compte de charge (SYSCOHADA)": "628",
+          "Montant décaissé (A) (FCFA)": "30 000",
+          "Montant justifié (B) (FCFA)": "30 000",
+          "Ecart (C) = (A) - (B)": "0",
+          "Justification écart": "Néant",
+          "Approuvé (O/N)": "Oui",
+          "Assertion": "",
+          "CTR 1": "+",
+          "CTR 2": "+",
+          "CTR 3": "+",
+          "X-Ref": "[B02-05]",
+          "Description": "Facture originale conforme, sortie enregistrée le jour même.",
+          "Conclusion": "Satisfaisant"
+        },
+        {
+          "N°": "6",
+          "Date": "17/03/2026",
+          "Réf. bon de caisse": "BC-2026-042",
+          "Site": "Agence Bouaké",
+          "Bénéficiaire": "Atelier Central",
+          "Compte de charge (SYSCOHADA)": "624",
+          "Montant décaissé (A) (FCFA)": "72 000",
+          "Montant justifié (B) (FCFA)": "72 000",
+          "Ecart (C) = (A) - (B)": "0",
+          "Justification écart": "Néant",
+          "Approuvé (O/N)": "Oui",
+          "Assertion": "",
+          "CTR 1": "+",
+          "CTR 2": "+",
+          "CTR 3": "+",
+          "X-Ref": "[B02-06]",
+          "Description": "Pièce conforme et approuvée, imputation correcte.",
+          "Conclusion": "Satisfaisant"
+        },
+        {
+          "N°": "7",
+          "Date": "02/04/2026",
+          "Réf. bon de caisse": "BC-2026-049",
+          "Site": "Agence Marcory",
+          "Bénéficiaire": "Fournisseur divers",
+          "Compte de charge (SYSCOHADA)": "605",
+          "Montant décaissé (A) (FCFA)": "0",
+          "Montant justifié (B) (FCFA)": "75 000",
+          "Ecart (C) = (A) - (B)": "-75 000",
+          "Justification écart": "Bon de caisse non saisi",
+          "Approuvé (O/N)": "Non",
+          "Assertion": "Exhaustivité",
+          "CTR 1": "+",
+          "CTR 2": "-",
+          "CTR 3": "-",
+          "X-Ref": "[B02-07]",
+          "Description": "Dépense de 75 000 FCFA payée sur facture mais non enregistrée au brouillard, sans approbation préalable.",
+          "Conclusion": "Non-satisfaisant"
+        },
+        {
+          "N°": "8",
+          "Date": "20/04/2026",
+          "Réf. bon de caisse": "BC-2026-056",
+          "Site": "Caisse Siège Plateau",
+          "Bénéficiaire": "Papeterie Moderne",
+          "Compte de charge (SYSCOHADA)": "605",
+          "Montant décaissé (A) (FCFA)": "38 000",
+          "Montant justifié (B) (FCFA)": "38 000",
+          "Ecart (C) = (A) - (B)": "0",
+          "Justification écart": "Néant",
+          "Approuvé (O/N)": "Oui",
+          "Assertion": "",
+          "CTR 1": "+",
+          "CTR 2": "+",
+          "CTR 3": "+",
+          "X-Ref": "[B02-08]",
+          "Description": "Pièce conforme et sortie enregistrée.",
+          "Conclusion": "Satisfaisant"
+        },
+        {
+          "N°": "9",
+          "Date": "06/05/2026",
+          "Réf. bon de caisse": "BC-2026-063",
+          "Site": "Agence San-Pédro",
+          "Bénéficiaire": "Transporteur Express",
+          "Compte de charge (SYSCOHADA)": "61",
+          "Montant décaissé (A) (FCFA)": "64 000",
+          "Montant justifié (B) (FCFA)": "64 000",
+          "Ecart (C) = (A) - (B)": "0",
+          "Justification écart": "Néant",
+          "Approuvé (O/N)": "Oui",
+          "Assertion": "",
+          "CTR 1": "+",
+          "CTR 2": "+",
+          "CTR 3": "+",
+          "X-Ref": "[B02-09]",
+          "Description": "Facture originale et bon approuvé rapprochés.",
+          "Conclusion": "Satisfaisant"
+        },
+        {
+          "N°": "10",
+          "Date": "22/05/2026",
+          "Réf. bon de caisse": "BC-2026-070",
+          "Site": "Agence Koumassi",
+          "Bénéficiaire": "Quincaillerie Plus",
+          "Compte de charge (SYSCOHADA)": "605",
+          "Montant décaissé (A) (FCFA)": "90 000",
+          "Montant justifié (B) (FCFA)": "90 000",
+          "Ecart (C) = (A) - (B)": "0",
+          "Justification écart": "Néant",
+          "Approuvé (O/N)": "Oui",
+          "Assertion": "",
+          "CTR 1": "+",
+          "CTR 2": "+",
+          "CTR 3": "+",
+          "X-Ref": "[B02-10]",
+          "Description": "Sortie inférieure au plafond, pièce conforme.",
+          "Conclusion": "Satisfaisant"
+        },
+        {
+          "N°": "11",
+          "Date": "11/06/2026",
+          "Réf. bon de caisse": "BC-2026-077",
+          "Site": "Agence Korhogo",
+          "Bénéficiaire": "Atelier du Nord",
+          "Compte de charge (SYSCOHADA)": "624",
+          "Montant décaissé (A) (FCFA)": "95 000",
+          "Montant justifié (B) (FCFA)": "N/D",
+          "Ecart (C) = (A) - (B)": "N/D",
+          "Justification écart": "Pièces non communiquées",
+          "Approuvé (O/N)": "N/D",
+          "Assertion": "Limitation",
+          "CTR 1": "x",
+          "CTR 2": "x",
+          "CTR 3": "x",
+          "X-Ref": "[B02-11]",
+          "Description": "Pièces justificatives non communiquées par l'agence, impossible de se prononcer sur la validité.",
+          "Conclusion": "Limitation"
+        },
+        {
+          "N°": "12",
+          "Date": "29/06/2026",
+          "Réf. bon de caisse": "BC-2026-084",
+          "Site": "Agence Cocody",
+          "Bénéficiaire": "Opérateur télécom",
+          "Compte de charge (SYSCOHADA)": "628",
+          "Montant décaissé (A) (FCFA)": "27 000",
+          "Montant justifié (B) (FCFA)": "27 000",
+          "Ecart (C) = (A) - (B)": "0",
+          "Justification écart": "Néant",
+          "Approuvé (O/N)": "Oui",
+          "Assertion": "",
+          "CTR 1": "+",
+          "CTR 2": "+",
+          "CTR 3": "+",
+          "X-Ref": "[B02-12]",
+          "Description": "Facture originale conforme.",
+          "Conclusion": "Satisfaisant"
+        },
+        {
+          "N°": "13",
+          "Date": "15/07/2026",
+          "Réf. bon de caisse": "BC-2026-091",
+          "Site": "Usine Vridi",
+          "Bénéficiaire": "Garage Sahel",
+          "Compte de charge (SYSCOHADA)": "624",
+          "Montant décaissé (A) (FCFA)": "100 000",
+          "Montant justifié (B) (FCFA)": "100 000",
+          "Ecart (C) = (A) - (B)": "0",
+          "Justification écart": "Néant",
+          "Approuvé (O/N)": "Oui",
+          "Assertion": "",
+          "CTR 1": "+",
+          "CTR 2": "+",
+          "CTR 3": "+",
+          "X-Ref": "[B02-13]",
+          "Description": "Sortie au plafond unitaire, pièce conforme et approuvée.",
+          "Conclusion": "Satisfaisant"
+        },
+        {
+          "N°": "14",
+          "Date": "03/09/2026",
+          "Réf. bon de caisse": "BC-2026-098",
+          "Site": "Agence Abobo",
+          "Bénéficiaire": "Papeterie Moderne",
+          "Compte de charge (SYSCOHADA)": "605",
+          "Montant décaissé (A) (FCFA)": "56 000",
+          "Montant justifié (B) (FCFA)": "56 000",
+          "Ecart (C) = (A) - (B)": "0",
+          "Justification écart": "Néant",
+          "Approuvé (O/N)": "Oui",
+          "Assertion": "",
+          "CTR 1": "+",
+          "CTR 2": "+",
+          "CTR 3": "+",
+          "X-Ref": "[B02-14]",
+          "Description": "Pièce conforme et sortie enregistrée.",
+          "Conclusion": "Satisfaisant"
+        },
+        {
+          "N°": "15",
+          "Date": "24/11/2026",
+          "Réf. bon de caisse": "BC-2026-105",
+          "Site": "Caisse Siège Plateau",
+          "Bénéficiaire": "SOGEPA Fournitures",
+          "Compte de charge (SYSCOHADA)": "605",
+          "Montant décaissé (A) (FCFA)": "41 000",
+          "Montant justifié (B) (FCFA)": "41 000",
+          "Ecart (C) = (A) - (B)": "0",
+          "Justification écart": "Néant",
+          "Approuvé (O/N)": "Oui",
+          "Assertion": "",
+          "CTR 1": "+",
+          "CTR 2": "+",
+          "CTR 3": "+",
+          "X-Ref": "[B02-15]",
+          "Description": "Pièce conforme, cachet PAYÉ daté.",
+          "Conclusion": "Satisfaisant"
+        }
+      ]
+    },
+    {
+      "table 6 - Cross references documentaire": [
+        {
+          "no": "1",
+          "Cross references": "[B01]",
+          "Document": "Balance générale au 30.11.2026 - comptes de charges et compte 571",
+          "Client": "SICOA SA",
+          "Exercice": "2026"
+        },
+        {
+          "no": "2",
+          "Cross references": "[B02]",
+          "Document": "Bons de caisse et pièces justificatives (dossier physique)",
+          "Client": "SICOA SA",
+          "Exercice": "2026"
+        },
+        {
+          "no": "3",
+          "Cross references": "[B03]",
+          "Document": "Journal de caisse et brouillards de caisse",
+          "Client": "SICOA SA",
+          "Exercice": "2026"
+        },
+        {
+          "no": "4",
+          "Cross references": "[B04]",
+          "Document": "Procédure de décaissement et plafond unitaire",
+          "Client": "SICOA SA",
+          "Exercice": "2026"
+        }
+      ]
+    },
+    {
+      "table 7 - Legendes": [
+        {
+          "Légende": "Contrôle positif (sans anomalie)",
+          "Symboles": "+"
+        },
+        {
+          "Légende": "Contrôle négatif (anomalie relevée)",
+          "Symboles": "-"
+        },
+        {
+          "Légende": "Non applicable",
+          "Symboles": "x / N/A"
+        }
+      ]
+    },
+    {
+      "table 8 - Revue manager": [
+        {
+          "no": "1",
+          "Superviseur": "Vérifier l'extourne des 600 000 FCFA de décaissements sans pièce et la régularisation de la TVA récupérée correspondante.",
+          "Preparer": "Recos revision-001 : écriture d'extourne proposée au 30.11.2026."
+        },
+        {
+          "no": "2",
+          "Superviseur": "Confirmer l'enregistrement de la dépense de 75 000 FCFA de l'agence de Marcory.",
+          "Preparer": "Recos revision-002 : écriture d'ajustement proposée."
+        },
+        {
+          "no": "3",
+          "Superviseur": "S'assurer de la production des pièces de Korhogo pour lever la limitation.",
+          "Preparer": "Demande formelle adressée au DAF, relance à 5 jours."
+        }
+      ]
+    }
+  ]
+}

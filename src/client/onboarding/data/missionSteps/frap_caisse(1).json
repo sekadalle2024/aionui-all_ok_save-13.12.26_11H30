@@ -1,0 +1,38 @@
+{
+  "Etape mission - Frap": [
+    {
+      "table 1": {
+        "Etape de mission": "Frap",
+        "Norme": "14.3 Évaluation des constats",
+        "Méthode": "Méthode des constats d'audit par les risques critiques",
+        "Processus": "Sécurité de la trésorerie caisse",
+        "Reference": "Frap-001"
+      }
+    },
+    {
+      "table 2": {
+        "Intitule": "Absence de double signature et déficits non justifiés sur les procès-verbaux d'inventaire de caisse"
+      }
+    },
+    {
+      "table 3": {
+        "Observation": "Conformément au manuel des procédures de trésorerie de SICOA SA, chaque caisse principale ou décentralisée doit faire l'objet d'un arrêté quotidien à 16h30 et d'inventaires physiques inopinés mensuels. Le procès-verbal d'inventaire doit impérativement comporter le décompte détaillé par coupure, le rapprochement avec le solde théorique du brouillard Sage 100 et la double signature contradictoire du caissier et du superviseur habilité avant transmission au siège sous 24 heures.\n\nNos travaux de réalisation (feuilles de test AA050 et AA200) ont consisté à examiner la conformité formelle et arithmétique d'un échantillon de procès-verbaux d'inventaire établis entre janvier et novembre 2026 sur le siège et les agences régionales, au regard des assertions de Validité et de Formalisation."
+      }
+    },
+    {
+      "table 4": {
+        "Constat": "- Sur un échantillon de 10 procès-verbaux d'inventaire de caisse contrôlés entre janvier et mars 2026, 4 procès-verbaux (soit 40 %) ne portent pas la signature conjointe du superviseur habilité.\n- À l'agence de Treichville, un déficit physique injustifié de 50 000 FCFA a été relevé sans bon de caisse provisoire autorisé ni ordre de recette émis à la date du contrôle.\n- À l'agence de Korhogo, le procès-verbal d'inventaire du 09.09.2026 n'a pas été transmis ni produit au dossier de la DAF, créant une rupture de piste d'audit.\n- Les caisses secondaires de San-Pédro et Bouaké ne font pas l'objet d'un planning formalisé d'inventaires inopinés mensuels supervisés."
+      }
+    },
+    {
+      "table 5": {
+        "Risque": "- Risque de détournement d'espèces dissimulé par l'absence de contrôle contradictoire et de double signature (violation du principe de séparation des tâches).\n- Risque de perte financière directe pour SICOA SA en l'absence d'ordre de recette et de mise en débet immédiate du caissier responsable.\n- Risque d'information comptable inexacte sur le solde du compte 571 (Caisse) dans les états financiers SYSCOHADA au 31.12.2026.\n- Risque de récurrence et de généralisation des écarts de caisse sur l'ensemble du réseau d'agences régionales."
+      }
+    },
+    {
+      "table 6": {
+        "Recommendation": "Afin de rétablir la fiabilité des inventaires de caisse et de couvrir les assertions de Validité et de Formalisation, nous recommandons les actions correctives et préventives suivantes :\n- Rendre obligatoire la double signature contradictoire (caissier + chef d'agence ou superviseur) sur tous les PV d'inventaire et imposer leur transmission scannée au siège sous 24 heures (Pilote : Chef Comptable, Échéance : 31/12/2026).\n- Émettre immédiatement l'ordre de recette et mettre en débet le caissier de l'agence de Treichville pour le manquant de 50 000 FCFA (Pilote : DRH / DAF, Échéance : 15/12/2026).\n- Exiger sous 5 jours ouvrés auprès du Chef d'agence de Korhogo la production du PV d'inventaire du 09.09.2026 et des pièces justificatives associées (Pilote : Chef d'agence Korhogo, Échéance : 11/12/2026).\n- Planifier et exécuter des inventaires physiques inopinés mensuels sur toutes les caisses secondaires sous supervision de l'Audit Interne (Pilote : Directeur de l'Audit Interne, Échéance : 31/01/2027)."
+      }
+    }
+  ]
+}
